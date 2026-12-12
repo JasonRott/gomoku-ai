@@ -1,0 +1,10 @@
+{
+  "verified_checkpoints": 10,
+  "d4_unique_openings": 28,
+  "replayed_games": 262,
+  "distinct_trajectories": 189,
+  "rapfi_replayed_games": 12,
+  "rapfi_distinct_trajectories": 6,
+  "fallbacks": 6,
+  "rapfi_fallbacks": 0
+}

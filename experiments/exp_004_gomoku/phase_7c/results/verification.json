@@ -1,0 +1,26 @@
+{
+  "official_games": 210,
+  "official_plies": 8395,
+  "wall_seconds": 17552.868445,
+  "independent_replay": 210,
+  "verified_model_hashes": 6,
+  "replayed_pilot_games": 8,
+  "replayed_pilot_prefixes": 24,
+  "cohorts": {
+    "Native": {
+      "games": 74,
+      "unique_trajectories": 63,
+      "seed_blocks": 37
+    },
+    "Stochastic": {
+      "games": 136,
+      "unique_trajectories": 117,
+      "seed_blocks": 68
+    }
+  },
+  "completed": {
+    "games": 210,
+    "game_seconds": 16555.695589398965,
+    "pilot_seconds": 649.8378297016025
+  }
+}

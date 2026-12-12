@@ -1,0 +1,58 @@
+{
+  "games": 180,
+  "positions": 2081,
+  "simulations": 187520,
+  "target_sources": {
+    "multiple_threats": 167,
+    "immediate_win": 180,
+    "search": 1465,
+    "unique_defense": 269
+  },
+  "intervals": {
+    "100": {
+      "games": 100,
+      "winner_1": 58,
+      "plies": 2124,
+      "white_multiple_opportunities": 50,
+      "white_multiple_hits": 50,
+      "black_win_opportunities": 58,
+      "black_win_hits": 58,
+      "black_quiet_opportunities": 437,
+      "black_quiet_hits": 0,
+      "white_quiet_opportunities": 353,
+      "white_quiet_hits": 0,
+      "black_block_opportunities": 42,
+      "black_block_hits": 42,
+      "winner_-1": 42,
+      "black_multiple_opportunities": 41,
+      "black_multiple_hits": 41,
+      "white_win_opportunities": 42,
+      "white_win_hits": 42,
+      "white_block_opportunities": 104,
+      "white_block_hits": 104
+    },
+    "300": {
+      "games": 80,
+      "winner_-1": 37,
+      "plies": 1745,
+      "black_quiet_opportunities": 348,
+      "black_quiet_hits": 0,
+      "white_quiet_opportunities": 327,
+      "white_quiet_hits": 0,
+      "black_block_opportunities": 60,
+      "black_block_hits": 60,
+      "white_block_opportunities": 63,
+      "white_block_hits": 63,
+      "black_multiple_opportunities": 37,
+      "black_multiple_hits": 37,
+      "white_win_opportunities": 37,
+      "white_win_hits": 37,
+      "winner_1": 43,
+      "white_multiple_opportunities": 39,
+      "white_multiple_hits": 39,
+      "black_win_opportunities": 43,
+      "black_win_hits": 43
+    }
+  },
+  "unique_games": 168
+}

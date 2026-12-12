@@ -1,0 +1,7 @@
+cohort,left,right,raw_games,w,d,l,left_black_w,left_black_d,left_black_l,left_white_w,left_white_d,left_white_l,distinct,seed_blocks,paired_score,score_lo,score_hi
+Native,ddqn-enhanced,rapfi,2,1,0,1,1,0,0,0,0,1,2,1,0.5,,
+Native,latest-tactical,rapfi,4,0,0,4,0,0,2,0,0,2,4,2,0.0,,
+Native,rapfi,t31701-p0,4,4,0,0,2,0,0,2,0,0,4,2,1.0,,
+Native,latest-p0,rapfi,4,2,0,2,2,0,0,0,0,2,2,2,0.5,,
+Native,rapfi,t31701-pv,4,2,0,2,1,0,1,1,0,1,4,2,0.5,0.0,1.0
+Native,latest-pv,rapfi,4,4,0,0,2,0,0,2,0,0,2,2,1.0,,

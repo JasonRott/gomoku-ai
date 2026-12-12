@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "rules": "freestyle-15-current-player-v1",
+  "license": "MIT",
+  "models": {
+    "ddqn-enhanced": {
+      "file": "ddqn-enhanced.model.pt",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "sha256": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27",
+      "bytes": 1246333
+    },
+    "az-2400": {
+      "file": "az-2400.model.pt",
+      "kind": "az",
+      "architecture": "az_global_context_v1",
+      "sha256": "e2f2982d905a1a2d8b244705f0a416c7c0aee377061142dfb3c5920daf306732",
+      "bytes": 1280885
+    },
+    "t31701": {
+      "file": "t31701.model.pt",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "sha256": "6ecd958dd42429ed4e63f2c68598939c649a65cad98a937643062abbe28cff4f",
+      "bytes": 1246533
+    },
+    "latest": {
+      "file": "latest.model.pt",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "sha256": "8e06518cc52d74393927cef6224ea177e64bdb2acd481e003be621b4d0ba8655",
+      "bytes": 1246125
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "models": {
+    "ddqn-original": {
+      "path": "experiments/exp_004_gomoku/runs/phase3_extension/original/transition_1000000.model.pt",
+      "sha256": "1582d04ea792c7cca2e437655d35a9392893fce486d7e034cbf437bcbab292bb",
+      "kind": "ddqn",
+      "architecture": "local_v1",
+      "source": "phase_3/enhanced/results/supplementary_evaluation/complete.json"
+    },
+    "az-original": {
+      "path": "tmp/exp004_phase5/formal_4000/latest.model.pt",
+      "sha256": "6055c919e50a83ba020c5a424e046854b94849bc9ea6a811d2d5be5eb08e82aa",
+      "kind": "az",
+      "architecture": "az_global_context_v1",
+      "source": "phase_5/results/formal_4000/checkpoint_manifest.json"
+    },
+    "az-2400": {
+      "path": "tmp/exp004_phase5/enhanced_az/formal/transition_26256.model.pt",
+      "sha256": "e2f2982d905a1a2d8b244705f0a416c7c0aee377061142dfb3c5920daf306732",
+      "kind": "az",
+      "architecture": "az_global_context_v1",
+      "source": "phase_5/results/enhanced/checkpoint_manifest.json"
+    },
+    "ddqn-enhanced": {
+      "path": "experiments/exp_004_gomoku/runs/phase3_extension/enhanced/transition_1000000.model.pt",
+      "sha256": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "source": "phase_3/enhanced/results/supplementary_evaluation/complete.json"
+    },
+    "latest": {
+      "path": "tmp/exp004_phase7/formal/latest.model.pt",
+      "sha256": "8e06518cc52d74393927cef6224ea177e64bdb2acd481e003be621b4d0ba8655",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "source": "phase_7/results/formal/checkpoint_manifest.json"
+    },
+    "t31701": {
+      "path": "tmp/exp004_phase7/formal/transition_31701.model.pt",
+      "sha256": "6ecd958dd42429ed4e63f2c68598939c649a65cad98a937643062abbe28cff4f",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "source": "phase_7/results/formal/checkpoint_manifest.json"
+    }
+  },
+  "rapfi": {
+    "release": "250615",
+    "asset": "https://github.com/dotb1ue/rapfi/releases/download/250615/Rapfi-engine.7z",
+    "sha256": {
+      "Rapfi-engine.7z": "1a3e24024062a153ac079060ee9589a37c6bdd1ecc54fed3908793c519594e05",
+      "pbrain-rapfi-windows-avx2.exe": "1e02497433fb765626f954c895b0b92e057ac12a76c76318abe74d4050914e8e",
+      "config.toml": "32b9180c91247541d399ceef62906d5ffeb48e34eb5f261612987633820d5d3c",
+      "model210901.bin": "2fa08cb15cf240d9533548c3e011b03d46809f6858362e97ee873d0632aa2015",
+      "mix9svqfreestyle_bsmix.bin.lz4": "6bc0d1b0ff8e1d857f7f412923cd458f38f1a435087c91ae71fec3676c23ef62"
+    },
+    "threads": 1,
+    "depth_guard": 99,
+    "hash_memory_bytes": 33554432,
+    "rule": 0,
+    "board_size": 15
+  },
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "torch": "2.13.0+cu130",
+  "seconds": 3.0,
+  "batch": 1,
+  "starting_moves": [],
+  "depth": 225,
+  "simulation_cap": null,
+  "native_random_methods": [
+    "random",
+    "uct",
+    "c2"
+  ],
+  "core": [
+    "t31701-p0",
+    "latest-p0",
+    "t31701-pv",
+    "latest-pv",
+    "latest-tactical"
+  ],
+  "core_target": 100,
+  "native_seed_repeats": 2,
+  "stochastic_max_seed_repeats": 10,
+  "stopping": "fixed seed blocks, adjusted once using pilot cost",
+  "rapfi_stochastic": false
+}

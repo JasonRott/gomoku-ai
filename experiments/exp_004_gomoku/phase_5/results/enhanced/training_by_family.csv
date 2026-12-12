@@ -1,0 +1,16 @@
+through_games,stage,family,games,black,draw,white,positions,mean_plies,target_sources,simulations,unique
+1000,A,General,403,238,0,165,3877,24.853598014888338,"{""search"":2516,""multiple_threats"":332,""immediate_win"":403,""unique_defense"":626}",322048,305
+1000,A,Empty,305,205,0,100,4151,13.60983606557377,"{""search"":3375,""unique_defense"":166,""multiple_threats"":305,""immediate_win"":305}",432000,305
+1000,A,Tactical,292,153,0,139,1476,19.59931506849315,"{""search"":771,""multiple_threats"":270,""immediate_win"":292,""unique_defense"":143}",98688,292
+1200,A,General,89,54,0,35,958,26.786516853932586,"{""search"":608,""unique_defense"":187,""multiple_threats"":74,""immediate_win"":89}",77824,68
+1200,A,Tactical,51,23,0,28,264,19.901960784313726,"{""search"":141,""multiple_threats"":48,""immediate_win"":51,""unique_defense"":24}",18048,51
+1200,A,Empty,60,47,0,13,867,14.45,"{""search"":702,""multiple_threats"":60,""immediate_win"":60,""unique_defense"":45}",89856,60
+2400,B,Empty,715,545,0,170,10259,14.348251748251748,"{""search"":8241,""multiple_threats"":715,""immediate_win"":715,""unique_defense"":588}",1054848,715
+2400,B,General,289,179,0,110,3271,26.501730103806228,"{""search"":2142,""unique_defense"":602,""multiple_threats"":238,""immediate_win"":289}",274176,231
+2400,B,Tactical,196,83,0,113,1133,20.158163265306122,"{""search"":639,""multiple_threats"":175,""immediate_win"":196,""unique_defense"":123}",81792,196
+3000,C,Empty,493,378,0,115,6970,14.137931034482758,"{""search"":5596,""multiple_threats"":493,""immediate_win"":493,""unique_defense"":388}",716288,493
+3000,C,General,51,34,0,17,479,24.745098039215687,"{""search"":313,""multiple_threats"":40,""immediate_win"":51,""unique_defense"":75}",40064,40
+3000,C,Tactical,56,25,0,31,321,20.303571428571427,"{""search"":181,""multiple_threats"":53,""immediate_win"":56,""unique_defense"":31}",23168,56
+4000,C,Empty,795,692,0,103,11220,14.11320754716981,"{""search"":9043,""multiple_threats"":795,""immediate_win"":795,""unique_defense"":587}",1157504,795
+4000,C,General,93,56,0,37,797,24.150537634408604,"{""search"":509,""multiple_threats"":74,""immediate_win"":93,""unique_defense"":121}",65152,66
+4000,C,Tactical,112,57,0,55,538,19.330357142857142,"{""search"":288,""multiple_threats"":96,""immediate_win"":112,""unique_defense"":42}",36864,112

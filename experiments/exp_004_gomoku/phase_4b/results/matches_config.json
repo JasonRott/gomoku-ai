@@ -1,0 +1,442 @@
+{
+  "schema": 1,
+  "baseline": "ccdb71ae74b8cf18ac5f71c66224eb59083e9478",
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "board_size": 15,
+  "positions": {
+    "quiet": [
+      112,
+      113,
+      128,
+      96,
+      127,
+      111
+    ],
+    "middle": [
+      112,
+      113,
+      128,
+      96,
+      127,
+      111,
+      143,
+      97,
+      125,
+      141
+    ],
+    "direct_win": [
+      110,
+      125,
+      111,
+      126,
+      112,
+      127,
+      113,
+      144
+    ],
+    "empty": [],
+    "edge_opening": [
+      0,
+      16
+    ],
+    "unique_block": [
+      109,
+      110,
+      0,
+      111,
+      30,
+      112,
+      64,
+      113
+    ],
+    "late": [
+      56,
+      198,
+      74,
+      1,
+      170,
+      45,
+      195,
+      13,
+      223,
+      102,
+      21,
+      47,
+      126,
+      181,
+      180,
+      156,
+      176,
+      22,
+      79,
+      133,
+      215,
+      76,
+      139,
+      189,
+      116,
+      123,
+      161,
+      5,
+      66,
+      127,
+      192,
+      187,
+      205,
+      164,
+      194,
+      117,
+      46,
+      214,
+      151,
+      152,
+      2,
+      218,
+      211,
+      131,
+      64,
+      121,
+      147,
+      96,
+      14,
+      113,
+      31,
+      16,
+      163,
+      88,
+      159,
+      38,
+      134,
+      138,
+      182,
+      98,
+      70,
+      136,
+      110,
+      158,
+      199,
+      11,
+      81,
+      216,
+      114,
+      42,
+      72,
+      92,
+      50,
+      171,
+      4,
+      90,
+      101,
+      9,
+      207,
+      142,
+      137,
+      150,
+      172,
+      202,
+      8,
+      210,
+      54,
+      69,
+      25,
+      224,
+      19,
+      220,
+      41,
+      125,
+      23,
+      183,
+      106,
+      3,
+      178,
+      140,
+      33,
+      208,
+      43,
+      200,
+      135,
+      53,
+      155,
+      204,
+      128,
+      59,
+      60,
+      144,
+      77,
+      196,
+      0,
+      55,
+      27,
+      107,
+      15,
+      111,
+      37,
+      105,
+      95,
+      146,
+      184,
+      162,
+      174,
+      20,
+      197,
+      165,
+      143,
+      115,
+      52,
+      179,
+      201,
+      30,
+      221,
+      193,
+      35,
+      119,
+      186,
+      109,
+      188,
+      73,
+      99,
+      28,
+      203,
+      65,
+      141,
+      169,
+      209,
+      167,
+      103,
+      63,
+      85,
+      51,
+      122,
+      100,
+      108,
+      34
+    ],
+    "white_diagonal_gap_win": [
+      14,
+      32,
+      210,
+      48,
+      193,
+      80,
+      121,
+      96,
+      154
+    ],
+    "white_boundary_vertical_block": [
+      13,
+      210,
+      28,
+      121,
+      43,
+      154,
+      58
+    ],
+    "black_antidiagonal_win_vs_threat": [
+      42,
+      180,
+      56,
+      181,
+      70,
+      182,
+      84,
+      183
+    ],
+    "white_horizontal_gap_block": [
+      125,
+      210,
+      126,
+      184,
+      128,
+      154,
+      129
+    ],
+    "black_multiple_threats": [
+      16,
+      79,
+      57,
+      80,
+      120,
+      81,
+      224,
+      82
+    ]
+  },
+  "variants": [
+    "Random MCTS",
+    "Tactical MCTS",
+    "Pattern MCTS"
+  ],
+  "seeds": [
+    404,
+    405,
+    406
+  ],
+  "temperature": 50.0,
+  "exploration": "sqrt(2)",
+  "gamma": 1,
+  "candidate_mode": "radius_2",
+  "final_selection": "visits_then_q",
+  "fresh_tree": true,
+  "schedule": [
+    {
+      "opening": "middle",
+      "budget": 256,
+      "seconds": null,
+      "pairs": [
+        [
+          "Random MCTS",
+          "Tactical MCTS"
+        ],
+        [
+          "Random MCTS",
+          "Pattern MCTS"
+        ],
+        [
+          "Tactical MCTS",
+          "Pattern MCTS"
+        ],
+        [
+          "Random MCTS",
+          "Tactical"
+        ],
+        [
+          "Random MCTS",
+          "Pattern Heuristic"
+        ],
+        [
+          "Tactical MCTS",
+          "Tactical"
+        ],
+        [
+          "Tactical MCTS",
+          "Pattern Heuristic"
+        ],
+        [
+          "Pattern MCTS",
+          "Tactical"
+        ],
+        [
+          "Pattern MCTS",
+          "Pattern Heuristic"
+        ]
+      ]
+    },
+    {
+      "opening": "quiet",
+      "budget": 256,
+      "seconds": null,
+      "pairs": [
+        [
+          "Random MCTS",
+          "Tactical MCTS"
+        ],
+        [
+          "Tactical MCTS",
+          "Pattern MCTS"
+        ]
+      ]
+    },
+    {
+      "opening": "middle",
+      "budget": 64,
+      "seconds": null,
+      "pairs": [
+        [
+          "Random MCTS",
+          "Tactical MCTS"
+        ],
+        [
+          "Random MCTS",
+          "Pattern MCTS"
+        ],
+        [
+          "Tactical MCTS",
+          "Pattern MCTS"
+        ]
+      ]
+    },
+    {
+      "opening": "middle",
+      "budget": 1024,
+      "seconds": null,
+      "pairs": [
+        [
+          "Random MCTS",
+          "Tactical MCTS"
+        ]
+      ]
+    },
+    {
+      "opening": "middle",
+      "budget": 1000000,
+      "seconds": 0.5,
+      "pairs": [
+        [
+          "Random MCTS",
+          "Tactical MCTS"
+        ],
+        [
+          "Random MCTS",
+          "Pattern MCTS"
+        ],
+        [
+          "Tactical MCTS",
+          "Pattern MCTS"
+        ],
+        [
+          "Random MCTS",
+          "Tactical"
+        ],
+        [
+          "Random MCTS",
+          "Pattern Heuristic"
+        ],
+        [
+          "Tactical MCTS",
+          "Tactical"
+        ],
+        [
+          "Tactical MCTS",
+          "Pattern Heuristic"
+        ],
+        [
+          "Pattern MCTS",
+          "Tactical"
+        ],
+        [
+          "Pattern MCTS",
+          "Pattern Heuristic"
+        ]
+      ]
+    },
+    {
+      "opening": "middle",
+      "budget": 1000000,
+      "seconds": 2.0,
+      "pairs": [
+        [
+          "Random MCTS",
+          "Tactical MCTS"
+        ],
+        [
+          "Random MCTS",
+          "Pattern MCTS"
+        ],
+        [
+          "Tactical MCTS",
+          "Pattern MCTS"
+        ]
+      ]
+    }
+  ],
+  "match_seeds": {
+    "quiet": 5904,
+    "middle": 5905
+  },
+  "external": [
+    "Tactical",
+    "Pattern Heuristic"
+  ]
+}

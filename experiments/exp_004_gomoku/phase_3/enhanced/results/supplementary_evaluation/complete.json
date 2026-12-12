@@ -1,0 +1,607 @@
+{
+  "seed": 406,
+  "openings": [
+    [
+      "empty",
+      0,
+      []
+    ],
+    [
+      "concentrated",
+      0,
+      [
+        125,
+        129,
+        113,
+        95,
+        112,
+        140
+      ]
+    ],
+    [
+      "uniform",
+      0,
+      [
+        40,
+        32,
+        102,
+        168,
+        0,
+        89
+      ]
+    ],
+    [
+      "concentrated",
+      1,
+      [
+        84,
+        113,
+        83,
+        95,
+        110,
+        143
+      ]
+    ],
+    [
+      "uniform",
+      1,
+      [
+        198,
+        215,
+        97,
+        57,
+        223,
+        49
+      ]
+    ],
+    [
+      "concentrated",
+      2,
+      [
+        83,
+        127,
+        141,
+        143,
+        80,
+        114
+      ]
+    ],
+    [
+      "uniform",
+      2,
+      [
+        60,
+        53,
+        29,
+        132,
+        91,
+        186
+      ]
+    ]
+  ],
+  "models": {
+    "original_1000000": {
+      "path": "runs/phase3_extension/original/transition_1000000.model.pt",
+      "sha256": "1582d04ea792c7cca2e437655d35a9392893fce486d7e034cbf437bcbab292bb",
+      "schema": 1,
+      "rules": "freestyle-15-current-player-v1",
+      "kind": "ddqn",
+      "config": {
+        "width": 64,
+        "blocks": 4,
+        "lr": 0.0001,
+        "batch": 256,
+        "capacity": 200000,
+        "warmup": 5000,
+        "target_every": 1000,
+        "update_every": 4,
+        "epsilon_steps": 500000,
+        "simulations": 64,
+        "round_games": 20,
+        "round_updates": 100,
+        "temperature_plies": 20,
+        "l2": 0.0001,
+        "seed": 404
+      },
+      "stats": {
+        "games": 44272,
+        "transitions": 1000008,
+        "updates": 248753,
+        "wall_seconds": 4870.0209576990455,
+        "loss": 0.012280776724219322,
+        "round_games": 0,
+        "pending_updates": 0
+      },
+      "torch": "2.13.0+cu130",
+      "cuda": "13.0",
+      "architecture": "local_v1",
+      "training_mode": "original"
+    },
+    "original_333652": {
+      "path": "runs/phase3_extension/original/transition_333652.model.pt",
+      "sha256": "7bf144ecff05680644bbfabb0e9c6b331e98b16629950f73e63af200a841d29f",
+      "schema": 1,
+      "rules": "freestyle-15-current-player-v1",
+      "kind": "ddqn",
+      "config": {
+        "width": 64,
+        "blocks": 4,
+        "lr": 0.0001,
+        "batch": 256,
+        "capacity": 200000,
+        "warmup": 5000,
+        "target_every": 1000,
+        "update_every": 4,
+        "epsilon_steps": 500000,
+        "simulations": 64,
+        "round_games": 20,
+        "round_updates": 100,
+        "temperature_plies": 20,
+        "l2": 0.0001,
+        "seed": 404
+      },
+      "stats": {
+        "games": 10000,
+        "transitions": 333652,
+        "updates": 82164,
+        "wall_seconds": 1670.4786260994151,
+        "loss": 0.018778398633003235,
+        "round_games": 0,
+        "pending_updates": 0
+      },
+      "torch": "2.13.0+cu130",
+      "cuda": "13.0",
+      "architecture": "local_v1",
+      "training_mode": "original"
+    },
+    "original_750000": {
+      "path": "runs/phase3_extension/original/transition_750000.model.pt",
+      "sha256": "4260f3d73879ff18735ccff53c3289715fb9f3f5814732300a0c10acfbbc4a4c",
+      "schema": 1,
+      "rules": "freestyle-15-current-player-v1",
+      "kind": "ddqn",
+      "config": {
+        "width": 64,
+        "blocks": 4,
+        "lr": 0.0001,
+        "batch": 256,
+        "capacity": 200000,
+        "warmup": 5000,
+        "target_every": 1000,
+        "update_every": 4,
+        "epsilon_steps": 500000,
+        "simulations": 64,
+        "round_games": 20,
+        "round_updates": 100,
+        "temperature_plies": 20,
+        "l2": 0.0001,
+        "seed": 404
+      },
+      "stats": {
+        "games": 33348,
+        "transitions": 750012,
+        "updates": 186254,
+        "wall_seconds": 3674.949764499441,
+        "loss": 0.01013363478705287,
+        "round_games": 0,
+        "pending_updates": 0
+      },
+      "torch": "2.13.0+cu130",
+      "cuda": "13.0",
+      "architecture": "local_v1",
+      "training_mode": "original"
+    },
+    "enhanced_1000000": {
+      "path": "runs/phase3_extension/enhanced/transition_1000000.model.pt",
+      "sha256": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27",
+      "schema": 1,
+      "rules": "freestyle-15-current-player-v1",
+      "kind": "ddqn",
+      "config": {
+        "width": 64,
+        "blocks": 4,
+        "lr": 0.0001,
+        "batch": 256,
+        "capacity": 200000,
+        "warmup": 5000,
+        "target_every": 1000,
+        "update_every": 4,
+        "epsilon_steps": 500000,
+        "simulations": 64,
+        "round_games": 20,
+        "round_updates": 100,
+        "temperature_plies": 20,
+        "l2": 0.0001,
+        "seed": 404,
+        "global_context": true,
+        "clip_target": true
+      },
+      "stats": {
+        "games": 49747,
+        "transitions": 1000004,
+        "updates": 248752,
+        "wall_seconds": 6956.415703100152,
+        "loss": 0.005752691067755222
+      },
+      "torch": "2.13.0+cu130",
+      "cuda": "13.0",
+      "architecture": "global_context_v1",
+      "training_mode": "enhanced",
+      "features": {
+        "global_context": true,
+        "clip_target": true,
+        "opponents": true,
+        "curriculum": true,
+        "guidance": true,
+        "historical": true,
+        "temperature": 50.0
+      }
+    },
+    "enhanced_333652": {
+      "path": "runs/phase3_extension/enhanced/transition_333652.model.pt",
+      "sha256": "e40f4da1bfb708b8c28da714c9661047bcfe0a3b93a3cbe3f182f15a8077d151",
+      "schema": 1,
+      "rules": "freestyle-15-current-player-v1",
+      "kind": "ddqn",
+      "config": {
+        "width": 64,
+        "blocks": 4,
+        "lr": 0.0001,
+        "batch": 256,
+        "capacity": 200000,
+        "warmup": 5000,
+        "target_every": 1000,
+        "update_every": 4,
+        "epsilon_steps": 500000,
+        "simulations": 64,
+        "round_games": 20,
+        "round_updates": 100,
+        "temperature_plies": 20,
+        "l2": 0.0001,
+        "seed": 404,
+        "global_context": true,
+        "clip_target": true
+      },
+      "stats": {
+        "games": 19460,
+        "transitions": 333652,
+        "updates": 82164,
+        "wall_seconds": 2907.936524399556,
+        "loss": 0.006600192631594837
+      },
+      "torch": "2.13.0+cu130",
+      "cuda": "13.0",
+      "architecture": "global_context_v1",
+      "training_mode": "enhanced",
+      "features": {
+        "global_context": true,
+        "clip_target": true,
+        "opponents": true,
+        "curriculum": true,
+        "guidance": true,
+        "historical": true,
+        "temperature": 50.0
+      }
+    },
+    "enhanced_500000": {
+      "path": "runs/phase3_extension/enhanced/transition_500000.model.pt",
+      "sha256": "41c27041c52894b57fc5892f027a0d4f012144c255f1b2e38ccf788d39219a94",
+      "schema": 1,
+      "rules": "freestyle-15-current-player-v1",
+      "kind": "ddqn",
+      "config": {
+        "width": 64,
+        "blocks": 4,
+        "lr": 0.0001,
+        "batch": 256,
+        "capacity": 200000,
+        "warmup": 5000,
+        "target_every": 1000,
+        "update_every": 4,
+        "epsilon_steps": 500000,
+        "simulations": 64,
+        "round_games": 20,
+        "round_updates": 100,
+        "temperature_plies": 20,
+        "l2": 0.0001,
+        "seed": 404,
+        "global_context": true,
+        "clip_target": true
+      },
+      "stats": {
+        "games": 28021,
+        "transitions": 500025,
+        "updates": 123757,
+        "wall_seconds": 3966.715163799934,
+        "loss": 0.005318103875550959
+      },
+      "torch": "2.13.0+cu130",
+      "cuda": "13.0",
+      "architecture": "global_context_v1",
+      "training_mode": "enhanced",
+      "features": {
+        "global_context": true,
+        "clip_target": true,
+        "opponents": true,
+        "curriculum": true,
+        "guidance": true,
+        "historical": true,
+        "temperature": 50.0
+      }
+    },
+    "enhanced_750000": {
+      "path": "runs/phase3_extension/enhanced/transition_750000.model.pt",
+      "sha256": "07463d6b30631207946cdcdd562d26e22063cd3d3114abdd07c6fa9e0018b5e3",
+      "schema": 1,
+      "rules": "freestyle-15-current-player-v1",
+      "kind": "ddqn",
+      "config": {
+        "width": 64,
+        "blocks": 4,
+        "lr": 0.0001,
+        "batch": 256,
+        "capacity": 200000,
+        "warmup": 5000,
+        "target_every": 1000,
+        "update_every": 4,
+        "epsilon_steps": 500000,
+        "simulations": 64,
+        "round_games": 20,
+        "round_updates": 100,
+        "temperature_plies": 20,
+        "l2": 0.0001,
+        "seed": 404,
+        "global_context": true,
+        "clip_target": true
+      },
+      "stats": {
+        "games": 39372,
+        "transitions": 750018,
+        "updates": 186255,
+        "wall_seconds": 5462.424032399431,
+        "loss": 0.008304980769753455
+      },
+      "torch": "2.13.0+cu130",
+      "cuda": "13.0",
+      "architecture": "global_context_v1",
+      "training_mode": "enhanced",
+      "features": {
+        "global_context": true,
+        "clip_target": true,
+        "opponents": true,
+        "curriculum": true,
+        "guidance": true,
+        "historical": true,
+        "temperature": 50.0
+      }
+    }
+  },
+  "classical_config": {
+    "depth": 4,
+    "nodes": 1000,
+    "seconds": null,
+    "radius": 2,
+    "full": false,
+    "tt_size": 4096,
+    "weights": [
+      [
+        "five",
+        100000
+      ],
+      [
+        "open_four",
+        9000
+      ],
+      [
+        "closed_four",
+        650
+      ],
+      [
+        "broken_four_open",
+        650
+      ],
+      [
+        "broken_four_closed",
+        650
+      ],
+      [
+        "straight_three",
+        120
+      ],
+      [
+        "broken_three",
+        100
+      ],
+      [
+        "open_two",
+        12
+      ],
+      [
+        "double_three",
+        250
+      ],
+      [
+        "four_three",
+        950
+      ],
+      [
+        "double_four",
+        3500
+      ]
+    ],
+    "cancelled": null
+  },
+  "searches": {
+    "AB200": {
+      "depth": 4,
+      "nodes": 200,
+      "seconds": null,
+      "radius": 2,
+      "full": false,
+      "tt_size": 4096,
+      "weights": [
+        [
+          "five",
+          100000
+        ],
+        [
+          "open_four",
+          9000
+        ],
+        [
+          "closed_four",
+          650
+        ],
+        [
+          "broken_four_open",
+          650
+        ],
+        [
+          "broken_four_closed",
+          650
+        ],
+        [
+          "straight_three",
+          120
+        ],
+        [
+          "broken_three",
+          100
+        ],
+        [
+          "open_two",
+          12
+        ],
+        [
+          "double_three",
+          250
+        ],
+        [
+          "four_three",
+          950
+        ],
+        [
+          "double_four",
+          3500
+        ]
+      ],
+      "cancelled": null
+    },
+    "AB1000": {
+      "depth": 4,
+      "nodes": 1000,
+      "seconds": null,
+      "radius": 2,
+      "full": false,
+      "tt_size": 4096,
+      "weights": [
+        [
+          "five",
+          100000
+        ],
+        [
+          "open_four",
+          9000
+        ],
+        [
+          "closed_four",
+          650
+        ],
+        [
+          "broken_four_open",
+          650
+        ],
+        [
+          "broken_four_closed",
+          650
+        ],
+        [
+          "straight_three",
+          120
+        ],
+        [
+          "broken_three",
+          100
+        ],
+        [
+          "open_two",
+          12
+        ],
+        [
+          "double_three",
+          250
+        ],
+        [
+          "four_three",
+          950
+        ],
+        [
+          "double_four",
+          3500
+        ]
+      ],
+      "cancelled": null
+    },
+    "AB10000": {
+      "depth": 4,
+      "nodes": 10000,
+      "seconds": null,
+      "radius": 2,
+      "full": false,
+      "tt_size": 4096,
+      "weights": [
+        [
+          "five",
+          100000
+        ],
+        [
+          "open_four",
+          9000
+        ],
+        [
+          "closed_four",
+          650
+        ],
+        [
+          "broken_four_open",
+          650
+        ],
+        [
+          "broken_four_closed",
+          650
+        ],
+        [
+          "straight_three",
+          120
+        ],
+        [
+          "broken_three",
+          100
+        ],
+        [
+          "open_two",
+          12
+        ],
+        [
+          "double_three",
+          250
+        ],
+        [
+          "four_three",
+          950
+        ],
+        [
+          "double_four",
+          3500
+        ]
+      ],
+      "cancelled": null
+    }
+  },
+  "device": "cuda",
+  "workers": 10,
+  "torch": "2.13.0+cu130",
+  "source_commit": "da9b9da72ce656798d3c194fd0bc093f1075ced5",
+  "source_games_sha256": "442416b3e2b63507aae336de847e96978694226f52bc97e59bc82014370a6c94",
+  "elo": "mean 1000, ridge 0.001"
+}

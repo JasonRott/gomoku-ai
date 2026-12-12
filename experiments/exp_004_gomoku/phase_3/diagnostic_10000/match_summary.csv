@@ -1,0 +1,64 @@
+episode,opponent,ddqn_role,games,wins,draws,losses,mean_plies
+0,Pattern Heuristic,Black,15,0,0,15,14.133333333333333
+0,Pattern Heuristic,Overall,30,0,0,30,13.633333333333333
+0,Pattern Heuristic,White,15,0,0,15,13.133333333333333
+0,Random,Black,15,14,0,1,79.2
+0,Random,Overall,30,28,0,2,75.23333333333333
+0,Random,White,15,14,0,1,71.26666666666667
+0,Tactical,Black,15,0,0,15,20.0
+0,Tactical,Overall,30,0,0,30,19.166666666666668
+0,Tactical,White,15,0,0,15,18.333333333333332
+100,Pattern Heuristic,Black,15,0,0,15,15.733333333333333
+100,Pattern Heuristic,Overall,30,0,0,30,14.433333333333334
+100,Pattern Heuristic,White,15,0,0,15,13.133333333333333
+100,Random,Black,15,15,0,0,23.4
+100,Random,Overall,30,30,0,0,21.1
+100,Random,White,15,15,0,0,18.8
+100,Tactical,Black,15,3,0,12,20.466666666666665
+100,Tactical,Overall,30,5,0,25,19.866666666666667
+100,Tactical,White,15,2,0,13,19.266666666666666
+500,Pattern Heuristic,Black,15,0,0,15,14.666666666666666
+500,Pattern Heuristic,Overall,30,0,0,30,14.033333333333333
+500,Pattern Heuristic,White,15,0,0,15,13.4
+500,Random,Black,15,15,0,0,17.666666666666668
+500,Random,Overall,30,30,0,0,17.9
+500,Random,White,15,15,0,0,18.133333333333333
+500,Tactical,Black,15,6,0,9,20.133333333333333
+500,Tactical,Overall,30,9,0,21,19.8
+500,Tactical,White,15,3,0,12,19.466666666666665
+1000,Pattern Heuristic,Black,15,0,0,15,14.266666666666667
+1000,Pattern Heuristic,Overall,30,0,0,30,13.633333333333333
+1000,Pattern Heuristic,White,15,0,0,15,13.0
+1000,Random,Black,15,15,0,0,21.533333333333335
+1000,Random,Overall,30,30,0,0,22.833333333333332
+1000,Random,White,15,15,0,0,24.133333333333333
+1000,Tactical,Black,15,3,0,12,19.4
+1000,Tactical,Overall,30,6,0,24,18.633333333333333
+1000,Tactical,White,15,3,0,12,17.866666666666667
+2000,Pattern Heuristic,Black,15,0,0,15,14.266666666666667
+2000,Pattern Heuristic,Overall,30,0,0,30,13.566666666666666
+2000,Pattern Heuristic,White,15,0,0,15,12.866666666666667
+2000,Random,Black,15,15,0,0,28.066666666666666
+2000,Random,Overall,30,30,0,0,28.366666666666667
+2000,Random,White,15,15,0,0,28.666666666666668
+2000,Tactical,Black,15,4,0,11,18.933333333333334
+2000,Tactical,Overall,30,7,0,23,18.666666666666668
+2000,Tactical,White,15,3,0,12,18.4
+5000,Pattern Heuristic,Black,15,1,0,14,15.8
+5000,Pattern Heuristic,Overall,30,1,0,29,14.6
+5000,Pattern Heuristic,White,15,0,0,15,13.4
+5000,Random,Black,15,15,0,0,18.6
+5000,Random,Overall,30,30,0,0,21.433333333333334
+5000,Random,White,15,15,0,0,24.266666666666666
+5000,Tactical,Black,15,7,0,8,21.933333333333334
+5000,Tactical,Overall,30,15,0,15,20.8
+5000,Tactical,White,15,8,0,7,19.666666666666668
+10000,Pattern Heuristic,Black,15,0,0,15,14.8
+10000,Pattern Heuristic,Overall,30,0,0,30,14.1
+10000,Pattern Heuristic,White,15,0,0,15,13.4
+10000,Random,Black,15,15,0,0,18.466666666666665
+10000,Random,Overall,30,30,0,0,18.233333333333334
+10000,Random,White,15,15,0,0,18.0
+10000,Tactical,Black,15,13,0,2,18.733333333333334
+10000,Tactical,Overall,30,25,0,5,17.933333333333334
+10000,Tactical,White,15,12,0,3,17.133333333333333

@@ -1,0 +1,21 @@
+{
+  "policy": "t31701-p0",
+  "budget": 512,
+  "seconds": 1.0583723997697234,
+  "buckets": {
+    "selection": {
+      "line_events": 7610,
+      "inclusive_seconds": 0.08022122271358967
+    },
+    "expansion": {
+      "line_events": 17882,
+      "inclusive_seconds": 0.06256742123514414
+    },
+    "backup": {
+      "line_events": 6600,
+      "inclusive_seconds": 0.008810707367956638
+    }
+  },
+  "neural_requests": 511,
+  "repeated_board_and_player": 15
+}

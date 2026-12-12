@@ -1,0 +1,101 @@
+lane,checkpoint,subject,opponent,opening,games,W,D,L,score
+sim,0,E-0,Random,quiet_core,2,2,0,0,1.0
+sim,0,E-0,Random,corner_edge,2,2,0,0,1.0
+sim,0,E-0,Random,distributed,2,2,0,0,1.0
+sim,0,E-0,Tactical,quiet_core,2,2,0,0,1.0
+sim,0,E-0,Tactical,corner_edge,2,2,0,0,1.0
+sim,0,E-0,Tactical,distributed,2,2,0,0,1.0
+sim,0,E-0,Pattern Heuristic,quiet_core,2,1,0,1,0.5
+sim,0,E-0,Pattern Heuristic,corner_edge,2,1,0,1,0.5
+sim,0,E-0,Pattern Heuristic,distributed,2,1,0,1,0.5
+sim,0,E-0,C2 Tactical-filtered MCTS,quiet_core,2,2,0,0,1.0
+sim,0,E-0,C2 Tactical-filtered MCTS,corner_edge,2,2,0,0,1.0
+sim,0,E-0,C2 Tactical-filtered MCTS,distributed,2,2,0,0,1.0
+sim,0,E-0,O-1000,quiet_core,2,2,0,0,1.0
+sim,0,E-0,O-1000,corner_edge,2,2,0,0,1.0
+sim,0,E-0,O-1000,distributed,2,2,0,0,1.0
+sim,0,E-0,O-4000,quiet_core,2,2,0,0,1.0
+sim,0,E-0,O-4000,corner_edge,2,2,0,0,1.0
+sim,0,E-0,O-4000,distributed,2,2,0,0,1.0
+sim,0,E-0,DDQN,quiet_core,2,2,0,0,1.0
+sim,0,E-0,DDQN,corner_edge,2,0,0,2,0.0
+sim,0,E-0,DDQN,distributed,2,1,0,1,0.5
+sim,1000,E-1000,Random,quiet_core,2,2,0,0,1.0
+sim,1000,E-1000,Random,corner_edge,2,2,0,0,1.0
+sim,1000,E-1000,Random,distributed,2,2,0,0,1.0
+sim,1000,E-1000,Tactical,quiet_core,2,2,0,0,1.0
+sim,1000,E-1000,Tactical,corner_edge,2,2,0,0,1.0
+sim,1000,E-1000,Tactical,distributed,2,2,0,0,1.0
+sim,1000,E-1000,Pattern Heuristic,quiet_core,2,1,0,1,0.5
+sim,1000,E-1000,Pattern Heuristic,corner_edge,2,1,0,1,0.5
+sim,1000,E-1000,Pattern Heuristic,distributed,2,1,0,1,0.5
+sim,1000,E-1000,C2 Tactical-filtered MCTS,quiet_core,2,2,0,0,1.0
+sim,1000,E-1000,C2 Tactical-filtered MCTS,corner_edge,2,2,0,0,1.0
+sim,1000,E-1000,C2 Tactical-filtered MCTS,distributed,2,2,0,0,1.0
+sim,1000,E-1000,O-1000,quiet_core,2,2,0,0,1.0
+sim,1000,E-1000,O-1000,corner_edge,2,2,0,0,1.0
+sim,1000,E-1000,O-1000,distributed,2,2,0,0,1.0
+sim,1000,E-1000,O-4000,quiet_core,2,2,0,0,1.0
+sim,1000,E-1000,O-4000,corner_edge,2,2,0,0,1.0
+sim,1000,E-1000,O-4000,distributed,2,2,0,0,1.0
+sim,1000,E-1000,DDQN,quiet_core,2,0,0,2,0.0
+sim,1000,E-1000,DDQN,corner_edge,2,0,0,2,0.0
+sim,1000,E-1000,DDQN,distributed,2,1,0,1,0.5
+sim,2400,E-2400,Random,quiet_core,2,2,0,0,1.0
+sim,2400,E-2400,Random,corner_edge,2,2,0,0,1.0
+sim,2400,E-2400,Random,distributed,2,2,0,0,1.0
+sim,2400,E-2400,Tactical,quiet_core,2,2,0,0,1.0
+sim,2400,E-2400,Tactical,corner_edge,2,2,0,0,1.0
+sim,2400,E-2400,Tactical,distributed,2,2,0,0,1.0
+sim,2400,E-2400,Pattern Heuristic,quiet_core,2,1,0,1,0.5
+sim,2400,E-2400,Pattern Heuristic,corner_edge,2,1,0,1,0.5
+sim,2400,E-2400,Pattern Heuristic,distributed,2,1,0,1,0.5
+sim,2400,E-2400,C2 Tactical-filtered MCTS,quiet_core,2,2,0,0,1.0
+sim,2400,E-2400,C2 Tactical-filtered MCTS,corner_edge,2,2,0,0,1.0
+sim,2400,E-2400,C2 Tactical-filtered MCTS,distributed,2,2,0,0,1.0
+sim,2400,E-2400,O-1000,quiet_core,2,2,0,0,1.0
+sim,2400,E-2400,O-1000,corner_edge,2,2,0,0,1.0
+sim,2400,E-2400,O-1000,distributed,2,2,0,0,1.0
+sim,2400,E-2400,O-4000,quiet_core,2,2,0,0,1.0
+sim,2400,E-2400,O-4000,corner_edge,2,2,0,0,1.0
+sim,2400,E-2400,O-4000,distributed,2,2,0,0,1.0
+sim,2400,E-2400,DDQN,quiet_core,2,1,0,1,0.5
+sim,2400,E-2400,DDQN,corner_edge,2,0,0,2,0.0
+sim,2400,E-2400,DDQN,distributed,2,1,0,1,0.5
+sim,4000,E-4000,Random,quiet_core,2,2,0,0,1.0
+sim,4000,E-4000,Random,corner_edge,2,2,0,0,1.0
+sim,4000,E-4000,Random,distributed,2,2,0,0,1.0
+sim,4000,E-4000,Tactical,quiet_core,2,2,0,0,1.0
+sim,4000,E-4000,Tactical,corner_edge,2,2,0,0,1.0
+sim,4000,E-4000,Tactical,distributed,2,2,0,0,1.0
+sim,4000,E-4000,Pattern Heuristic,quiet_core,2,1,0,1,0.5
+sim,4000,E-4000,Pattern Heuristic,corner_edge,2,0,0,2,0.0
+sim,4000,E-4000,Pattern Heuristic,distributed,2,1,0,1,0.5
+sim,4000,E-4000,C2 Tactical-filtered MCTS,quiet_core,2,2,0,0,1.0
+sim,4000,E-4000,C2 Tactical-filtered MCTS,corner_edge,2,2,0,0,1.0
+sim,4000,E-4000,C2 Tactical-filtered MCTS,distributed,2,2,0,0,1.0
+sim,4000,E-4000,O-1000,quiet_core,2,2,0,0,1.0
+sim,4000,E-4000,O-1000,corner_edge,2,2,0,0,1.0
+sim,4000,E-4000,O-1000,distributed,2,2,0,0,1.0
+sim,4000,E-4000,O-4000,quiet_core,2,2,0,0,1.0
+sim,4000,E-4000,O-4000,corner_edge,2,2,0,0,1.0
+sim,4000,E-4000,O-4000,distributed,2,2,0,0,1.0
+sim,4000,E-4000,DDQN,quiet_core,2,0,0,2,0.0
+sim,4000,E-4000,DDQN,corner_edge,2,0,0,2,0.0
+sim,4000,E-4000,DDQN,distributed,2,1,0,1,0.5
+sim,4000,R-4000,Random,quiet_core,2,2,0,0,1.0
+sim,4000,R-4000,Random,corner_edge,2,2,0,0,1.0
+sim,4000,R-4000,Pattern Heuristic,quiet_core,2,0,0,2,0.0
+sim,4000,R-4000,Pattern Heuristic,corner_edge,2,0,0,2,0.0
+sim,4000,R-4000,O-4000,quiet_core,2,2,0,0,1.0
+sim,4000,R-4000,O-4000,corner_edge,2,2,0,0,1.0
+sim,4000,P-4000,Random,quiet_core,2,2,0,0,1.0
+sim,4000,P-4000,Random,corner_edge,2,2,0,0,1.0
+sim,4000,P-4000,Pattern Heuristic,quiet_core,2,1,0,1,0.5
+sim,4000,P-4000,Pattern Heuristic,corner_edge,2,0,0,2,0.0
+sim,4000,P-4000,O-4000,quiet_core,2,2,0,0,1.0
+sim,4000,P-4000,O-4000,corner_edge,2,2,0,0,1.0
+time,4000,E-4000,O-4000,quiet_core,2,2,0,0,1.0
+time,4000,E-4000,O-4000,corner_edge,2,2,0,0,1.0
+time,4000,E-4000,C2 Tactical-filtered MCTS,quiet_core,2,2,0,0,1.0
+time,4000,E-4000,C2 Tactical-filtered MCTS,corner_edge,2,2,0,0,1.0

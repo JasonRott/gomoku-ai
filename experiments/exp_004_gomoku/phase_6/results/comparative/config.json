@@ -1,0 +1,1229 @@
+{
+  "sources": {
+    "tmp/exp004_final/comparative/games.csv": "4dad9f4554d19f8268bddac1f6599beecf69c46b458263bef194b746bd2dfd6d",
+    "tmp/exp004_final/comparative/decisions.csv": "4a436c3734d2c009f50376711694edb31dec0cd654de306552f5856b4efff94b",
+    "tmp/exp004_final/comparative/config.json": "11483996ece988a0b1fde71b42e2dc37929268aadef82d0464e05e6a2ad4b7a7",
+    "tmp/exp004_final/neural/games.csv": "cb58b5eaf58f942793d8c1758b7aa60240b4447ee63a1957e8ac456f82b88ed1",
+    "tmp/exp004_final/neural/decisions.csv": "d31d493e3df7de7f9b76865e90051a9be8545c76d900d970b7a2483af09d8447",
+    "tmp/exp004_final/neural/config.json": "691ed4bffed6bdcaf8fd5efa1423e1669c59bc9eb787202823326d024212dec4",
+    "experiments\\exp_004_gomoku\\phase_5\\results\\search_effectiveness\\games.csv": "cd1a4d9a5ab308c66965d551f5fc7730bdf2e1d5dd69efec43ca3fd4d61ced31",
+    "experiments\\exp_004_gomoku\\phase_5\\results\\search_effectiveness\\decisions.csv": "c359696c3128c394b5de75d25595d057f64726810c1bf32efadffbef2650bbef",
+    "experiments\\exp_004_gomoku\\phase_5\\results\\search_effectiveness\\match_config.json": "8f0f9ec31a2009b250236b23dffe9679557fa61032bbfa628c71f961efeb98ce",
+    "experiments\\exp_004_gomoku\\phase_3\\enhanced\\results\\supplementary_evaluation\\complete.json": "a4818799342fd65d54cac7d60f8b0c04a299a368f438fe948b2e423d93f32e80",
+    "experiments\\exp_004_gomoku\\phase_3\\enhanced\\results\\supplementary_evaluation\\games.csv": "542d11c67cadf551c2b392ca44702977000ebfcb61c0c925360e1c4b531a89c1",
+    "experiments\\exp_004_gomoku\\phase_5\\results\\formal_4000\\games.csv": "04166fe73a13889724de9a133f2ffe1f126d15991f8389a39780398a585f1a58",
+    "experiments\\exp_004_gomoku\\phase_5\\results\\formal_4000\\decisions.csv": "62ae2ae6b574914419d9747744d533bf15f736ab181b679b89e09964c823f8fc",
+    "experiments\\exp_004_gomoku\\phase_5\\results\\formal_4000\\evaluation_config.json": "289067327f3776f71fec93f028ec63fe3da4141e9c27d7394486945f02a55697",
+    "experiments\\exp_004_gomoku\\phase_5\\results\\enhanced\\games.csv": "dc26d5e4393fac1b354854b53d24453a717a156f8324f7c667bf4eed9b8714ab",
+    "experiments\\exp_004_gomoku\\phase_5\\results\\enhanced\\decisions.csv": "df7fd10853de8fb2698cef0884465439f7cf42e38aeec6f9400bc7c021c83516",
+    "experiments\\exp_004_gomoku\\phase_5\\results\\enhanced\\evaluation_config.json": "901aea400a2d2bd2fba06494590771589cf8fdac1859ab524c1d6e7cf2272108"
+  },
+  "runs": {
+    "comparative": {
+      "starts": {
+        "quiet_03": [
+          128,
+          218,
+          176,
+          67,
+          2,
+          78,
+          63,
+          66,
+          224,
+          73,
+          193,
+          38,
+          69,
+          14,
+          79,
+          173,
+          143,
+          194,
+          65,
+          219
+        ],
+        "quiet_04": [
+          89,
+          57,
+          191,
+          223,
+          77,
+          52,
+          1,
+          146,
+          47,
+          100,
+          67,
+          134,
+          175,
+          164,
+          9,
+          124,
+          27,
+          163,
+          65,
+          204,
+          110,
+          30,
+          66
+        ]
+      },
+      "seeds": {
+        "quiet_03": 620321,
+        "quiet_04": 620322
+      },
+      "schedule": [
+        [
+          [
+            "time/0.1",
+            "DDQN",
+            "raw:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "DDQN",
+            "raw:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/0.1",
+            "DDQN",
+            "raw:2400",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/0.1",
+            "DDQN",
+            "raw:2400",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/0.1",
+            "DDQN",
+            "Pattern Heuristic",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "DDQN",
+            "Pattern Heuristic",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/0.1",
+            "DDQN",
+            "Pattern Heuristic",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/0.1",
+            "DDQN",
+            "Pattern Heuristic",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/0.1",
+            "Alpha-Beta",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "Alpha-Beta",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/0.1",
+            "Alpha-Beta",
+            "DDQN",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/0.1",
+            "Alpha-Beta",
+            "DDQN",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/0.1",
+            "C2",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "C2",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/0.1",
+            "C2",
+            "DDQN",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/0.1",
+            "C2",
+            "DDQN",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/0.1",
+            "pure:2400",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "pure:2400",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/0.1",
+            "pure:2400",
+            "DDQN",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/0.1",
+            "pure:2400",
+            "DDQN",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/0.1",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/0.1",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/0.1",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            true
+          ]
+        ],
+        [
+          [
+            "time/1",
+            "Alpha-Beta",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "Alpha-Beta",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "Alpha-Beta",
+            "DDQN",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/1",
+            "Alpha-Beta",
+            "DDQN",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/1",
+            "Alpha-Beta",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "Alpha-Beta",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "Alpha-Beta",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/1",
+            "Alpha-Beta",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/1",
+            "C2",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "C2",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "C2",
+            "DDQN",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/1",
+            "C2",
+            "DDQN",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/1",
+            "pure:2400",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "pure:2400",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "pure:2400",
+            "DDQN",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/1",
+            "pure:2400",
+            "DDQN",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/1",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/1",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/1",
+            "enhanced:2400",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "enhanced:2400",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "enhanced:2400",
+            "DDQN",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/1",
+            "enhanced:2400",
+            "DDQN",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/1",
+            "enhanced:2400",
+            "raw:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "enhanced:2400",
+            "raw:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "enhanced:2400",
+            "raw:2400",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/1",
+            "enhanced:2400",
+            "raw:2400",
+            "quiet_04",
+            620322,
+            true
+          ]
+        ],
+        [
+          [
+            "time/5",
+            "Alpha-Beta",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/5",
+            "Alpha-Beta",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/5",
+            "Alpha-Beta",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/5",
+            "Alpha-Beta",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/5",
+            "Alpha-Beta",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/5",
+            "Alpha-Beta",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/5",
+            "enhanced:2400",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/5",
+            "enhanced:2400",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ]
+        ],
+        [
+          [
+            "sim/128",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "sim/128",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "sim/128",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "sim/128",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            true
+          ]
+        ],
+        [
+          [
+            "sim/2048",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "sim/2048",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "sim/2048",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "sim/2048",
+            "pure:2400",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            true
+          ]
+        ]
+      ],
+      "manifests": {
+        "2400": {
+          "file": "transition_26256.model.pt",
+          "metadata": {
+            "schema": 1,
+            "rules": "freestyle-15-current-player-v1",
+            "kind": "az",
+            "config": {
+              "width": 64,
+              "blocks": 4,
+              "lr": 0.0001,
+              "l2": 0.0001,
+              "capacity": 10000,
+              "warmup": 2048,
+              "batch": 256,
+              "replay_ratio": 8,
+              "round_games": 20,
+              "formal_budget": 4000,
+              "seed": 7864,
+              "simulations": 128,
+              "inference_batch": 20,
+              "pilot": false,
+              "enhanced": true,
+              "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+            },
+            "stats": {
+              "games": 2400,
+              "transitions": 26256,
+              "updates": 756,
+              "version": 109,
+              "update_credit": 128,
+              "eligible": 24208,
+              "evictions": 16256,
+              "selfplay_seconds": 1025.389425395988,
+              "update_seconds": 16.14844680018723,
+              "active_seconds": 1074.233215102926,
+              "simulations": 2449280
+            },
+            "torch": "2.13.0+cu130",
+            "cuda": "13.0",
+            "architecture": "az_global_context_v1",
+            "training_mode": "enhanced_az_v1"
+          },
+          "sha256": {
+            "transition_26256.model.pt": "e2f2982d905a1a2d8b244705f0a416c7c0aee377061142dfb3c5920daf306732",
+            "transition_26256.resume.pt": "39ce138284e5fcecf9254a68ab5012d3122e903b43fc6d5a4595be8db15a50c5"
+          }
+        },
+        "DDQN": {
+          "metadata": {
+            "schema": 1,
+            "rules": "freestyle-15-current-player-v1",
+            "kind": "ddqn",
+            "config": {
+              "width": 64,
+              "blocks": 4,
+              "lr": 0.0001,
+              "batch": 256,
+              "capacity": 200000,
+              "warmup": 5000,
+              "target_every": 1000,
+              "update_every": 4,
+              "epsilon_steps": 500000,
+              "simulations": 64,
+              "round_games": 20,
+              "round_updates": 100,
+              "temperature_plies": 20,
+              "l2": 0.0001,
+              "seed": 404,
+              "global_context": true,
+              "clip_target": true
+            },
+            "stats": {
+              "games": 49747,
+              "transitions": 1000004,
+              "updates": 248752,
+              "wall_seconds": 6956.415703100152,
+              "loss": 0.005752691067755222
+            },
+            "torch": "2.13.0+cu130",
+            "cuda": "13.0",
+            "architecture": "global_context_v1",
+            "training_mode": "enhanced",
+            "features": {
+              "global_context": true,
+              "clip_target": true,
+              "opponents": true,
+              "curriculum": true,
+              "guidance": true,
+              "historical": true,
+              "temperature": 50.0
+            }
+          },
+          "sha256": {
+            "transition_1000000.model.pt": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27",
+            "transition_1000000.resume.pt": "f5b87a888aab7cfb7dbcfce2b763abf60437fac728f94a1f0714f5e3d0319074"
+          }
+        }
+      },
+      "precision": "native frozen CUDA",
+      "seconds": [
+        0.1,
+        1,
+        5
+      ],
+      "simulations": [
+        128,
+        2048
+      ],
+      "time_batch": 1,
+      "sim_batch": 4,
+      "alpha_beta_depth": 16,
+      "noise": false,
+      "temperature": false,
+      "guidance": false,
+      "elapsed_seconds": 650.7712150998414
+    },
+    "neural": {
+      "starts": {
+        "quiet_03": [
+          128,
+          218,
+          176,
+          67,
+          2,
+          78,
+          63,
+          66,
+          224,
+          73,
+          193,
+          38,
+          69,
+          14,
+          79,
+          173,
+          143,
+          194,
+          65,
+          219
+        ],
+        "quiet_04": [
+          89,
+          57,
+          191,
+          223,
+          77,
+          52,
+          1,
+          146,
+          47,
+          100,
+          67,
+          134,
+          175,
+          164,
+          9,
+          124,
+          27,
+          163,
+          65,
+          204,
+          110,
+          30,
+          66
+        ]
+      },
+      "seeds": {
+        "quiet_03": 620321,
+        "quiet_04": 620322
+      },
+      "schedule": [
+        [
+          [
+            "time/0.1",
+            "Neural AB-P",
+            "Alpha-Beta",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "Neural AB-P",
+            "Alpha-Beta",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/0.1",
+            "Neural AB-P",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "Neural AB-P",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/0.1",
+            "Neural AB-P",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "Neural AB-P",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/0.1",
+            "Neural AB-PV",
+            "Alpha-Beta",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "Neural AB-PV",
+            "Alpha-Beta",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/0.1",
+            "Neural AB-PV",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "Neural AB-PV",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/0.1",
+            "Neural AB-PV",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/0.1",
+            "Neural AB-PV",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ]
+        ],
+        [
+          [
+            "time/1",
+            "Neural AB-P",
+            "Alpha-Beta",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "Neural AB-P",
+            "Alpha-Beta",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "Neural AB-P",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "Neural AB-P",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "Neural AB-P",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/1",
+            "Neural AB-P",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/1",
+            "Neural AB-P",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "Neural AB-P",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "Neural AB-PV",
+            "Alpha-Beta",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "Neural AB-PV",
+            "Alpha-Beta",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "Neural AB-PV",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "Neural AB-PV",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "Neural AB-PV",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            false
+          ],
+          [
+            "time/1",
+            "Neural AB-PV",
+            "enhanced:2400",
+            "quiet_04",
+            620322,
+            true
+          ],
+          [
+            "time/1",
+            "Neural AB-PV",
+            "DDQN",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "Neural AB-PV",
+            "DDQN",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/1",
+            "Neural AB-P",
+            "Neural AB-PV",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/1",
+            "Neural AB-P",
+            "Neural AB-PV",
+            "quiet_03",
+            620321,
+            true
+          ]
+        ],
+        [
+          [
+            "time/5",
+            "Neural AB-P",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/5",
+            "Neural AB-P",
+            "enhanced:2400",
+            "quiet_03",
+            620321,
+            true
+          ],
+          [
+            "time/5",
+            "Neural AB-PV",
+            "Alpha-Beta",
+            "quiet_03",
+            620321,
+            false
+          ],
+          [
+            "time/5",
+            "Neural AB-PV",
+            "Alpha-Beta",
+            "quiet_03",
+            620321,
+            true
+          ]
+        ]
+      ],
+      "manifests": {
+        "2400": {
+          "file": "transition_26256.model.pt",
+          "metadata": {
+            "schema": 1,
+            "rules": "freestyle-15-current-player-v1",
+            "kind": "az",
+            "config": {
+              "width": 64,
+              "blocks": 4,
+              "lr": 0.0001,
+              "l2": 0.0001,
+              "capacity": 10000,
+              "warmup": 2048,
+              "batch": 256,
+              "replay_ratio": 8,
+              "round_games": 20,
+              "formal_budget": 4000,
+              "seed": 7864,
+              "simulations": 128,
+              "inference_batch": 20,
+              "pilot": false,
+              "enhanced": true,
+              "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+            },
+            "stats": {
+              "games": 2400,
+              "transitions": 26256,
+              "updates": 756,
+              "version": 109,
+              "update_credit": 128,
+              "eligible": 24208,
+              "evictions": 16256,
+              "selfplay_seconds": 1025.389425395988,
+              "update_seconds": 16.14844680018723,
+              "active_seconds": 1074.233215102926,
+              "simulations": 2449280
+            },
+            "torch": "2.13.0+cu130",
+            "cuda": "13.0",
+            "architecture": "az_global_context_v1",
+            "training_mode": "enhanced_az_v1"
+          },
+          "sha256": {
+            "transition_26256.model.pt": "e2f2982d905a1a2d8b244705f0a416c7c0aee377061142dfb3c5920daf306732",
+            "transition_26256.resume.pt": "39ce138284e5fcecf9254a68ab5012d3122e903b43fc6d5a4595be8db15a50c5"
+          }
+        },
+        "DDQN": {
+          "metadata": {
+            "schema": 1,
+            "rules": "freestyle-15-current-player-v1",
+            "kind": "ddqn",
+            "config": {
+              "width": 64,
+              "blocks": 4,
+              "lr": 0.0001,
+              "batch": 256,
+              "capacity": 200000,
+              "warmup": 5000,
+              "target_every": 1000,
+              "update_every": 4,
+              "epsilon_steps": 500000,
+              "simulations": 64,
+              "round_games": 20,
+              "round_updates": 100,
+              "temperature_plies": 20,
+              "l2": 0.0001,
+              "seed": 404,
+              "global_context": true,
+              "clip_target": true
+            },
+            "stats": {
+              "games": 49747,
+              "transitions": 1000004,
+              "updates": 248752,
+              "wall_seconds": 6956.415703100152,
+              "loss": 0.005752691067755222
+            },
+            "torch": "2.13.0+cu130",
+            "cuda": "13.0",
+            "architecture": "global_context_v1",
+            "training_mode": "enhanced",
+            "features": {
+              "global_context": true,
+              "clip_target": true,
+              "opponents": true,
+              "curriculum": true,
+              "guidance": true,
+              "historical": true,
+              "temperature": 50.0
+            }
+          },
+          "sha256": {
+            "transition_1000000.model.pt": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27",
+            "transition_1000000.resume.pt": "f5b87a888aab7cfb7dbcfce2b763abf60437fac728f94a1f0714f5e3d0319074"
+          }
+        }
+      },
+      "precision": "native frozen CUDA",
+      "seconds": [
+        0.1,
+        1,
+        5
+      ],
+      "simulations": [
+        128,
+        2048
+      ],
+      "time_batch": 1,
+      "sim_batch": 4,
+      "alpha_beta_depth": 16,
+      "noise": false,
+      "temperature": false,
+      "guidance": false,
+      "neural_ab": true,
+      "match_seconds": 423.34278320055455,
+      "elapsed_seconds": 583.8380265999585
+    }
+  },
+  "launcher": {
+    "comparative": {
+      "ended": "2026-12-10T19:49:15.6661195+08:00",
+      "started": "2026-12-10T19:38:10.4641434+08:00",
+      "wall_seconds": 665.2020505,
+      "exit": 0
+    },
+    "neural": {
+      "wall_seconds": 595.3228092,
+      "exit": 0,
+      "started": "2026-12-10T19:50:20.6442931+08:00",
+      "ended": "2026-12-10T20:00:15.9670303+08:00",
+      "audit_exit": 0
+    }
+  },
+  "counts": {
+    "new_core": 68,
+    "new_neural_ab": 34,
+    "phase5b": 170,
+    "phase3": 210,
+    "original_az": 24,
+    "enhanced_az": 22
+  },
+  "distinct": 426,
+  "total": 528,
+  "decisions": 4682
+}

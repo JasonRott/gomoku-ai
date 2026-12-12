@@ -1,0 +1,37 @@
+lane,checkpoint,subject,opponent,games,W,D,L,score
+sim,0,E-0,Random,6,6,0,0,1.0
+sim,0,E-0,Tactical,6,6,0,0,1.0
+sim,0,E-0,Pattern Heuristic,6,3,0,3,0.5
+sim,0,E-0,C2 Tactical-filtered MCTS,6,6,0,0,1.0
+sim,0,E-0,O-1000,6,6,0,0,1.0
+sim,0,E-0,O-4000,6,6,0,0,1.0
+sim,0,E-0,DDQN,6,3,0,3,0.5
+sim,1000,E-1000,Random,6,6,0,0,1.0
+sim,1000,E-1000,Tactical,6,6,0,0,1.0
+sim,1000,E-1000,Pattern Heuristic,6,3,0,3,0.5
+sim,1000,E-1000,C2 Tactical-filtered MCTS,6,6,0,0,1.0
+sim,1000,E-1000,O-1000,6,6,0,0,1.0
+sim,1000,E-1000,O-4000,6,6,0,0,1.0
+sim,1000,E-1000,DDQN,6,1,0,5,0.16666666666666666
+sim,2400,E-2400,Random,6,6,0,0,1.0
+sim,2400,E-2400,Tactical,6,6,0,0,1.0
+sim,2400,E-2400,Pattern Heuristic,6,3,0,3,0.5
+sim,2400,E-2400,C2 Tactical-filtered MCTS,6,6,0,0,1.0
+sim,2400,E-2400,O-1000,6,6,0,0,1.0
+sim,2400,E-2400,O-4000,6,6,0,0,1.0
+sim,2400,E-2400,DDQN,6,2,0,4,0.3333333333333333
+sim,4000,E-4000,Random,6,6,0,0,1.0
+sim,4000,E-4000,Tactical,6,6,0,0,1.0
+sim,4000,E-4000,Pattern Heuristic,6,2,0,4,0.3333333333333333
+sim,4000,E-4000,C2 Tactical-filtered MCTS,6,6,0,0,1.0
+sim,4000,E-4000,O-1000,6,6,0,0,1.0
+sim,4000,E-4000,O-4000,6,6,0,0,1.0
+sim,4000,E-4000,DDQN,6,1,0,5,0.16666666666666666
+sim,4000,R-4000,Random,4,4,0,0,1.0
+sim,4000,R-4000,Pattern Heuristic,4,0,0,4,0.0
+sim,4000,R-4000,O-4000,4,4,0,0,1.0
+sim,4000,P-4000,Random,4,4,0,0,1.0
+sim,4000,P-4000,Pattern Heuristic,4,1,0,3,0.25
+sim,4000,P-4000,O-4000,4,4,0,0,1.0
+time,4000,E-4000,O-4000,4,4,0,0,1.0
+time,4000,E-4000,C2 Tactical-filtered MCTS,4,4,0,0,1.0

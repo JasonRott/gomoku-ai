@@ -1,0 +1,145 @@
+.gomoku-title { margin-bottom: 14px; }
+.gomoku-title h1 { font-size: clamp(1.8rem, 4.3vw, 3.1rem); }
+.portal-main:has(.gomoku-layout) { padding-block: 12px 20px; }
+.portal-main:has(.gomoku-layout) .gomoku-title { display: flex; align-items: baseline; gap: 9px; margin-bottom: 5px; }
+.portal-main:has(.gomoku-layout) .gomoku-title h1 { font-size: 1.6rem; }
+.gomoku-session-actions { align-items: center; gap: 12px; margin: 0 0 10px; }
+.gomoku-session-actions .back-link { margin-top: 0; }
+.gomoku-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 690px) minmax(285px, 1fr);
+    align-items: start;
+    gap: clamp(14px, 3vw, 32px);
+}
+.gomoku-play, .gomoku-side { min-width: 0; }
+.gomoku-play { width: min(100%, clamp(280px, calc(100svh - 260px), 690px)); margin-inline: auto; }
+.gomoku-score {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    height: 39px;
+    padding: 0 10px;
+    color: #eaf5ed;
+    background: #173c30;
+    border-radius: 10px 10px 0 0;
+}
+.gomoku-turn { min-width: 0; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gomoku-count { color: #d9e4d1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.gomoku-outcomes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: center;
+    padding-inline: 8px; height: 27px; background: #fffefa; color: #214638; font-variant-numeric: tabular-nums;
+    font-size: clamp(.7rem,2vw,.85rem); white-space: nowrap; }
+.gomoku-outcomes > :nth-child(2) { text-align: center; }
+.gomoku-outcomes > :last-child { text-align: right; }
+.gomoku-estimate-source { height: 18px; line-height: 18px; padding-inline: 8px; background: #fffefa;
+    color: #53655a; font-size: .68rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gomoku-outcome-bar { width: 100%; height: 8px; background: #e7dfca; }
+.gomoku-board {
+    width: 100%;
+    padding: clamp(3px, 1.4vw, 14px);
+    background: #e3b980;
+    border: 1px solid #bb8e5d;
+    border-radius: 0 0 10px 10px;
+}
+.gomoku-grid {
+    display: grid;
+    grid-template-columns: repeat(16, minmax(0, 1fr));
+    grid-template-rows: repeat(16, minmax(0, 1fr));
+    width: 100%;
+    aspect-ratio: 1;
+    touch-action: manipulation;
+    user-select: none;
+}
+.gomoku-axis {
+    align-self: center;
+    text-align: center;
+    color: #382819;
+    font: 650 clamp(.61rem, 2vw, .89rem) / 1.1 "Segoe UI", sans-serif;
+}
+.gomoku-cell {
+    position: relative;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+.gomoku-cell::before, .gomoku-cell::after {
+    position: absolute;
+    content: "";
+    background: #644a32;
+    pointer-events: none;
+}
+.gomoku-cell::before { inset: calc(50% - .5px) 0 auto; height: 1px; }
+.gomoku-cell::after { inset: 0 auto 0 calc(50% - .5px); width: 1px; }
+.gomoku-cell.left::before { left: 50%; }
+.gomoku-cell.right::before { right: 50%; }
+.gomoku-cell.top::after { top: 50%; }
+.gomoku-cell.bottom::after { bottom: 50%; }
+.gomoku-stone { z-index: 1; width: 80%; aspect-ratio: 1; border-radius: 50%; pointer-events: none; }
+.gomoku-cell.black .gomoku-stone { background: #222d2c; border: 1px solid #101616; }
+.gomoku-cell.white .gomoku-stone { background: #fff9e9; border: 1px solid #7e6a53; }
+.gomoku-cell.last .gomoku-stone { outline: 2px solid #c74122; outline-offset: -2px; }
+.gomoku-cell.winner .gomoku-stone { box-shadow: inset 0 0 0 3px #b04613; }
+.gomoku-recommendation { position: absolute; z-index: 2; pointer-events: none; border-radius: 50%;
+    width: 76%; aspect-ratio: 1; display: grid; place-items: center; font-size: clamp(9px, 1.3vw, 15px);
+    line-height: 1; border: 1px dashed currentColor; font-weight: 750; }
+.gomoku-recommendation.hint-black { color: #202722; background: rgb(57 70 58 / 20%); }
+.gomoku-recommendation.hint-white { color: #31291c; background: rgb(255 252 233 / 78%); border-style: dotted; }
+.gomoku-evolution-grid { display: grid; grid-template-columns: minmax(0,1fr); gap: 8px; }
+.gomoku-evolution-card { min-width: 0; width: 100%; gap: 2px; padding: 4px 8px;
+    border: 1px solid #d8dfd6; border-radius: 6px; background: #fffefa; }
+.gomoku-evolution-heading { display: flex; width: 100%; align-items: center; justify-content: space-between;
+    gap: 2px; height: 30px; flex-wrap: nowrap; font-size: clamp(.65rem,2vw,.8rem); font-weight: 700; }
+.gomoku-evolution-heading .q-field__control, .gomoku-evolution-heading .q-field__marginal { height: 26px; min-height: 26px; }
+.gomoku-evolution-heading .q-field { font-size: .65rem; }
+.gomoku-evolution-chart { width: 100%; height: clamp(112px, 18svh, 185px); }
+.gomoku-evolution-note { font-size: .63rem; line-height: 1.1; color: #53655a; }
+.gomoku-budget-text, .gomoku-analysis-candidates { white-space: pre-line; overflow-wrap: anywhere; }
+.gomoku-budget-select .q-field__native > span { white-space: normal; overflow-wrap: anywhere; min-width: 0; }
+.gomoku-cell.heat { background: rgb(12 113 149 / var(--heat)); }
+.gomoku-side pre { max-height: 280px; overflow: auto; }
+.research-board:empty, .replay-board:empty { display: none; }
+.research-board .gomoku-cell, .replay-board .gomoku-cell { cursor: default; }
+.gomoku-cell:focus-visible { outline: 2px solid #22574b; z-index: 2; }
+.gomoku-side { display: grid; gap: 10px; }
+.gomoku-actions { display: grid; min-width: 0; gap: 3px; }
+.gomoku-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.gomoku-controls .q-btn { min-height: 40px; font-weight: 700; }
+.gomoku-primary { color: #fff !important; background: #245441 !important; }
+.gomoku-command { color: #214d3d !important; background: #e7eee4 !important; }
+.gomoku-notice, .gomoku-playing-info { display: block; min-width: 0; height: 18px; line-height: 18px;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .78rem; }
+.gomoku-action-status { position: relative; height: 18px; min-width: 0; }
+.gomoku-notice { position: absolute; inset: 0; color: #834025; background: #f5f5ef; }
+.gomoku-playing-info { color: #53655a; font-variant-numeric: tabular-nums; }
+.gomoku-panel { background: #fffefa; border: 1px solid #d8dfd6; border-radius: 8px; }
+.gomoku-panel .q-expansion-item__content { padding: 0 15px 13px; }
+.gomoku-seat-tabs { width: 100%; color: #40584a; border-bottom: 1px solid #d8dfd6; }
+.gomoku-seat-tabs .q-tab--active { color: #174c38; font-weight: 700; }
+.gomoku-seat-panels { width: 100%; background: transparent; }
+.gomoku-seat { padding: 8px 0 2px; }
+.gomoku-seat-rating { color: #53655a; font-size: .75rem; padding: 5px 0; }
+.gomoku-seat-more { width: 100%; border-top: 1px solid #d8dfd6; }
+.gomoku-seat-more > .q-expansion-item__container > .q-item { min-height: 40px; padding-inline: 0; font-size: .86rem; }
+.gomoku-seat-more .q-expansion-item__content { padding: 0 0 8px; }
+.gomoku-custom-limits { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 8px; }
+.gomoku-muted { color: #53655a; font-size: .85rem; margin-top: 8px; }
+@media (max-width: 700px) {
+    body:has(.gomoku-layout) .portal-bar { min-height: 0; padding-block: 4px; gap: 1px; }
+    body:has(.gomoku-layout) .portal-brand { font-size: .96rem; }
+    body:has(.gomoku-layout) .portal-nav { width: 100%; flex-wrap: nowrap; gap: 1px; overflow-x: auto; }
+    body:has(.gomoku-layout) .nav-link { flex: none; padding: 5px 4px; font-size: .72rem; }
+    .gomoku-layout { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+    .gomoku-side { display: contents; }
+    .gomoku-play { width: min(100%, clamp(260px, 100svh - 465px, 540px)); }
+    .gomoku-evolution-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .gomoku-evolution-card { padding: 3px 4px; }
+    .gomoku-evolution-chart { height: clamp(76px, 11svh, 116px); }
+    .gomoku-actions .gomoku-controls { grid-template-columns: repeat(3,minmax(0,1fr)); }
+    .gomoku-actions:not(:has([data-command="start"]:not(.hidden))) .gomoku-controls {
+        grid-template-columns: repeat(5,minmax(0,1fr));
+    }
+    .gomoku-actions .q-btn { font-size: .72rem; padding-inline: 2px; min-height: 44px; }
+}

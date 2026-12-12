@@ -1,0 +1,19 @@
+policy,role,games,win,draw,loss
+Random,black,8,0.0,1.0,0.0
+Random,white,8,0.0,1.0,0.0
+Tactical,black,8,0.0,1.0,0.0
+Tactical,white,8,0.0,1.0,0.0
+Pattern Heuristic,black,8,0.0,1.0,0.0
+Pattern Heuristic,white,8,0.0,1.0,0.0
+Alpha-Beta,black,8,0.0,1.0,0.0
+Alpha-Beta,white,8,0.0,1.0,0.0
+DDQN,black,8,0.0,1.0,0.0
+DDQN,white,8,0.0,1.0,0.0
+UCT MCTS,black,8,0.0,1.0,0.0
+UCT MCTS,white,8,0.0,1.0,0.0
+Neural Policy,black,8,0.0,1.0,0.0
+Neural Policy,white,8,0.0,1.0,0.0
+Neural Alpha-Beta,black,8,0.0,1.0,0.0
+Neural Alpha-Beta,white,8,0.0,1.0,0.0
+AlphaZero-style,black,8,0.0,1.0,0.0
+AlphaZero-style,white,8,0.0,1.0,0.0

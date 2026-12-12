@@ -1,0 +1,112 @@
+subject,opponent,lane,budget,mode,view,stratum,games,clusters,unique,wins,draws,losses
+DDQN-P0,Raw DDQN,sim,128,R0,all,,4,2,4,3,0,1
+DDQN-P0,AZ-PV,sim,128,R0,all,,4,2,3,3,0,1
+DDQN-PVQ,Raw DDQN,sim,128,R0,all,,4,2,4,3,0,1
+DDQN-PVQ,AZ-PV,sim,128,R0,all,,4,2,3,3,0,1
+DDQN-P0,Raw DDQN,sim,1024,R0,all,,4,2,4,3,0,1
+DDQN-P0,AZ-PV,sim,1024,R0,all,,4,2,3,3,0,1
+DDQN-PVQ,Raw DDQN,sim,1024,R0,all,,4,2,4,3,0,1
+DDQN-PVQ,AZ-PV,sim,1024,R0,all,,4,2,3,3,0,1
+DDQN-P0,Raw DDQN,time,0.1,R0,all,,2,1,2,1,0,1
+DDQN-P0,AZ-PV,time,0.1,R0,all,,2,1,1,1,0,1
+DDQN-PVQ,Raw DDQN,time,0.1,R0,all,,2,1,2,1,0,1
+DDQN-PVQ,AZ-PV,time,0.1,R0,all,,2,1,1,1,0,1
+DDQN-P0,Raw DDQN,time,1.0,R0,all,,4,2,4,3,0,1
+DDQN-P0,AZ-PV,time,1.0,R0,all,,2,1,1,1,0,1
+DDQN-PVQ,Raw DDQN,time,1.0,R0,all,,2,1,2,1,0,1
+DDQN-PVQ,AZ-PV,time,1.0,R0,all,,2,1,1,1,0,1
+DDQN-P0,Raw DDQN,sim,128,R1,all,,4,2,4,3,0,1
+DDQN-P0,Raw DDQN,sim,1024,R1,all,,4,2,4,3,0,1
+DDQN-P0,Raw DDQN,sim,128,R2,all,,4,2,4,3,0,1
+DDQN-P0,Raw DDQN,sim,1024,R2,all,,4,2,4,3,0,1
+DDQN-P0,Raw DDQN,time,1.0,R1,all,,4,2,4,3,0,1
+DDQN-P0,Raw DDQN,time,1.0,R2,all,,4,2,4,3,0,1
+DDQN-P0,Raw DDQN,sim,2048,R0,all,,2,1,2,2,0,0
+DDQN-P0,AZ-PV,sim,2048,R0,all,,2,1,2,1,0,1
+DDQN-P0,Raw DDQN,sim,128,R0,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,Raw DDQN,sim,128,R0,opening,distributed,2,1,2,1,0,1
+DDQN-P0,AZ-PV,sim,128,R0,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,AZ-PV,sim,128,R0,opening,distributed,2,1,1,1,0,1
+DDQN-PVQ,Raw DDQN,sim,128,R0,opening,quiet_core,2,1,2,2,0,0
+DDQN-PVQ,Raw DDQN,sim,128,R0,opening,distributed,2,1,2,1,0,1
+DDQN-PVQ,AZ-PV,sim,128,R0,opening,quiet_core,2,1,2,2,0,0
+DDQN-PVQ,AZ-PV,sim,128,R0,opening,distributed,2,1,1,1,0,1
+DDQN-P0,Raw DDQN,sim,1024,R0,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,Raw DDQN,sim,1024,R0,opening,distributed,2,1,2,1,0,1
+DDQN-P0,AZ-PV,sim,1024,R0,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,AZ-PV,sim,1024,R0,opening,distributed,2,1,1,1,0,1
+DDQN-PVQ,Raw DDQN,sim,1024,R0,opening,quiet_core,2,1,2,2,0,0
+DDQN-PVQ,Raw DDQN,sim,1024,R0,opening,distributed,2,1,2,1,0,1
+DDQN-PVQ,AZ-PV,sim,1024,R0,opening,quiet_core,2,1,2,2,0,0
+DDQN-PVQ,AZ-PV,sim,1024,R0,opening,distributed,2,1,1,1,0,1
+DDQN-P0,Raw DDQN,time,0.1,R0,opening,distributed,2,1,2,1,0,1
+DDQN-P0,AZ-PV,time,0.1,R0,opening,distributed,2,1,1,1,0,1
+DDQN-PVQ,Raw DDQN,time,0.1,R0,opening,distributed,2,1,2,1,0,1
+DDQN-PVQ,AZ-PV,time,0.1,R0,opening,distributed,2,1,1,1,0,1
+DDQN-P0,Raw DDQN,time,1.0,R0,opening,distributed,2,1,2,1,0,1
+DDQN-P0,AZ-PV,time,1.0,R0,opening,distributed,2,1,1,1,0,1
+DDQN-PVQ,Raw DDQN,time,1.0,R0,opening,distributed,2,1,2,1,0,1
+DDQN-PVQ,AZ-PV,time,1.0,R0,opening,distributed,2,1,1,1,0,1
+DDQN-P0,Raw DDQN,sim,128,R1,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,Raw DDQN,sim,128,R1,opening,distributed,2,1,2,1,0,1
+DDQN-P0,Raw DDQN,sim,1024,R1,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,Raw DDQN,sim,1024,R1,opening,distributed,2,1,2,1,0,1
+DDQN-P0,Raw DDQN,sim,128,R2,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,Raw DDQN,sim,128,R2,opening,distributed,2,1,2,1,0,1
+DDQN-P0,Raw DDQN,sim,1024,R2,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,Raw DDQN,sim,1024,R2,opening,distributed,2,1,2,1,0,1
+DDQN-P0,Raw DDQN,time,1.0,R1,opening,distributed,2,1,2,1,0,1
+DDQN-P0,Raw DDQN,time,1.0,R2,opening,distributed,2,1,2,1,0,1
+DDQN-P0,Raw DDQN,time,1.0,R0,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,Raw DDQN,time,1.0,R1,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,Raw DDQN,time,1.0,R2,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,Raw DDQN,sim,2048,R0,opening,quiet_core,2,1,2,2,0,0
+DDQN-P0,AZ-PV,sim,2048,R0,opening,quiet_core,2,1,2,1,0,1
+DDQN-P0,Raw DDQN,sim,128,R0,color,False,2,2,2,2,0,0
+DDQN-P0,Raw DDQN,sim,128,R0,color,True,2,2,2,1,0,1
+DDQN-P0,AZ-PV,sim,128,R0,color,False,2,2,2,2,0,0
+DDQN-P0,AZ-PV,sim,128,R0,color,True,2,2,2,1,0,1
+DDQN-PVQ,Raw DDQN,sim,128,R0,color,False,2,2,2,2,0,0
+DDQN-PVQ,Raw DDQN,sim,128,R0,color,True,2,2,2,1,0,1
+DDQN-PVQ,AZ-PV,sim,128,R0,color,False,2,2,2,2,0,0
+DDQN-PVQ,AZ-PV,sim,128,R0,color,True,2,2,2,1,0,1
+DDQN-P0,Raw DDQN,sim,1024,R0,color,False,2,2,2,2,0,0
+DDQN-P0,Raw DDQN,sim,1024,R0,color,True,2,2,2,1,0,1
+DDQN-P0,AZ-PV,sim,1024,R0,color,False,2,2,2,2,0,0
+DDQN-P0,AZ-PV,sim,1024,R0,color,True,2,2,2,1,0,1
+DDQN-PVQ,Raw DDQN,sim,1024,R0,color,False,2,2,2,2,0,0
+DDQN-PVQ,Raw DDQN,sim,1024,R0,color,True,2,2,2,1,0,1
+DDQN-PVQ,AZ-PV,sim,1024,R0,color,False,2,2,2,2,0,0
+DDQN-PVQ,AZ-PV,sim,1024,R0,color,True,2,2,2,1,0,1
+DDQN-P0,Raw DDQN,time,0.1,R0,color,False,1,1,1,1,0,0
+DDQN-P0,Raw DDQN,time,0.1,R0,color,True,1,1,1,0,0,1
+DDQN-P0,AZ-PV,time,0.1,R0,color,False,1,1,1,1,0,0
+DDQN-P0,AZ-PV,time,0.1,R0,color,True,1,1,1,0,0,1
+DDQN-PVQ,Raw DDQN,time,0.1,R0,color,False,1,1,1,1,0,0
+DDQN-PVQ,Raw DDQN,time,0.1,R0,color,True,1,1,1,0,0,1
+DDQN-PVQ,AZ-PV,time,0.1,R0,color,False,1,1,1,1,0,0
+DDQN-PVQ,AZ-PV,time,0.1,R0,color,True,1,1,1,0,0,1
+DDQN-P0,Raw DDQN,time,1.0,R0,color,False,2,2,2,2,0,0
+DDQN-P0,Raw DDQN,time,1.0,R0,color,True,2,2,2,1,0,1
+DDQN-P0,AZ-PV,time,1.0,R0,color,False,1,1,1,1,0,0
+DDQN-P0,AZ-PV,time,1.0,R0,color,True,1,1,1,0,0,1
+DDQN-PVQ,Raw DDQN,time,1.0,R0,color,False,1,1,1,1,0,0
+DDQN-PVQ,Raw DDQN,time,1.0,R0,color,True,1,1,1,0,0,1
+DDQN-PVQ,AZ-PV,time,1.0,R0,color,False,1,1,1,1,0,0
+DDQN-PVQ,AZ-PV,time,1.0,R0,color,True,1,1,1,0,0,1
+DDQN-P0,Raw DDQN,sim,128,R1,color,False,2,2,2,2,0,0
+DDQN-P0,Raw DDQN,sim,128,R1,color,True,2,2,2,1,0,1
+DDQN-P0,Raw DDQN,sim,1024,R1,color,False,2,2,2,2,0,0
+DDQN-P0,Raw DDQN,sim,1024,R1,color,True,2,2,2,1,0,1
+DDQN-P0,Raw DDQN,sim,128,R2,color,False,2,2,2,2,0,0
+DDQN-P0,Raw DDQN,sim,128,R2,color,True,2,2,2,1,0,1
+DDQN-P0,Raw DDQN,sim,1024,R2,color,False,2,2,2,2,0,0
+DDQN-P0,Raw DDQN,sim,1024,R2,color,True,2,2,2,1,0,1
+DDQN-P0,Raw DDQN,time,1.0,R1,color,False,2,2,2,2,0,0
+DDQN-P0,Raw DDQN,time,1.0,R1,color,True,2,2,2,1,0,1
+DDQN-P0,Raw DDQN,time,1.0,R2,color,False,2,2,2,2,0,0
+DDQN-P0,Raw DDQN,time,1.0,R2,color,True,2,2,2,1,0,1
+DDQN-P0,Raw DDQN,sim,2048,R0,color,False,1,1,1,1,0,0
+DDQN-P0,Raw DDQN,sim,2048,R0,color,True,1,1,1,1,0,0
+DDQN-P0,AZ-PV,sim,2048,R0,color,False,1,1,1,1,0,0
+DDQN-P0,AZ-PV,sim,2048,R0,color,True,1,1,1,0,0,1

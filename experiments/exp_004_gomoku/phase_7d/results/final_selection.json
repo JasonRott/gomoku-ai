@@ -1,0 +1,15 @@
+{
+  "work_strategy": "new-latest",
+  "checkpoint": "latest",
+  "sha256": "8e06518cc52d74393927cef6224ea177e64bdb2acd481e003be621b4d0ba8655",
+  "variant": "S2",
+  "backend": "cuda-graph",
+  "baseline": "latest-pv",
+  "paired_score": 0.9,
+  "conditional_95": [
+    0.8,
+    0.975
+  ],
+  "evidence_of_gain": true,
+  "decision_rule": "Adopt a new search variant when the same-checkpoint paired interval excludes 0.5 in its favour. Otherwise retain the demonstrated frozen PV and report accelerator diagnostics separately."
+}

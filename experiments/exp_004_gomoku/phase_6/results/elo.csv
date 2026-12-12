@@ -1,0 +1,10 @@
+policy,elo
+Random,1000.0
+Tactical,1000.0
+Pattern Heuristic,1000.0
+Alpha-Beta,1000.0
+DDQN,1000.0
+UCT MCTS,1000.0
+Neural Policy,1000.0
+Neural Alpha-Beta,1000.0
+AlphaZero-style,1000.0

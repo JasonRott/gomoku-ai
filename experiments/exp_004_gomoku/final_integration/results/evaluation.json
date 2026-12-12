@@ -1,0 +1,22 @@
+{
+  "status": "formal",
+  "counts": {
+    "Fast": 56,
+    "Standard": 56,
+    "Strong": 106,
+    "Fixed512": 40,
+    "Extended": 4
+  },
+  "availability": {
+    "Fast": "published",
+    "Standard": "published",
+    "Strong": "published",
+    "Fixed512": "published",
+    "Extended": "published"
+  },
+  "total_games": 262,
+  "decisions": 4622,
+  "unique_games": 189,
+  "measured_game_seconds": 5365.807941101491,
+  "launcher_wall_seconds": 5501.397524
+}

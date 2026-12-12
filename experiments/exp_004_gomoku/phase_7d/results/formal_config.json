@@ -1,0 +1,1609 @@
+{
+  "config": {
+    "variant": "S2",
+    "checkpoint": "latest",
+    "backend": "cuda-graph",
+    "diagnostics": {
+      "S0": {
+        "hits": 142,
+        "proofs": 0,
+        "quiet": 3.0031582498922944,
+        "paired_score": [
+          0.5,
+          0.0
+        ]
+      },
+      "S1": {
+        "hits": 142,
+        "proofs": 0,
+        "quiet": 3.005951900035143,
+        "paired_score": [
+          0.5,
+          1.0
+        ]
+      },
+      "S2": {
+        "hits": 142,
+        "proofs": 46,
+        "quiet": 3.0059899501502514,
+        "paired_score": [
+          0.5,
+          1.0
+        ]
+      },
+      "S3": {
+        "hits": 142,
+        "proofs": 46,
+        "quiet": 3.00609494978562,
+        "paired_score": [
+          0.5,
+          1.0
+        ]
+      }
+    },
+    "selection_rule": "prefer fastest equivalent backend; proofs need nondecreasing tactical hits, additional verified wins, quiet overhead <=25 ms, and development score >=0.5; choose model by that arm's development score, t31701 on ties",
+    "opening_rule": "Phase 7C top-2 over six plies; sampled matches reported separately from Native",
+    "weights": {
+      "ddqn-enhanced": {
+        "sha256": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27",
+        "architecture": "global_context_v1",
+        "source": "phase_3/enhanced/results/supplementary_evaluation/complete.json"
+      },
+      "latest": {
+        "sha256": "8e06518cc52d74393927cef6224ea177e64bdb2acd481e003be621b4d0ba8655",
+        "architecture": "global_context_v1",
+        "source": "phase_7/results/formal/checkpoint_manifest.json"
+      },
+      "t31701": {
+        "sha256": "6ecd958dd42429ed4e63f2c68598939c649a65cad98a937643062abbe28cff4f",
+        "architecture": "global_context_v1",
+        "source": "phase_7/results/formal/checkpoint_manifest.json"
+      },
+      "az-2400": {
+        "sha256": "e2f2982d905a1a2d8b244705f0a416c7c0aee377061142dfb3c5920daf306732",
+        "architecture": "az_global_context_v1",
+        "source": "phase_5/results/enhanced/checkpoint_manifest.json"
+      }
+    },
+    "rapfi": {
+      "release": "250615",
+      "asset": "https://github.com/dotb1ue/rapfi/releases/download/250615/Rapfi-engine.7z",
+      "sha256": {
+        "Rapfi-engine.7z": "1a3e24024062a153ac079060ee9589a37c6bdd1ecc54fed3908793c519594e05",
+        "pbrain-rapfi-windows-avx2.exe": "1e02497433fb765626f954c895b0b92e057ac12a76c76318abe74d4050914e8e",
+        "config.toml": "32b9180c91247541d399ceef62906d5ffeb48e34eb5f261612987633820d5d3c",
+        "model210901.bin": "2fa08cb15cf240d9533548c3e011b03d46809f6858362e97ee873d0632aa2015",
+        "mix9svqfreestyle_bsmix.bin.lz4": "6bc0d1b0ff8e1d857f7f412923cd458f38f1a435087c91ae71fec3676c23ef62"
+      },
+      "threads": 1,
+      "depth_guard": 99,
+      "hash_memory_bytes": 33554432,
+      "rule": 0,
+      "board_size": 15
+    },
+    "seconds": 3.0,
+    "batch": 1,
+    "opening": [],
+    "proof_nodes": 800,
+    "vcf_depth": 9,
+    "vcf_time_fraction": 0.1
+  },
+  "plan": {
+    "jobs": [
+      {
+        "cohort": "Native",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 750000,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 750000,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 750001,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 750001,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 750100,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 750100,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "new-latest",
+        "white": "t31701-p0",
+        "seed": 750200,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "t31701-p0",
+        "white": "new-latest",
+        "seed": 750200,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 750300,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 750300,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 750301,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 750301,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "new-latest",
+        "white": "ddqn-enhanced",
+        "seed": 750400,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "ddqn-enhanced",
+        "white": "new-latest",
+        "seed": 750400,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "new-t31701",
+        "white": "t31701-pv",
+        "seed": 750500,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "t31701-pv",
+        "white": "new-t31701",
+        "seed": 750500,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "new-latest",
+        "white": "ab-inc",
+        "seed": 750600,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "ab-inc",
+        "white": "new-latest",
+        "seed": 750600,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "ab-inc",
+        "white": "neural-ab-p",
+        "seed": 750700,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "neural-ab-p",
+        "white": "ab-inc",
+        "seed": 750700,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "new-t31701",
+        "white": "initial-p0",
+        "seed": 750800,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "initial-p0",
+        "white": "new-t31701",
+        "seed": 750800,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "new-t31701",
+        "white": "t31701-p0",
+        "seed": 750900,
+        "explorers": []
+      },
+      {
+        "cohort": "Native",
+        "black": "t31701-p0",
+        "white": "new-t31701",
+        "seed": 750900,
+        "explorers": []
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756000,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756000,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756001,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756001,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756002,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756002,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756003,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756003,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756004,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756004,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756005,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756005,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756006,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756006,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756007,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756007,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756008,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756008,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756009,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756009,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756010,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756010,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756011,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756011,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756012,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756012,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756013,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756013,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756014,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756014,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756015,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756015,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756016,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756016,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756017,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756017,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756018,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756018,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-pv",
+        "seed": 756019,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-pv",
+        "white": "new-latest",
+        "seed": 756019,
+        "explorers": [
+          "new-latest",
+          "latest-pv"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756100,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756100,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756101,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756101,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756102,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756102,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756103,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756103,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756104,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756104,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756105,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756105,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756106,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756106,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756107,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756107,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756108,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756108,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756109,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756109,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756110,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756110,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756111,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756111,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756112,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756112,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756113,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756113,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756114,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756114,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756115,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756115,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756116,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756116,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756117,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756117,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756118,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756118,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "new-t31701",
+        "seed": 756119,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "new-latest",
+        "seed": 756119,
+        "explorers": [
+          "new-latest",
+          "new-t31701"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "t31701-p0",
+        "seed": 756200,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "t31701-p0",
+        "white": "new-latest",
+        "seed": 756200,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "t31701-p0",
+        "seed": 756201,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "t31701-p0",
+        "white": "new-latest",
+        "seed": 756201,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "t31701-p0",
+        "seed": 756202,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "t31701-p0",
+        "white": "new-latest",
+        "seed": 756202,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "t31701-p0",
+        "seed": 756203,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "t31701-p0",
+        "white": "new-latest",
+        "seed": 756203,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "t31701-p0",
+        "seed": 756204,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "t31701-p0",
+        "white": "new-latest",
+        "seed": 756204,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "t31701-p0",
+        "seed": 756205,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "t31701-p0",
+        "white": "new-latest",
+        "seed": 756205,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "t31701-p0",
+        "seed": 756206,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "t31701-p0",
+        "white": "new-latest",
+        "seed": 756206,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "t31701-p0",
+        "seed": 756207,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "t31701-p0",
+        "white": "new-latest",
+        "seed": 756207,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "t31701-p0",
+        "seed": 756208,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "t31701-p0",
+        "white": "new-latest",
+        "seed": 756208,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "t31701-p0",
+        "seed": 756209,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "t31701-p0",
+        "white": "new-latest",
+        "seed": 756209,
+        "explorers": [
+          "new-latest",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 764000,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 764000,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 764001,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 764001,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 764002,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 764002,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 764003,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 764003,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 764004,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 764004,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 764005,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 764005,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 764006,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 764006,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 764007,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 764007,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 764008,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 764008,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "new-latest",
+        "white": "rapfi",
+        "seed": 764009,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "new-latest",
+        "seed": 764009,
+        "explorers": [
+          "new-latest"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "initial-p0",
+        "seed": 760000,
+        "explorers": [
+          "new-latest",
+          "initial-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "initial-p0",
+        "white": "new-latest",
+        "seed": 760000,
+        "explorers": [
+          "new-latest",
+          "initial-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "ddqn-enhanced",
+        "seed": 760100,
+        "explorers": [
+          "new-latest",
+          "ddqn-enhanced"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "ddqn-enhanced",
+        "white": "new-latest",
+        "seed": 760100,
+        "explorers": [
+          "new-latest",
+          "ddqn-enhanced"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "latest-tactical",
+        "seed": 760200,
+        "explorers": [
+          "new-latest",
+          "latest-tactical"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "latest-tactical",
+        "white": "new-latest",
+        "seed": 760200,
+        "explorers": [
+          "new-latest",
+          "latest-tactical"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "ab-inc",
+        "seed": 760300,
+        "explorers": [
+          "new-latest",
+          "ab-inc"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "ab-inc",
+        "white": "new-latest",
+        "seed": 760300,
+        "explorers": [
+          "new-latest",
+          "ab-inc"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-latest",
+        "white": "neural-ab-p",
+        "seed": 760400,
+        "explorers": [
+          "new-latest",
+          "neural-ab-p"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "neural-ab-p",
+        "white": "new-latest",
+        "seed": 760400,
+        "explorers": [
+          "new-latest",
+          "neural-ab-p"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "new-t31701",
+        "white": "t31701-p0",
+        "seed": 763000,
+        "explorers": [
+          "new-t31701",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "Stochastic",
+        "black": "t31701-p0",
+        "white": "new-t31701",
+        "seed": 763000,
+        "explorers": [
+          "new-t31701",
+          "t31701-p0"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "ddqn-enhanced",
+        "white": "rapfi",
+        "seed": 765000,
+        "explorers": [
+          "ddqn-enhanced"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "ddqn-enhanced",
+        "seed": 765000,
+        "explorers": [
+          "ddqn-enhanced"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "ddqn-enhanced",
+        "white": "rapfi",
+        "seed": 765001,
+        "explorers": [
+          "ddqn-enhanced"
+        ]
+      },
+      {
+        "cohort": "External",
+        "black": "rapfi",
+        "white": "ddqn-enhanced",
+        "seed": 765001,
+        "explorers": [
+          "ddqn-enhanced"
+        ]
+      }
+    ],
+    "core_dev_mean_seconds": 89.74646629183553,
+    "external_dev_mean_seconds": 85.06241644988768,
+    "estimated_seconds": 16800.0,
+    "planned_games": 160,
+    "counts": {
+      "Native": 24,
+      "Stochastic": 112,
+      "External": 24
+    },
+    "stop": "Frozen finite schedule; finish a game before saving; restart unfinished game on resume"
+  }
+}

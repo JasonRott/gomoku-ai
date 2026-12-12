@@ -1,0 +1,875 @@
+{
+  "seed": 724921,
+  "rules": "15x15 Freestyle Gomoku, Black first, five or more wins",
+  "device": "cuda",
+  "batch": 1,
+  "platform": "Windows-11-10.0.22631-SP0",
+  "torch": "2.13.0+cu130",
+  "hardware": "NVIDIA GeForce RTX 4070 SUPER",
+  "simulation_guard": 1000000,
+  "maximum_legal_depth": 225,
+  "archive_reuse": false,
+  "presets": {
+    "Fast": 0.1,
+    "Standard": 1.0,
+    "Strong": 5.0,
+    "Extended": 30.0,
+    "Fixed512": null
+  },
+  "models": {
+    "ddqn-original": {
+      "path": "experiments/exp_004_gomoku/runs/phase3_extension/original/transition_1000000.model.pt",
+      "sha256": "1582d04ea792c7cca2e437655d35a9392893fce486d7e034cbf437bcbab292bb",
+      "kind": "ddqn",
+      "architecture": "local_v1",
+      "source": "phase_3/enhanced/results/supplementary_evaluation/complete.json",
+      "available": true,
+      "error": null
+    },
+    "ddqn-enhanced": {
+      "path": "experiments/exp_004_gomoku/runs/phase3_extension/enhanced/transition_1000000.model.pt",
+      "sha256": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "source": "phase_3/enhanced/results/supplementary_evaluation/complete.json",
+      "available": true,
+      "error": null
+    },
+    "ddqn-500k": {
+      "path": "experiments/exp_004_gomoku/runs/phase3_extension/enhanced/transition_500000.model.pt",
+      "sha256": "41c27041c52894b57fc5892f027a0d4f012144c255f1b2e38ccf788d39219a94",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "source": "phase_3/enhanced/results/supplementary_evaluation/complete.json",
+      "available": true,
+      "error": null
+    },
+    "ddqn-750k": {
+      "path": "experiments/exp_004_gomoku/runs/phase3_extension/enhanced/transition_750000.model.pt",
+      "sha256": "07463d6b30631207946cdcdd562d26e22063cd3d3114abdd07c6fa9e0018b5e3",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "source": "phase_3/enhanced/results/supplementary_evaluation/complete.json",
+      "available": true,
+      "error": null
+    },
+    "az-original": {
+      "path": "tmp/exp004_phase5/formal_4000/latest.model.pt",
+      "sha256": "6055c919e50a83ba020c5a424e046854b94849bc9ea6a811d2d5be5eb08e82aa",
+      "kind": "az",
+      "architecture": "az_global_context_v1",
+      "source": "phase_5/results/formal_4000/checkpoint_manifest.json",
+      "available": true,
+      "error": null
+    },
+    "az-2400": {
+      "path": "tmp/exp004_phase5/enhanced_az/formal/transition_26256.model.pt",
+      "sha256": "e2f2982d905a1a2d8b244705f0a416c7c0aee377061142dfb3c5920daf306732",
+      "kind": "az",
+      "architecture": "az_global_context_v1",
+      "source": "phase_5/results/enhanced/checkpoint_manifest.json",
+      "available": true,
+      "error": null
+    },
+    "az-4000": {
+      "path": "tmp/exp004_phase5/enhanced_az/formal/latest.model.pt",
+      "sha256": "1da3da0af6831454224e75057af5d38375c42b5931179028a3b8ba3f44155699",
+      "kind": "az",
+      "architecture": "az_global_context_v1",
+      "source": "phase_5/results/enhanced/checkpoint_manifest.json",
+      "available": true,
+      "error": null
+    },
+    "t31701": {
+      "path": "tmp/exp004_phase7/formal/transition_31701.model.pt",
+      "sha256": "6ecd958dd42429ed4e63f2c68598939c649a65cad98a937643062abbe28cff4f",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "source": "phase_7/results/formal/checkpoint_manifest.json",
+      "available": true,
+      "error": null
+    },
+    "t108850": {
+      "path": "tmp/exp004_phase7/formal/transition_108850.model.pt",
+      "sha256": "09e5034122c5156afd2a39863512e4eb585030c6f54cc99113da311879f8aaf2",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "source": "phase_7/results/formal/checkpoint_manifest.json",
+      "available": true,
+      "error": null
+    },
+    "latest": {
+      "path": "tmp/exp004_phase7/formal/latest.model.pt",
+      "sha256": "8e06518cc52d74393927cef6224ea177e64bdb2acd481e003be621b4d0ba8655",
+      "kind": "ddqn",
+      "architecture": "global_context_v1",
+      "source": "phase_7/results/formal/checkpoint_manifest.json",
+      "available": true,
+      "error": null
+    }
+  },
+  "strategies": {
+    "random": {
+      "label": "Random",
+      "method": "Random",
+      "artifact": null,
+      "representative": true
+    },
+    "tactical": {
+      "label": "Tactical Heuristic",
+      "method": "Tactical",
+      "artifact": null,
+      "representative": true
+    },
+    "pattern": {
+      "label": "Pattern Heuristic",
+      "method": "Pattern Heuristic",
+      "artifact": null,
+      "representative": true
+    },
+    "ab": {
+      "label": "Classical Alpha-Beta",
+      "method": "Alpha-Beta",
+      "artifact": null,
+      "representative": true
+    },
+    "ddqn-original": {
+      "label": "Original DDQN 1M",
+      "method": "ddqn",
+      "artifact": "ddqn-original",
+      "representative": true
+    },
+    "ddqn-enhanced": {
+      "label": "Enhanced DDQN 1M",
+      "method": "ddqn",
+      "artifact": "ddqn-enhanced",
+      "representative": true
+    },
+    "ddqn-500k": {
+      "label": "Enhanced DDQN 500k",
+      "method": "ddqn",
+      "artifact": "ddqn-500k",
+      "representative": false
+    },
+    "ddqn-750k": {
+      "label": "Enhanced DDQN 750k",
+      "method": "ddqn",
+      "artifact": "ddqn-750k",
+      "representative": false
+    },
+    "uct": {
+      "label": "Original UCT",
+      "method": "uct",
+      "artifact": null,
+      "representative": true
+    },
+    "radius": {
+      "label": "Radius 2 Random MCTS",
+      "method": "radius",
+      "artifact": null,
+      "representative": true
+    },
+    "tactical-mcts": {
+      "label": "Tactical Rollout MCTS",
+      "method": "tactical-mcts",
+      "artifact": null,
+      "representative": true
+    },
+    "pattern-mcts": {
+      "label": "Pattern Rollout MCTS",
+      "method": "pattern-mcts",
+      "artifact": null,
+      "representative": true
+    },
+    "c1": {
+      "label": "C1 Root Tactical-filtered MCTS",
+      "method": "C1",
+      "artifact": null,
+      "representative": true
+    },
+    "c2": {
+      "label": "C2 All-tree Tactical-filtered MCTS",
+      "method": "C2",
+      "artifact": null,
+      "representative": true
+    },
+    "neural-ab-p": {
+      "label": "Neural AB-P",
+      "method": "Neural AB-P",
+      "artifact": "az-2400",
+      "representative": true
+    },
+    "neural-ab-pv": {
+      "label": "Neural AB-PV",
+      "method": "Neural AB-PV",
+      "artifact": "az-2400",
+      "representative": true
+    },
+    "initial-p0": {
+      "label": "Initial DDQN-P0",
+      "method": "p0",
+      "artifact": "ddqn-enhanced",
+      "representative": true
+    },
+    "az-original-raw": {
+      "label": "Original AZ 4,000 \u00b7 Raw",
+      "method": "az-raw",
+      "artifact": "az-original",
+      "representative": true
+    },
+    "az-original-pure": {
+      "label": "Original AZ 4,000 \u00b7 Pure PUCT",
+      "method": "pure",
+      "artifact": "az-original",
+      "representative": true
+    },
+    "az-2400-raw": {
+      "label": "Enhanced AZ 2,400 \u00b7 Raw",
+      "method": "az-raw",
+      "artifact": "az-2400",
+      "representative": true
+    },
+    "az-2400-pure": {
+      "label": "Enhanced AZ 2,400 \u00b7 Pure PUCT",
+      "method": "pure",
+      "artifact": "az-2400",
+      "representative": true
+    },
+    "az-2400-enhanced": {
+      "label": "Enhanced AZ 2,400 \u00b7 Enhanced PUCT",
+      "method": "enhanced",
+      "artifact": "az-2400",
+      "representative": true
+    },
+    "az-4000-raw": {
+      "label": "Enhanced AZ 4,000 \u00b7 Raw",
+      "method": "az-raw",
+      "artifact": "az-4000",
+      "representative": false
+    },
+    "az-4000-pure": {
+      "label": "Enhanced AZ 4,000 \u00b7 Pure PUCT",
+      "method": "pure",
+      "artifact": "az-4000",
+      "representative": false
+    },
+    "az-4000-enhanced": {
+      "label": "Enhanced AZ 4,000 \u00b7 Enhanced PUCT",
+      "method": "enhanced",
+      "artifact": "az-4000",
+      "representative": false
+    },
+    "t31701-raw": {
+      "label": "Phase 7 t31701 \u00b7 Raw",
+      "method": "ddqn",
+      "artifact": "t31701",
+      "representative": false
+    },
+    "t31701-tactical": {
+      "label": "Phase 7 t31701 \u00b7 Raw + Tactical",
+      "method": "ddqn-tactical",
+      "artifact": "t31701",
+      "representative": false
+    },
+    "t31701-p0": {
+      "label": "Phase 7 t31701 \u00b7 P0",
+      "method": "p0",
+      "artifact": "t31701",
+      "representative": true
+    },
+    "t31701-pv": {
+      "label": "Phase 7 t31701 \u00b7 PV",
+      "method": "pv",
+      "artifact": "t31701",
+      "representative": false
+    },
+    "t31701-r2": {
+      "label": "Phase 7 t31701 \u00b7 P0 Adaptive Reuse",
+      "method": "r2",
+      "artifact": "t31701",
+      "representative": false
+    },
+    "t108850-raw": {
+      "label": "Phase 7 t108850 \u00b7 Raw",
+      "method": "ddqn",
+      "artifact": "t108850",
+      "representative": false
+    },
+    "t108850-p0": {
+      "label": "Phase 7 t108850 \u00b7 P0",
+      "method": "p0",
+      "artifact": "t108850",
+      "representative": false
+    },
+    "latest-raw": {
+      "label": "Phase 7 latest \u00b7 Raw",
+      "method": "ddqn",
+      "artifact": "latest",
+      "representative": false
+    },
+    "latest-tactical": {
+      "label": "Phase 7 latest \u00b7 Raw + Tactical",
+      "method": "ddqn-tactical",
+      "artifact": "latest",
+      "representative": true
+    },
+    "latest-p0": {
+      "label": "Phase 7 latest \u00b7 P0",
+      "method": "p0",
+      "artifact": "latest",
+      "representative": true
+    },
+    "latest-pv": {
+      "label": "Phase 7 latest \u00b7 PV",
+      "method": "pv",
+      "artifact": "latest",
+      "representative": false
+    },
+    "latest-r2": {
+      "label": "Phase 7 latest \u00b7 P0 Adaptive Reuse",
+      "method": "r2",
+      "artifact": "latest",
+      "representative": false
+    }
+  },
+  "openings": [
+    {
+      "name": "empty",
+      "family": "Empty",
+      "moves": [],
+      "seed": 724921
+    },
+    {
+      "name": "concentrated-00",
+      "family": "Concentrated",
+      "moves": [
+        98,
+        81,
+        66,
+        35,
+        6,
+        34,
+        49,
+        95
+      ],
+      "seed": 724922
+    },
+    {
+      "name": "distributed-01",
+      "family": "Distributed",
+      "moves": [
+        114,
+        112,
+        175,
+        26,
+        80,
+        189,
+        129
+      ],
+      "seed": 724923
+    },
+    {
+      "name": "middle-02",
+      "family": "Middle",
+      "moves": [
+        144,
+        37,
+        156,
+        52,
+        26,
+        124,
+        107,
+        108,
+        150,
+        113,
+        43,
+        183,
+        53,
+        63,
+        64,
+        93,
+        201,
+        163
+      ],
+      "seed": 724924
+    },
+    {
+      "name": "concentrated-03",
+      "family": "Concentrated",
+      "moves": [
+        80,
+        100,
+        71,
+        84,
+        110,
+        39,
+        66,
+        68,
+        81
+      ],
+      "seed": 724925
+    },
+    {
+      "name": "distributed-04",
+      "family": "Distributed",
+      "moves": [
+        59,
+        66,
+        129,
+        83,
+        100,
+        213,
+        106,
+        51
+      ],
+      "seed": 724926
+    },
+    {
+      "name": "middle-05",
+      "family": "Middle",
+      "moves": [
+        192,
+        71,
+        24,
+        33,
+        13,
+        64,
+        205,
+        190,
+        145,
+        194,
+        141,
+        140,
+        78,
+        124,
+        144,
+        204
+      ],
+      "seed": 724927
+    },
+    {
+      "name": "concentrated-06",
+      "family": "Concentrated",
+      "moves": [
+        125,
+        96,
+        142,
+        114,
+        156,
+        110,
+        155,
+        129,
+        157,
+        115,
+        128,
+        83
+      ],
+      "seed": 724928
+    },
+    {
+      "name": "distributed-07",
+      "family": "Distributed",
+      "moves": [
+        101,
+        162,
+        203,
+        149,
+        224,
+        130,
+        221,
+        104
+      ],
+      "seed": 724929
+    },
+    {
+      "name": "middle-08",
+      "family": "Middle",
+      "moves": [
+        216,
+        12,
+        20,
+        4,
+        108,
+        101,
+        143,
+        170,
+        166,
+        89,
+        174,
+        44,
+        18,
+        67,
+        152,
+        179,
+        39,
+        182,
+        114,
+        220,
+        24
+      ],
+      "seed": 724930
+    },
+    {
+      "name": "concentrated-09",
+      "family": "Concentrated",
+      "moves": [
+        110,
+        101,
+        185,
+        129,
+        95,
+        111,
+        146,
+        171,
+        158,
+        172
+      ],
+      "seed": 724931
+    },
+    {
+      "name": "distributed-10",
+      "family": "Distributed",
+      "moves": [
+        24,
+        49,
+        112,
+        88,
+        32,
+        48,
+        56
+      ],
+      "seed": 724932
+    },
+    {
+      "name": "middle-11",
+      "family": "Middle",
+      "moves": [
+        175,
+        161,
+        222,
+        153,
+        129,
+        37,
+        16,
+        27,
+        17,
+        157,
+        142,
+        51,
+        187,
+        7,
+        15,
+        24,
+        106,
+        149,
+        52,
+        74
+      ],
+      "seed": 724933
+    },
+    {
+      "name": "concentrated-12",
+      "family": "Concentrated",
+      "moves": [
+        55,
+        25,
+        86,
+        43,
+        56,
+        52,
+        10,
+        24,
+        11,
+        57
+      ],
+      "seed": 724934
+    },
+    {
+      "name": "distributed-13",
+      "family": "Distributed",
+      "moves": [
+        167,
+        135,
+        62,
+        168,
+        218,
+        59,
+        44
+      ],
+      "seed": 724935
+    },
+    {
+      "name": "middle-14",
+      "family": "Middle",
+      "moves": [
+        224,
+        54,
+        188,
+        128,
+        96,
+        21,
+        180,
+        199,
+        93,
+        154,
+        116,
+        35,
+        207,
+        56,
+        28,
+        11,
+        129,
+        22,
+        153,
+        145,
+        63
+      ],
+      "seed": 724936
+    },
+    {
+      "name": "concentrated-15",
+      "family": "Concentrated",
+      "moves": [
+        65,
+        53,
+        50,
+        34,
+        80,
+        110,
+        109,
+        69,
+        68,
+        97
+      ],
+      "seed": 724937
+    },
+    {
+      "name": "distributed-16",
+      "family": "Distributed",
+      "moves": [
+        83,
+        169,
+        125,
+        191,
+        213,
+        52,
+        222,
+        133
+      ],
+      "seed": 724938
+    },
+    {
+      "name": "middle-17",
+      "family": "Middle",
+      "moves": [
+        98,
+        34,
+        136,
+        41,
+        125,
+        110,
+        85,
+        223,
+        45,
+        51,
+        142,
+        9,
+        14,
+        15,
+        224,
+        159,
+        36,
+        123,
+        130,
+        55
+      ],
+      "seed": 724939
+    },
+    {
+      "name": "concentrated-18",
+      "family": "Concentrated",
+      "moves": [
+        140,
+        124,
+        96,
+        109,
+        79,
+        94,
+        61
+      ],
+      "seed": 724940
+    },
+    {
+      "name": "distributed-19",
+      "family": "Distributed",
+      "moves": [
+        213,
+        21,
+        30,
+        143,
+        52,
+        146,
+        88,
+        178,
+        151,
+        82,
+        155
+      ],
+      "seed": 724941
+    },
+    {
+      "name": "middle-20",
+      "family": "Middle",
+      "moves": [
+        152,
+        131,
+        197,
+        102,
+        117,
+        15,
+        43,
+        103,
+        178,
+        170,
+        154,
+        137,
+        81,
+        222,
+        163,
+        145,
+        162,
+        219,
+        6,
+        44,
+        51,
+        218,
+        149,
+        18
+      ],
+      "seed": 724942
+    },
+    {
+      "name": "concentrated-21",
+      "family": "Concentrated",
+      "moves": [
+        46,
+        65,
+        80,
+        48,
+        77,
+        49,
+        109,
+        135,
+        105,
+        92,
+        90,
+        120
+      ],
+      "seed": 724943
+    },
+    {
+      "name": "distributed-22",
+      "family": "Distributed",
+      "moves": [
+        28,
+        8,
+        20,
+        206,
+        131,
+        100,
+        105,
+        38,
+        216,
+        120,
+        223,
+        70
+      ],
+      "seed": 724944
+    },
+    {
+      "name": "middle-23",
+      "family": "Middle",
+      "moves": [
+        85,
+        57,
+        76,
+        142,
+        66,
+        90,
+        73,
+        12,
+        68,
+        174,
+        22,
+        145,
+        205,
+        166,
+        64,
+        89,
+        106,
+        185,
+        124,
+        173,
+        206,
+        98
+      ],
+      "seed": 724945
+    },
+    {
+      "name": "concentrated-24",
+      "family": "Concentrated",
+      "moves": [
+        69,
+        96,
+        83,
+        111,
+        51,
+        100,
+        49,
+        129,
+        79
+      ],
+      "seed": 724946
+    },
+    {
+      "name": "distributed-25",
+      "family": "Distributed",
+      "moves": [
+        76,
+        159,
+        105,
+        92,
+        85,
+        1,
+        109,
+        201,
+        89,
+        134
+      ],
+      "seed": 724947
+    },
+    {
+      "name": "middle-26",
+      "family": "Middle",
+      "moves": [
+        86,
+        17,
+        120,
+        178,
+        136,
+        139,
+        39,
+        206,
+        151,
+        192,
+        59,
+        199,
+        143,
+        4,
+        194,
+        208
+      ],
+      "seed": 724948
+    }
+  ]
+}

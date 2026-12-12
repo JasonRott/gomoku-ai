@@ -1,0 +1,6 @@
+opponent,opening,W,D,L
+Tactical-filtered MCTS,middle,1,0,1
+Pattern Heuristic,quiet,0,0,2
+Tactical,middle,0,0,2
+Initial PUCT,middle,1,0,1
+Random,quiet,2,0,0

@@ -1,0 +1,3 @@
+cohort,left,right,raw_games,w,d,l,left_black_w,left_black_d,left_black_l,left_white_w,left_white_d,left_white_l,distinct,seed_blocks,paired_score,score_lo,score_hi,d4_unique
+Native,S2/latest,S3/latest,4,2,1,1,1,1,0,1,0,1,4,2,0.625,0.5,0.75,4
+Stochastic,S2/latest,S3/latest,40,18,2,20,17,2,1,1,0,19,36,20,0.475,0.4375,0.5,36

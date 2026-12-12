@@ -1,0 +1,1093 @@
+{
+  "variant": "DDQN-P0",
+  "reuse": "R2",
+  "starts": {
+    "quiet_core": [
+      112,
+      113,
+      128,
+      96,
+      127,
+      111
+    ],
+    "distributed": [
+      173,
+      203,
+      192,
+      107,
+      193,
+      66,
+      157,
+      57,
+      123,
+      133,
+      69,
+      35,
+      93,
+      51,
+      75,
+      195,
+      223,
+      32,
+      27,
+      13,
+      46,
+      8,
+      78,
+      91,
+      76,
+      153
+    ]
+  },
+  "seeds": {
+    "quiet_core": 704231,
+    "distributed": 704232
+  },
+  "strength": [
+    [
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "distributed",
+        704232,
+        true
+      ]
+    ],
+    [
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "distributed",
+        704232,
+        true
+      ]
+    ],
+    [
+      [
+        "time",
+        0.1,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "time",
+        0.1,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "time",
+        0.1,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "time",
+        0.1,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "time",
+        0.1,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "time",
+        0.1,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "time",
+        0.1,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "time",
+        0.1,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "distributed",
+        704232,
+        true
+      ]
+    ],
+    [
+      [
+        "time",
+        1.0,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "time",
+        1.0,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "time",
+        1.0,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "time",
+        1.0,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "time",
+        1.0,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "time",
+        1.0,
+        "R0",
+        "DDQN-PVQ",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ],
+      [
+        "time",
+        1.0,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "time",
+        1.0,
+        "R0",
+        "DDQN-PVQ",
+        "AZ-PV",
+        "distributed",
+        704232,
+        true
+      ]
+    ]
+  ],
+  "reuse_schedule": [
+    [
+      [
+        "sim",
+        128,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        128,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ]
+    ],
+    [
+      [
+        "sim",
+        1024,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        1024,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ]
+    ],
+    [
+      [
+        "sim",
+        128,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        128,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        128,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ]
+    ],
+    [
+      [
+        "sim",
+        1024,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        1024,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "sim",
+        1024,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ]
+    ],
+    [
+      [
+        "time",
+        1.0,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "time",
+        1.0,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ]
+    ],
+    [
+      [
+        "time",
+        1.0,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        false
+      ],
+      [
+        "time",
+        1.0,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "distributed",
+        704232,
+        true
+      ]
+    ]
+  ],
+  "throughput_starts": {
+    "probe_00": [
+      112,
+      113,
+      128,
+      96,
+      127,
+      111
+    ],
+    "probe_01": [
+      173,
+      203,
+      192,
+      107,
+      193,
+      66,
+      157,
+      57,
+      123,
+      133,
+      69,
+      35,
+      93,
+      51,
+      75,
+      195,
+      223,
+      32,
+      27,
+      13,
+      46,
+      8,
+      78,
+      91,
+      76,
+      153
+    ],
+    "probe_02": [
+      112,
+      68,
+      64,
+      127,
+      98,
+      65
+    ],
+    "probe_03": [
+      171,
+      216,
+      190,
+      89,
+      161,
+      84
+    ],
+    "probe_04": [
+      115,
+      126,
+      68,
+      124,
+      84,
+      142
+    ],
+    "probe_05": [
+      156,
+      24,
+      61,
+      89,
+      207,
+      13
+    ],
+    "probe_06": [
+      110,
+      99,
+      128,
+      66,
+      126,
+      141
+    ],
+    "probe_07": [
+      127,
+      92,
+      209,
+      28,
+      190,
+      198
+    ],
+    "probe_08": [
+      127,
+      128,
+      65,
+      95,
+      85,
+      79
+    ],
+    "probe_09": [
+      173,
+      51,
+      198,
+      40,
+      154,
+      12
+    ],
+    "probe_10": [
+      95,
+      79,
+      109,
+      141,
+      115,
+      111
+    ],
+    "probe_11": [
+      47,
+      179,
+      22,
+      177,
+      25,
+      92
+    ],
+    "probe_12": [
+      115,
+      79,
+      69,
+      145,
+      70,
+      111
+    ],
+    "probe_13": [
+      105,
+      136,
+      43,
+      72,
+      125,
+      170
+    ],
+    "probe_14": [
+      66,
+      70,
+      143,
+      69,
+      100,
+      158
+    ],
+    "probe_15": [
+      113,
+      73,
+      104,
+      203,
+      62,
+      106
+    ],
+    "probe_16": [
+      64,
+      84,
+      70,
+      68,
+      112,
+      85
+    ],
+    "probe_17": [
+      175,
+      101,
+      92,
+      47,
+      162,
+      75
+    ],
+    "probe_18": [
+      114,
+      109,
+      124,
+      144,
+      64,
+      115
+    ],
+    "probe_19": [
+      157,
+      161,
+      153,
+      41,
+      75,
+      221
+    ]
+  },
+  "throughput_seeds": {
+    "probe_00": 704336,
+    "probe_01": 704337,
+    "probe_02": 704338,
+    "probe_03": 704339,
+    "probe_04": 704340,
+    "probe_05": 704341,
+    "probe_06": 704342,
+    "probe_07": 704343,
+    "probe_08": 704344,
+    "probe_09": 704345,
+    "probe_10": 704346,
+    "probe_11": 704347,
+    "probe_12": 704348,
+    "probe_13": 704349,
+    "probe_14": 704350,
+    "probe_15": 704351,
+    "probe_16": 704352,
+    "probe_17": 704353,
+    "probe_18": 704354,
+    "probe_19": 704355
+  },
+  "match_seconds": 176.6451288005337,
+  "reuse_seconds": 31.4573049005121,
+  "total_seconds": 975.2821666998789,
+  "nominal_timed_discount_budget": 1024,
+  "shortlist_scores": {
+    "DDQN-P0": [
+      4,
+      8
+    ],
+    "DDQN-PVQ": [
+      4,
+      8
+    ]
+  },
+  "reuse_scores": {
+    "R0": [
+      4,
+      -120
+    ],
+    "R1": [
+      4,
+      -114
+    ],
+    "R2": [
+      4,
+      -114
+    ]
+  },
+  "supplement": [
+    [
+      [
+        "time",
+        1.0,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "time",
+        1.0,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ]
+    ],
+    [
+      [
+        "time",
+        1.0,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "time",
+        1.0,
+        "R1",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ]
+    ],
+    [
+      [
+        "time",
+        1.0,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "time",
+        1.0,
+        "R2",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ]
+    ],
+    [
+      [
+        "sim",
+        2048,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        2048,
+        "R0",
+        "DDQN-P0",
+        "Raw DDQN",
+        "quiet_core",
+        704231,
+        true
+      ],
+      [
+        "sim",
+        2048,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "quiet_core",
+        704231,
+        false
+      ],
+      [
+        "sim",
+        2048,
+        "R0",
+        "DDQN-P0",
+        "AZ-PV",
+        "quiet_core",
+        704231,
+        true
+      ]
+    ]
+  ],
+  "supplement_seconds": 95.912084300071
+}

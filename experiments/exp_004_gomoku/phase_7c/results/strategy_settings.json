@@ -1,0 +1,240 @@
+{
+  "ab": {
+    "artifact": null,
+    "method": "Alpha-Beta",
+    "native_budget_s": 3.0,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "no_scored_alternatives": 12
+    },
+    "sampled_changes": 0
+  },
+  "az-2400-enhanced": {
+    "artifact": "az-2400",
+    "method": "enhanced",
+    "native_budget_s": 3.0,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "root_visits": 12
+    },
+    "sampled_changes": 2
+  },
+  "az-original-pure": {
+    "artifact": "az-original",
+    "method": "pure",
+    "native_budget_s": 3.0,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "root_visits": 12
+    },
+    "sampled_changes": 3
+  },
+  "c2": {
+    "artifact": null,
+    "method": "C2",
+    "native_budget_s": 3.0,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "root_visits": 12
+    },
+    "sampled_changes": 3
+  },
+  "ddqn-enhanced": {
+    "artifact": "ddqn-enhanced",
+    "method": "ddqn",
+    "native_budget_s": null,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "legal_q": 12
+    },
+    "sampled_changes": 5
+  },
+  "ddqn-original": {
+    "artifact": "ddqn-original",
+    "method": "ddqn",
+    "native_budget_s": null,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "legal_q": 12
+    },
+    "sampled_changes": 5
+  },
+  "initial-p0": {
+    "artifact": "ddqn-enhanced",
+    "method": "p0",
+    "native_budget_s": 3.0,
+    "puct_temperature": 0.2,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "root_visits": 12
+    },
+    "sampled_changes": 1
+  },
+  "latest-p0": {
+    "artifact": "latest",
+    "method": "p0",
+    "native_budget_s": 3.0,
+    "puct_temperature": 0.2,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "root_visits": 192
+    },
+    "sampled_changes": 60
+  },
+  "latest-pv": {
+    "artifact": "latest",
+    "method": "pv",
+    "native_budget_s": 3.0,
+    "puct_temperature": 0.2,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "root_visits": 132
+    },
+    "sampled_changes": 26
+  },
+  "latest-raw": {
+    "artifact": "latest",
+    "method": "ddqn",
+    "native_budget_s": null,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "legal_q": 12
+    },
+    "sampled_changes": 5
+  },
+  "latest-tactical": {
+    "artifact": "latest",
+    "method": "ddqn-tactical",
+    "native_budget_s": null,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "legal_q": 72
+    },
+    "sampled_changes": 29
+  },
+  "neural-ab-p": {
+    "artifact": "az-2400",
+    "method": "Neural AB-P",
+    "native_budget_s": 3.0,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "no_scored_alternatives": 12
+    },
+    "sampled_changes": 0
+  },
+  "pattern": {
+    "artifact": null,
+    "method": "Pattern Heuristic",
+    "native_budget_s": null,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "no_scored_alternatives": 12
+    },
+    "sampled_changes": 0
+  },
+  "random": {
+    "artifact": null,
+    "method": "Random",
+    "native_budget_s": null,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "local_random": 6
+    },
+    "sampled_changes": 6
+  },
+  "rapfi": {
+    "artifact": "Rapfi-250615",
+    "method": "Gomocup",
+    "native_budget_s": 3.0,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {},
+    "sampled_changes": 0
+  },
+  "t31701-p0": {
+    "artifact": "t31701",
+    "method": "p0",
+    "native_budget_s": 3.0,
+    "puct_temperature": 0.2,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "root_visits": 132
+    },
+    "sampled_changes": 44
+  },
+  "t31701-pv": {
+    "artifact": "t31701",
+    "method": "pv",
+    "native_budget_s": 3.0,
+    "puct_temperature": 0.2,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "root_visits": 126
+    },
+    "sampled_changes": 30
+  },
+  "t31701-tactical": {
+    "artifact": "t31701",
+    "method": "ddqn-tactical",
+    "native_budget_s": null,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "legal_q": 12
+    },
+    "sampled_changes": 4
+  },
+  "tactical": {
+    "artifact": null,
+    "method": "Tactical",
+    "native_budget_s": null,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "no_scored_alternatives": 12
+    },
+    "sampled_changes": 0
+  },
+  "uct": {
+    "artifact": null,
+    "method": "uct",
+    "native_budget_s": 3.0,
+    "puct_temperature": null,
+    "training_noise": false,
+    "training_visit_sampling": false,
+    "opening_decisions": {
+      "root_visits": 12
+    },
+    "sampled_changes": 6
+  }
+}

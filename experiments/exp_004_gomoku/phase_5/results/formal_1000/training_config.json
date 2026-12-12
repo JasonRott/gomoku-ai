@@ -1,0 +1,85 @@
+{
+  "latest": {
+    "metadata": {
+      "schema": 1,
+      "rules": "freestyle-15-current-player-v1",
+      "kind": "az",
+      "config": {
+        "width": 64,
+        "blocks": 4,
+        "lr": 0.0001,
+        "l2": 0.0001,
+        "capacity": 10000,
+        "warmup": 2048,
+        "batch": 256,
+        "replay_ratio": 8,
+        "round_games": 20,
+        "formal_budget": 1000,
+        "seed": 5506,
+        "simulations": 128,
+        "inference_batch": 20,
+        "pilot": false
+      },
+      "stats": {
+        "games": 1000,
+        "transitions": 33190,
+        "updates": 973,
+        "version": 48,
+        "update_credit": 48,
+        "eligible": 31142,
+        "evictions": 23190,
+        "selfplay_seconds": 1623.9240686977282,
+        "update_seconds": 19.564901700243354,
+        "active_seconds": 1660.1109741004184
+      },
+      "torch": "2.13.0+cu130",
+      "cuda": "13.0",
+      "architecture": "az_global_context_v1",
+      "training_mode": "az_global_context_v1"
+    },
+    "sha256": {
+      "latest.model.pt": "958a80ed00dfd45155b56a6b8487b6490b5e4faced914b43cfbb54e6409f8943",
+      "latest.resume.pt": "89edc85a04948400b6b99d577b78637bb1bec0e7455dee16babd9798e5d86680"
+    }
+  },
+  "launchers": [
+    {
+      "attempt": "20261209-123447-907-41864-launcher",
+      "launcher_exit_code": 1,
+      "resume": false,
+      "conda_exit_code": null,
+      "ended": "2026-12-09T12:34:50.2841775+08:00",
+      "wall_seconds": 2.3882607,
+      "started": "2026-12-09T12:34:47.8959168+08:00"
+    },
+    {
+      "attempt": "20261209-123459-192-80932-launcher",
+      "exit_record_missing": true
+    },
+    {
+      "attempt": "20261209-132212-369-17728-launcher",
+      "launcher_exit_code": 0,
+      "ended": "2026-12-09T13:37:36.9521417+08:00",
+      "conda_exit_code": 0,
+      "resume": true,
+      "wall_seconds": 924.5938049,
+      "started": "2026-12-09T13:22:12.3583368+08:00"
+    }
+  ],
+  "checkpoint_write_and_verify_seconds": 25.0,
+  "recovery_probe": {
+    "launcher_exit_code": 0,
+    "resume": true,
+    "wall_seconds": 14.4177129,
+    "started": "2026-12-09T13:37:37.7197727+08:00",
+    "conda_exit_code": 0,
+    "ended": "2026-12-09T13:37:52.1374856+08:00",
+    "committed_games": 1000,
+    "additional_games": 0
+  },
+  "evaluation_wall": {
+    "started": "2026-12-09T13:37:52.1917335+08:00",
+    "wall_seconds": 178.7766934,
+    "ended": "2026-12-09T13:40:50.9684269+08:00"
+  }
+}

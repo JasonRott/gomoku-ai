@@ -1,0 +1,131 @@
+{
+  "python": "3.12.16",
+  "size": 15,
+  "positions": {
+    "quiet": [
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        7,
+        6
+      ]
+    ],
+    "middle": [
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    "direct_win": [
+      [
+        7,
+        5
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        9
+      ]
+    ]
+  },
+  "hash_seed": 4042026,
+  "trajectory_test_seed": 404,
+  "depth": 8,
+  "budgets": [
+    1000,
+    10000
+  ],
+  "radius": 2,
+  "tt_size": 4096,
+  "seconds": null,
+  "weights": {
+    "five": 100000,
+    "open_four": 9000,
+    "closed_four": 650,
+    "broken_four_open": 650,
+    "broken_four_closed": 650,
+    "straight_three": 120,
+    "broken_three": 100,
+    "open_two": 12,
+    "double_three": 250,
+    "four_three": 950,
+    "double_four": 3500
+  }
+}

@@ -1,0 +1,6 @@
+subject,opponent,reference,alternative,n_per_arm,clusters,delta,lo,hi
+p0:t31701,p0:initial,sim/512/R0,sim/2048/R0,4,2,-0.25,-0.5,0.0
+p0:t31701,p0:initial,sim/512/R0,sim/512/R2,12,6,-0.08333333333333333,-0.25,0.0
+p0:t31701,az,sim/512/R0,sim/2048/R0,4,2,-0.25,-0.5,0.0
+p0:t31701,az,time/1/R0,time/1/R2,4,2,0.0,-0.5,0.5
+p0:t31701,alphabeta,sim/512/R0,sim/2048/R0,4,2,0.0,0.0,0.0

@@ -1,0 +1,21 @@
+{
+  "replacements": {
+    "t31701-p0": 24,
+    "t31701-pv": 11,
+    "latest-p0": 23,
+    "latest-pv": 14
+  },
+  "diagnostics": {
+    "t31701-p0": 5,
+    "t31701-pv": 5,
+    "latest-pv": 5,
+    "latest-p0": 5
+  },
+  "d4_equivalent_changes": 19,
+  "introduced_forced3": 0,
+  "rows": 240,
+  "d4_prefixes": 25,
+  "repeated_prefixes": 8,
+  "repeated_consistent": 8,
+  "diagnostic_caveat": "Historical decision stats unavailable. Reruns use recorded search count (capped at 4096) and new fixed seeds."
+}

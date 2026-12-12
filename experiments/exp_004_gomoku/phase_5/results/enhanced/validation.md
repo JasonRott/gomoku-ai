@@ -1,0 +1,9 @@
+# Enhanced AlphaZero 正式驗證
+
+- **回歸**。在 `jason-research` 執行 `python -m pytest -q --import-mode=importlib experiments --ignore=experiments/exp_004_gomoku/runs --ignore=experiments/exp_004_gomoku/demo/web`，230 passed，75.23 秒。Phase 5 的隔離 PyTorch suite 共 9 項，覆蓋新增的 root 和 internal exact 判定、首次 singleton 防守、候選歸一化、全遮蔽 loss、β=0、batch 和 seed 可重現性。
+- **Expert**。Enhanced DDQN 1M teacher 的 SHA-256 為 `daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27`。用獨立視窗棋盤逐個重播 10,600 個 Expert 棋面的合法 prefix，檢查勝防標籤、完整概率、D4 唯一性和排除集。逐張量核對 500 次 Policy-only 更新前後的 Value Head，所有權重相同。[Expert 設定](expert_config.json) · [資料 metadata](expert_positions.jsonl.gz)
+- **Self-play 與 Replay**。獨立重播全部 180 局 Pilot 與 4,000 局正式棋譜，核對真實終局、合法選擇、Radius 2、零次直接決策的模擬記錄、exact 與實際 terminal targets、Policy mask、guidance 時程、FIFO 與更新額度。另從 1,000／1,200／2,400／4,000 局 full-resume 逐筆核對全部保留的 39,504 個 replay targets，含相對棋盤、128-visit fractions、正規化、FIFO 次序、signed outcome 與記錄的來源。
+- **Checkpoint 與恢復**。重算 random init、Expert Pretrained、正式 0–4,000 每 20 局共 201 組 milestone、latest 及 A/B 的兩份模型檔 SHA-256，共 206 對。Pilot 多次恢復以續過 warm-up，並驗證已到 Pilot 預算的 resume。正式完成後在獨立複本以原參數 resume，檢查局數、updates、simulations 均相同，新增 0 局。[Checkpoint manifest](checkpoint_manifest.json) · [Run 與退出紀錄](run_config.json)
+- **評估**。驗證 1,189 筆固定棋例結果與 708 筆 Value 預測，涵蓋 11 個網路 checkpoint 與 color-only baseline，並逐局獨立重播 192 局固定模擬預算及 8 局時間預算對戰。原始固定棋例及 Value holdout 直接重用，Original 的 823 筆固定搜尋結果另存相同內容。[評估設定](evaluation_config.json) · [正式進度紀錄](evaluation.log)
+- **Notebook／Desktop**。以 `Python (Jason Research)` kernel 完整執行 [Notebook](../../enhanced/enhanced.ipynb)。Desktop Tk 在 CUDA 載入 4,000 局最終 weights，驗證 Neural Policy、AlphaZero-style、Enhanced PUCT 三種模式的落子及機率與 core adapter 一致。另驗證 Enhanced PUCT 在立即勝局面顯示正確原因、零模擬及正常落子。
+- **Web**。新模型與 Enhanced PUCT 策略尚未同步至 Portal。正式研究與 Desktop smoke 測試已獨立完成。

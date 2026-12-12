@@ -1,0 +1,13 @@
+cohort,left,right,n,wins,draws,losses,unique,d4_unique,seconds
+CostExternal,S3/latest,rapfi,2,0,0,2,2,2,166.6040797997266
+CostExternal,S3/t31701,rapfi,2,0,0,2,2,2,173.6455859998241
+DevBoth,t31701-p0,t31701-pv,4,2,0,2,4,4,465.7913018008694
+DevNative,t31701-p0,t31701-pv,4,0,0,4,4,4,439.621839501895
+DevP0Only,t31701-p0,t31701-pv,4,1,0,3,4,4,525.8680508006364
+DevPVOnly,t31701-p0,t31701-pv,4,1,0,3,4,4,324.5089541999623
+Development,S0/latest,S1/latest,2,0,0,2,2,2,246.40556730050594
+Development,S0/latest,S2/latest,2,0,0,2,2,2,183.66667440067977
+Development,S0/latest,S3/latest,2,0,0,2,2,2,190.07623250130564
+Development,S0/t31701,S1/t31701,2,1,0,1,2,2,168.26349589973688
+Development,S0/t31701,S2/t31701,2,1,0,1,2,2,120.20832959935069
+Development,S0/t31701,S3/t31701,2,1,0,1,2,2,168.33729580044746

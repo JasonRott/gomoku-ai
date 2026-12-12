@@ -1,0 +1,1175 @@
+view,lane,budget,subject,opponent,stratum,games,W,D,L,score,clusters,unique,repeats,cluster_low,cluster_high
+combined,time,0.1,DDQN,raw:2400,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,time,0.1,raw:2400,DDQN,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,time,0.1,DDQN,Pattern Heuristic,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,time,0.1,Pattern Heuristic,DDQN,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,time,0.1,Alpha-Beta,DDQN,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,time,0.1,DDQN,Alpha-Beta,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,time,0.1,C2,DDQN,,4,0,0,4,0.0,2,4,0,0.0,0.0
+combined,time,0.1,DDQN,C2,,4,4,0,0,1.0,2,4,0,1.0,1.0
+combined,time,0.1,pure:2400,DDQN,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,time,0.1,DDQN,pure:2400,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,time,0.1,pure:2400,enhanced:2400,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,time,0.1,enhanced:2400,pure:2400,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,time,1,Alpha-Beta,DDQN,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,time,1,DDQN,Alpha-Beta,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,time,1,Alpha-Beta,enhanced:2400,,14,7,0,7,0.5,7,13,1,0.21428571428571427,0.7857142857142857
+combined,time,1,enhanced:2400,Alpha-Beta,,14,7,0,7,0.5,7,13,1,0.21428571428571427,0.7857142857142857
+combined,time,1,C2,DDQN,,4,0,0,4,0.0,2,4,0,0.0,0.0
+combined,time,1,DDQN,C2,,4,4,0,0,1.0,2,4,0,1.0,1.0
+combined,time,1,pure:2400,DDQN,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,time,1,DDQN,pure:2400,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,time,1,pure:2400,enhanced:2400,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,time,1,enhanced:2400,pure:2400,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,time,1,enhanced:2400,DDQN,,14,6,0,8,0.42857142857142855,7,14,0,0.21428571428571427,0.6428571428571429
+combined,time,1,DDQN,enhanced:2400,,14,8,0,6,0.5714285714285714,7,14,0,0.35714285714285715,0.7857142857142857
+combined,time,1,enhanced:2400,raw:2400,,14,11,0,3,0.7857142857142857,7,13,1,0.5714285714285714,0.9285714285714286
+combined,time,1,raw:2400,enhanced:2400,,14,3,0,11,0.21428571428571427,7,13,1,0.07142857142857142,0.42857142857142855
+combined,time,5,Alpha-Beta,enhanced:2400,,6,1,0,5,0.16666666666666666,3,6,0,0.0,0.5
+combined,time,5,enhanced:2400,Alpha-Beta,,6,5,0,1,0.8333333333333334,3,6,0,0.5,1.0
+combined,time,5,Alpha-Beta,DDQN,,2,1,0,1,0.5,1,2,0,,
+combined,time,5,DDQN,Alpha-Beta,,2,1,0,1,0.5,1,2,0,,
+combined,time,5,enhanced:2400,DDQN,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,time,5,DDQN,enhanced:2400,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,sim,128,pure:2400,enhanced:2400,,4,2,0,2,0.5,2,4,0,0.5,0.5
+combined,sim,128,enhanced:2400,pure:2400,,4,2,0,2,0.5,2,4,0,0.5,0.5
+combined,sim,2048,pure:2400,enhanced:2400,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,sim,2048,enhanced:2400,pure:2400,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,time,0.1,Neural AB-P,Alpha-Beta,,2,1,0,1,0.5,1,2,0,,
+combined,time,0.1,Alpha-Beta,Neural AB-P,,2,1,0,1,0.5,1,2,0,,
+combined,time,0.1,Neural AB-P,enhanced:2400,,2,1,0,1,0.5,1,2,0,,
+combined,time,0.1,enhanced:2400,Neural AB-P,,2,1,0,1,0.5,1,2,0,,
+combined,time,0.1,Neural AB-P,DDQN,,2,1,0,1,0.5,1,2,0,,
+combined,time,0.1,DDQN,Neural AB-P,,2,1,0,1,0.5,1,2,0,,
+combined,time,0.1,Neural AB-PV,Alpha-Beta,,2,0,0,2,0.0,1,2,0,,
+combined,time,0.1,Alpha-Beta,Neural AB-PV,,2,2,0,0,1.0,1,2,0,,
+combined,time,0.1,Neural AB-PV,enhanced:2400,,2,0,0,2,0.0,1,2,0,,
+combined,time,0.1,enhanced:2400,Neural AB-PV,,2,2,0,0,1.0,1,2,0,,
+combined,time,0.1,Neural AB-PV,DDQN,,2,0,0,2,0.0,1,2,0,,
+combined,time,0.1,DDQN,Neural AB-PV,,2,2,0,0,1.0,1,2,0,,
+combined,time,1,Neural AB-P,Alpha-Beta,,2,1,0,1,0.5,1,1,1,,
+combined,time,1,Alpha-Beta,Neural AB-P,,2,1,0,1,0.5,1,1,1,,
+combined,time,1,Neural AB-P,enhanced:2400,,4,0,0,4,0.0,2,4,0,0.0,0.0
+combined,time,1,enhanced:2400,Neural AB-P,,4,4,0,0,1.0,2,4,0,1.0,1.0
+combined,time,1,Neural AB-P,DDQN,,2,1,0,1,0.5,1,2,0,,
+combined,time,1,DDQN,Neural AB-P,,2,1,0,1,0.5,1,2,0,,
+combined,time,1,Neural AB-PV,Alpha-Beta,,2,0,0,2,0.0,1,2,0,,
+combined,time,1,Alpha-Beta,Neural AB-PV,,2,2,0,0,1.0,1,2,0,,
+combined,time,1,Neural AB-PV,enhanced:2400,,4,0,0,4,0.0,2,4,0,0.0,0.0
+combined,time,1,enhanced:2400,Neural AB-PV,,4,4,0,0,1.0,2,4,0,1.0,1.0
+combined,time,1,Neural AB-PV,DDQN,,2,1,0,1,0.5,1,2,0,,
+combined,time,1,DDQN,Neural AB-PV,,2,1,0,1,0.5,1,2,0,,
+combined,time,1,Neural AB-P,Neural AB-PV,,2,2,0,0,1.0,1,2,0,,
+combined,time,1,Neural AB-PV,Neural AB-P,,2,0,0,2,0.0,1,2,0,,
+combined,time,5,Neural AB-P,enhanced:2400,,2,1,0,1,0.5,1,2,0,,
+combined,time,5,enhanced:2400,Neural AB-P,,2,1,0,1,0.5,1,2,0,,
+combined,time,5,Neural AB-PV,Alpha-Beta,,2,0,0,2,0.0,1,2,0,,
+combined,time,5,Alpha-Beta,Neural AB-PV,,2,2,0,0,1.0,1,2,0,,
+combined,sim,128,enhanced:2400,Pattern Heuristic,,6,3,0,3,0.5,3,5,1,0.5,0.5
+combined,sim,128,Pattern Heuristic,enhanced:2400,,6,3,0,3,0.5,3,5,1,0.5,0.5
+combined,sim,128,enhanced:2400,DDQN,,14,6,0,8,0.42857142857142855,7,14,0,0.2857142857142857,0.5
+combined,sim,128,DDQN,enhanced:2400,,14,8,0,6,0.5714285714285714,7,14,0,0.5,0.7142857142857143
+combined,sim,128,enhanced:2400,C2,,6,6,0,0,1.0,3,6,0,1.0,1.0
+combined,sim,128,C2,enhanced:2400,,6,0,0,6,0.0,3,6,0,0.0,0.0
+combined,sim,128,enhanced:2400,Alpha-Beta,,14,8,0,6,0.5714285714285714,7,13,1,0.5,0.7142857142857143
+combined,sim,128,Alpha-Beta,enhanced:2400,,14,6,0,8,0.42857142857142855,7,13,1,0.2857142857142857,0.5
+combined,sim,128,enhanced:2400,raw:2400,,14,10,0,4,0.7142857142857143,7,13,1,0.5714285714285714,0.9285714285714286
+combined,sim,128,raw:2400,enhanced:2400,,14,4,0,10,0.2857142857142857,7,13,1,0.07142857142857142,0.42857142857142855
+combined,sim,2048,enhanced:2400,Pattern Heuristic,,4,4,0,0,1.0,2,4,0,1.0,1.0
+combined,sim,2048,Pattern Heuristic,enhanced:2400,,4,0,0,4,0.0,2,4,0,0.0,0.0
+combined,sim,2048,enhanced:2400,DDQN,,14,10,0,4,0.7142857142857143,7,14,0,0.5714285714285714,0.8571428571428571
+combined,sim,2048,DDQN,enhanced:2400,,14,4,0,10,0.2857142857142857,7,14,0,0.14285714285714285,0.42857142857142855
+combined,sim,2048,enhanced:2400,C2,,4,4,0,0,1.0,2,4,0,1.0,1.0
+combined,sim,2048,C2,enhanced:2400,,4,0,0,4,0.0,2,4,0,0.0,0.0
+combined,sim,2048,enhanced:2400,Alpha-Beta,,14,11,0,3,0.7857142857142857,7,13,1,0.6428571428571429,0.9285714285714286
+combined,sim,2048,Alpha-Beta,enhanced:2400,,14,3,0,11,0.21428571428571427,7,13,1,0.07142857142857142,0.35714285714285715
+combined,sim,2048,enhanced:2400,raw:2400,,14,12,0,2,0.8571428571428571,7,13,1,0.7142857142857143,1.0
+combined,sim,2048,raw:2400,enhanced:2400,,14,2,0,12,0.14285714285714285,7,13,1,0.0,0.2857142857142857
+combined,sim,128,pure:2400,Pattern Heuristic,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,sim,128,Pattern Heuristic,pure:2400,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,sim,128,pure:2400,raw:2400,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,sim,128,raw:2400,pure:2400,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,sim,2048,pure:2400,Pattern Heuristic,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,sim,2048,Pattern Heuristic,pure:2400,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,sim,2048,pure:2400,raw:2400,,4,3,0,1,0.75,2,4,0,0.5,1.0
+combined,sim,2048,raw:2400,pure:2400,,4,1,0,3,0.25,2,4,0,0.0,0.5
+combined,time,0.1,enhanced:2400,Pattern Heuristic,,2,2,0,0,1.0,1,2,0,,
+combined,time,0.1,Pattern Heuristic,enhanced:2400,,2,0,0,2,0.0,1,2,0,,
+combined,time,0.1,enhanced:2400,DDQN,,2,0,0,2,0.0,1,2,0,,
+combined,time,0.1,DDQN,enhanced:2400,,2,2,0,0,1.0,1,2,0,,
+combined,time,0.1,enhanced:2400,C2,,2,2,0,0,1.0,1,2,0,,
+combined,time,0.1,C2,enhanced:2400,,2,0,0,2,0.0,1,2,0,,
+combined,time,0.1,enhanced:2400,Alpha-Beta,,2,1,0,1,0.5,1,2,0,,
+combined,time,0.1,Alpha-Beta,enhanced:2400,,2,1,0,1,0.5,1,2,0,,
+combined,time,0.1,enhanced:2400,raw:2400,,2,2,0,0,1.0,1,2,0,,
+combined,time,0.1,raw:2400,enhanced:2400,,2,0,0,2,0.0,1,2,0,,
+combined,time,1,enhanced:2400,Pattern Heuristic,,2,0,0,2,0.0,1,2,0,,
+combined,time,1,Pattern Heuristic,enhanced:2400,,2,2,0,0,1.0,1,2,0,,
+combined,time,1,enhanced:2400,C2,,2,2,0,0,1.0,1,2,0,,
+combined,time,1,C2,enhanced:2400,,2,0,0,2,0.0,1,2,0,,
+combined,time,5,enhanced:2400,Pattern Heuristic,,2,2,0,0,1.0,1,2,0,,
+combined,time,5,Pattern Heuristic,enhanced:2400,,2,0,0,2,0.0,1,2,0,,
+combined,time,5,enhanced:2400,C2,,2,2,0,0,1.0,1,2,0,,
+combined,time,5,C2,enhanced:2400,,2,0,0,2,0.0,1,2,0,,
+combined,time,5,enhanced:2400,raw:2400,,2,2,0,0,1.0,1,2,0,,
+combined,time,5,raw:2400,enhanced:2400,,2,0,0,2,0.0,1,2,0,,
+combined,phase3,depth4-node1000,Alpha-Beta,Pattern Heuristic,,14,8,0,6,0.5714285714285714,7,14,0,0.5,0.7142857142857143
+combined,phase3,depth4-node1000,Pattern Heuristic,Alpha-Beta,,14,6,0,8,0.42857142857142855,7,14,0,0.2857142857142857,0.5
+combined,phase3,depth4-node1000,Alpha-Beta,Random,,14,14,0,0,1.0,7,14,0,1.0,1.0
+combined,phase3,depth4-node1000,Random,Alpha-Beta,,14,0,0,14,0.0,7,14,0,0.0,0.0
+combined,phase3,depth4-node1000,Alpha-Beta,Tactical,,14,14,0,0,1.0,7,14,0,1.0,1.0
+combined,phase3,depth4-node1000,Tactical,Alpha-Beta,,14,0,0,14,0.0,7,14,0,0.0,0.0
+combined,phase3,depth4-node1000,Alpha-Beta,DDQN,,14,2,0,12,0.14285714285714285,7,14,0,0.0,0.2857142857142857
+combined,phase3,depth4-node1000,DDQN,Alpha-Beta,,14,12,0,2,0.8571428571428571,7,14,0,0.7142857142857143,1.0
+combined,phase3,depth4-node1000,Alpha-Beta,Original DDQN,,14,5,0,9,0.35714285714285715,7,14,0,0.14285714285714285,0.6428571428571429
+combined,phase3,depth4-node1000,Original DDQN,Alpha-Beta,,14,9,0,5,0.6428571428571429,7,14,0,0.35714285714285715,0.8571428571428571
+combined,phase3,depth4-node1000,Pattern Heuristic,Random,,14,14,0,0,1.0,7,14,0,1.0,1.0
+combined,phase3,depth4-node1000,Random,Pattern Heuristic,,14,0,0,14,0.0,7,14,0,0.0,0.0
+combined,phase3,depth4-node1000,Pattern Heuristic,Tactical,,14,14,0,0,1.0,7,14,0,1.0,1.0
+combined,phase3,depth4-node1000,Tactical,Pattern Heuristic,,14,0,0,14,0.0,7,14,0,0.0,0.0
+combined,phase3,depth4-node1000,Pattern Heuristic,DDQN,,14,2,0,12,0.14285714285714285,7,14,0,0.0,0.287499999999974
+combined,phase3,depth4-node1000,DDQN,Pattern Heuristic,,14,12,0,2,0.8571428571428571,7,14,0,0.7125000000000006,1.0
+combined,phase3,depth4-node1000,Pattern Heuristic,Original DDQN,,14,2,0,12,0.14285714285714285,7,14,0,0.0,0.2857142857142857
+combined,phase3,depth4-node1000,Original DDQN,Pattern Heuristic,,14,12,0,2,0.8571428571428571,7,14,0,0.7142857142857143,1.0
+combined,phase3,depth4-node1000,Random,Tactical,,14,0,0,14,0.0,7,14,0,0.0,0.0
+combined,phase3,depth4-node1000,Tactical,Random,,14,14,0,0,1.0,7,14,0,1.0,1.0
+combined,phase3,depth4-node1000,Random,DDQN,,14,0,0,14,0.0,7,14,0,0.0,0.0
+combined,phase3,depth4-node1000,DDQN,Random,,14,14,0,0,1.0,7,14,0,1.0,1.0
+combined,phase3,depth4-node1000,Random,Original DDQN,,14,0,0,14,0.0,7,14,0,0.0,0.0
+combined,phase3,depth4-node1000,Original DDQN,Random,,14,14,0,0,1.0,7,14,0,1.0,1.0
+combined,phase3,depth4-node1000,Tactical,DDQN,,14,0,0,14,0.0,7,14,0,0.0,0.0
+combined,phase3,depth4-node1000,DDQN,Tactical,,14,14,0,0,1.0,7,14,0,1.0,1.0
+combined,phase3,depth4-node1000,Tactical,Original DDQN,,14,0,0,14,0.0,7,14,0,0.0,0.0
+combined,phase3,depth4-node1000,Original DDQN,Tactical,,14,14,0,0,1.0,7,14,0,1.0,1.0
+combined,phase3,depth4-node1000,DDQN,Original DDQN,,14,11,0,3,0.7857142857142857,7,14,0,0.5714285714285714,0.9285714285714286
+combined,phase3,depth4-node1000,Original DDQN,DDQN,,14,3,0,11,0.21428571428571427,7,14,0,0.07142857142857142,0.42857142857142855
+combined,sim,128,Original AZ 4000,Random,,6,6,0,0,1.0,3,6,0,1.0,1.0
+combined,sim,128,Random,Original AZ 4000,,6,0,0,6,0.0,3,6,0,0.0,0.0
+combined,sim,128,Original AZ 4000,Tactical,,6,1,0,5,0.16666666666666666,3,6,0,0.0,0.5
+combined,sim,128,Tactical,Original AZ 4000,,6,5,0,1,0.8333333333333334,3,6,0,0.5,1.0
+combined,sim,128,Original AZ 4000,Pattern Heuristic,,6,0,0,6,0.0,3,6,0,0.0,0.0
+combined,sim,128,Pattern Heuristic,Original AZ 4000,,6,6,0,0,1.0,3,6,0,1.0,1.0
+combined,sim,128,Original AZ 4000,C2,,6,2,0,4,0.3333333333333333,3,6,0,0.0,0.5
+combined,sim,128,C2,Original AZ 4000,,6,4,0,2,0.6666666666666666,3,6,0,0.5,1.0
+combined,sim,128,enhanced:2400,Random,,6,6,0,0,1.0,3,6,0,1.0,1.0
+combined,sim,128,Random,enhanced:2400,,6,0,0,6,0.0,3,6,0,0.0,0.0
+combined,sim,128,enhanced:2400,Tactical,,6,6,0,0,1.0,3,6,0,1.0,1.0
+combined,sim,128,Tactical,enhanced:2400,,6,0,0,6,0.0,3,6,0,0.0,0.0
+combined,sim,128,enhanced:2400,Original AZ 4000,,6,6,0,0,1.0,3,6,0,1.0,1.0
+combined,sim,128,Original AZ 4000,enhanced:2400,,6,0,0,6,0.0,3,6,0,0.0,0.0
+stage,time,0.1,DDQN,raw:2400,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,0.1,raw:2400,DDQN,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,0.1,DDQN,Pattern Heuristic,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,0.1,Pattern Heuristic,DDQN,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,0.1,Alpha-Beta,DDQN,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,0.1,DDQN,Alpha-Beta,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,0.1,C2,DDQN,new_core,4,0,0,4,0.0,2,4,0,0.0,0.0
+stage,time,0.1,DDQN,C2,new_core,4,4,0,0,1.0,2,4,0,1.0,1.0
+stage,time,0.1,pure:2400,DDQN,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,0.1,DDQN,pure:2400,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,0.1,pure:2400,enhanced:2400,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,0.1,enhanced:2400,pure:2400,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,1,Alpha-Beta,DDQN,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,1,DDQN,Alpha-Beta,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,1,Alpha-Beta,enhanced:2400,new_core,4,2,0,2,0.5,2,4,0,0.0,1.0
+stage,time,1,enhanced:2400,Alpha-Beta,new_core,4,2,0,2,0.5,2,4,0,0.0,1.0
+stage,time,1,C2,DDQN,new_core,4,0,0,4,0.0,2,4,0,0.0,0.0
+stage,time,1,DDQN,C2,new_core,4,4,0,0,1.0,2,4,0,1.0,1.0
+stage,time,1,pure:2400,DDQN,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,1,DDQN,pure:2400,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,1,pure:2400,enhanced:2400,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,1,enhanced:2400,pure:2400,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,1,enhanced:2400,DDQN,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,1,DDQN,enhanced:2400,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,1,enhanced:2400,raw:2400,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,1,raw:2400,enhanced:2400,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,5,Alpha-Beta,enhanced:2400,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,5,enhanced:2400,Alpha-Beta,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,5,Alpha-Beta,DDQN,new_core,2,1,0,1,0.5,1,2,0,,
+stage,time,5,DDQN,Alpha-Beta,new_core,2,1,0,1,0.5,1,2,0,,
+stage,time,5,enhanced:2400,DDQN,new_core,2,1,0,1,0.5,1,2,0,,
+stage,time,5,DDQN,enhanced:2400,new_core,2,1,0,1,0.5,1,2,0,,
+stage,sim,128,pure:2400,enhanced:2400,new_core,4,2,0,2,0.5,2,4,0,0.5,0.5
+stage,sim,128,enhanced:2400,pure:2400,new_core,4,2,0,2,0.5,2,4,0,0.5,0.5
+stage,sim,2048,pure:2400,enhanced:2400,new_core,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,sim,2048,enhanced:2400,pure:2400,new_core,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,time,0.1,Neural AB-P,Alpha-Beta,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,0.1,Alpha-Beta,Neural AB-P,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,0.1,Neural AB-P,enhanced:2400,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,0.1,enhanced:2400,Neural AB-P,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,0.1,Neural AB-P,DDQN,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,0.1,DDQN,Neural AB-P,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,0.1,Neural AB-PV,Alpha-Beta,new_neural_ab,2,0,0,2,0.0,1,2,0,,
+stage,time,0.1,Alpha-Beta,Neural AB-PV,new_neural_ab,2,2,0,0,1.0,1,2,0,,
+stage,time,0.1,Neural AB-PV,enhanced:2400,new_neural_ab,2,0,0,2,0.0,1,2,0,,
+stage,time,0.1,enhanced:2400,Neural AB-PV,new_neural_ab,2,2,0,0,1.0,1,2,0,,
+stage,time,0.1,Neural AB-PV,DDQN,new_neural_ab,2,0,0,2,0.0,1,2,0,,
+stage,time,0.1,DDQN,Neural AB-PV,new_neural_ab,2,2,0,0,1.0,1,2,0,,
+stage,time,1,Neural AB-P,Alpha-Beta,new_neural_ab,2,1,0,1,0.5,1,1,1,,
+stage,time,1,Alpha-Beta,Neural AB-P,new_neural_ab,2,1,0,1,0.5,1,1,1,,
+stage,time,1,Neural AB-P,enhanced:2400,new_neural_ab,4,0,0,4,0.0,2,4,0,0.0,0.0
+stage,time,1,enhanced:2400,Neural AB-P,new_neural_ab,4,4,0,0,1.0,2,4,0,1.0,1.0
+stage,time,1,Neural AB-P,DDQN,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,1,DDQN,Neural AB-P,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,1,Neural AB-PV,Alpha-Beta,new_neural_ab,2,0,0,2,0.0,1,2,0,,
+stage,time,1,Alpha-Beta,Neural AB-PV,new_neural_ab,2,2,0,0,1.0,1,2,0,,
+stage,time,1,Neural AB-PV,enhanced:2400,new_neural_ab,4,0,0,4,0.0,2,4,0,0.0,0.0
+stage,time,1,enhanced:2400,Neural AB-PV,new_neural_ab,4,4,0,0,1.0,2,4,0,1.0,1.0
+stage,time,1,Neural AB-PV,DDQN,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,1,DDQN,Neural AB-PV,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,1,Neural AB-P,Neural AB-PV,new_neural_ab,2,2,0,0,1.0,1,2,0,,
+stage,time,1,Neural AB-PV,Neural AB-P,new_neural_ab,2,0,0,2,0.0,1,2,0,,
+stage,time,5,Neural AB-P,enhanced:2400,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,5,enhanced:2400,Neural AB-P,new_neural_ab,2,1,0,1,0.5,1,2,0,,
+stage,time,5,Neural AB-PV,Alpha-Beta,new_neural_ab,2,0,0,2,0.0,1,2,0,,
+stage,time,5,Alpha-Beta,Neural AB-PV,new_neural_ab,2,2,0,0,1.0,1,2,0,,
+stage,sim,128,enhanced:2400,Pattern Heuristic,phase5b,4,2,0,2,0.5,2,4,0,0.5,0.5
+stage,sim,128,Pattern Heuristic,enhanced:2400,phase5b,4,2,0,2,0.5,2,4,0,0.5,0.5
+stage,sim,128,enhanced:2400,DDQN,phase5b,14,6,0,8,0.42857142857142855,7,14,0,0.2857142857142857,0.5
+stage,sim,128,DDQN,enhanced:2400,phase5b,14,8,0,6,0.5714285714285714,7,14,0,0.5,0.7142857142857143
+stage,sim,128,enhanced:2400,C2,phase5b,4,4,0,0,1.0,2,4,0,1.0,1.0
+stage,sim,128,C2,enhanced:2400,phase5b,4,0,0,4,0.0,2,4,0,0.0,0.0
+stage,sim,128,enhanced:2400,Alpha-Beta,phase5b,14,8,0,6,0.5714285714285714,7,13,1,0.5,0.7142857142857143
+stage,sim,128,Alpha-Beta,enhanced:2400,phase5b,14,6,0,8,0.42857142857142855,7,13,1,0.2857142857142857,0.5
+stage,sim,128,enhanced:2400,raw:2400,phase5b,14,10,0,4,0.7142857142857143,7,13,1,0.5714285714285714,0.9285714285714286
+stage,sim,128,raw:2400,enhanced:2400,phase5b,14,4,0,10,0.2857142857142857,7,13,1,0.07142857142857142,0.42857142857142855
+stage,sim,2048,enhanced:2400,Pattern Heuristic,phase5b,4,4,0,0,1.0,2,4,0,1.0,1.0
+stage,sim,2048,Pattern Heuristic,enhanced:2400,phase5b,4,0,0,4,0.0,2,4,0,0.0,0.0
+stage,sim,2048,enhanced:2400,DDQN,phase5b,14,10,0,4,0.7142857142857143,7,14,0,0.5714285714285714,0.8571428571428571
+stage,sim,2048,DDQN,enhanced:2400,phase5b,14,4,0,10,0.2857142857142857,7,14,0,0.14285714285714285,0.42857142857142855
+stage,sim,2048,enhanced:2400,C2,phase5b,4,4,0,0,1.0,2,4,0,1.0,1.0
+stage,sim,2048,C2,enhanced:2400,phase5b,4,0,0,4,0.0,2,4,0,0.0,0.0
+stage,sim,2048,enhanced:2400,Alpha-Beta,phase5b,14,11,0,3,0.7857142857142857,7,13,1,0.6428571428571429,0.9285714285714286
+stage,sim,2048,Alpha-Beta,enhanced:2400,phase5b,14,3,0,11,0.21428571428571427,7,13,1,0.07142857142857142,0.35714285714285715
+stage,sim,2048,enhanced:2400,raw:2400,phase5b,14,12,0,2,0.8571428571428571,7,13,1,0.7142857142857143,1.0
+stage,sim,2048,raw:2400,enhanced:2400,phase5b,14,2,0,12,0.14285714285714285,7,13,1,0.0,0.2857142857142857
+stage,sim,128,pure:2400,Pattern Heuristic,phase5b,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,sim,128,Pattern Heuristic,pure:2400,phase5b,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,sim,128,pure:2400,raw:2400,phase5b,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,sim,128,raw:2400,pure:2400,phase5b,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,sim,2048,pure:2400,Pattern Heuristic,phase5b,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,sim,2048,Pattern Heuristic,pure:2400,phase5b,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,sim,2048,pure:2400,raw:2400,phase5b,4,3,0,1,0.75,2,4,0,0.5,1.0
+stage,sim,2048,raw:2400,pure:2400,phase5b,4,1,0,3,0.25,2,4,0,0.0,0.5
+stage,time,0.1,enhanced:2400,Pattern Heuristic,phase5b,2,2,0,0,1.0,1,2,0,,
+stage,time,0.1,Pattern Heuristic,enhanced:2400,phase5b,2,0,0,2,0.0,1,2,0,,
+stage,time,0.1,enhanced:2400,DDQN,phase5b,2,0,0,2,0.0,1,2,0,,
+stage,time,0.1,DDQN,enhanced:2400,phase5b,2,2,0,0,1.0,1,2,0,,
+stage,time,0.1,enhanced:2400,C2,phase5b,2,2,0,0,1.0,1,2,0,,
+stage,time,0.1,C2,enhanced:2400,phase5b,2,0,0,2,0.0,1,2,0,,
+stage,time,0.1,enhanced:2400,Alpha-Beta,phase5b,2,1,0,1,0.5,1,2,0,,
+stage,time,0.1,Alpha-Beta,enhanced:2400,phase5b,2,1,0,1,0.5,1,2,0,,
+stage,time,0.1,enhanced:2400,raw:2400,phase5b,2,2,0,0,1.0,1,2,0,,
+stage,time,0.1,raw:2400,enhanced:2400,phase5b,2,0,0,2,0.0,1,2,0,,
+stage,time,1,enhanced:2400,Pattern Heuristic,phase5b,2,0,0,2,0.0,1,2,0,,
+stage,time,1,Pattern Heuristic,enhanced:2400,phase5b,2,2,0,0,1.0,1,2,0,,
+stage,time,1,enhanced:2400,DDQN,phase5b,10,5,0,5,0.5,5,10,0,0.2,0.8
+stage,time,1,DDQN,enhanced:2400,phase5b,10,5,0,5,0.5,5,10,0,0.2,0.8
+stage,time,1,enhanced:2400,C2,phase5b,2,2,0,0,1.0,1,2,0,,
+stage,time,1,C2,enhanced:2400,phase5b,2,0,0,2,0.0,1,2,0,,
+stage,time,1,enhanced:2400,Alpha-Beta,phase5b,10,5,0,5,0.5,5,9,1,0.2,0.8
+stage,time,1,Alpha-Beta,enhanced:2400,phase5b,10,5,0,5,0.5,5,9,1,0.2,0.8
+stage,time,1,enhanced:2400,raw:2400,phase5b,10,8,0,2,0.8,5,9,1,0.6,1.0
+stage,time,1,raw:2400,enhanced:2400,phase5b,10,2,0,8,0.2,5,9,1,0.0,0.4
+stage,time,5,enhanced:2400,Pattern Heuristic,phase5b,2,2,0,0,1.0,1,2,0,,
+stage,time,5,Pattern Heuristic,enhanced:2400,phase5b,2,0,0,2,0.0,1,2,0,,
+stage,time,5,enhanced:2400,DDQN,phase5b,2,0,0,2,0.0,1,2,0,,
+stage,time,5,DDQN,enhanced:2400,phase5b,2,2,0,0,1.0,1,2,0,,
+stage,time,5,enhanced:2400,C2,phase5b,2,2,0,0,1.0,1,2,0,,
+stage,time,5,C2,enhanced:2400,phase5b,2,0,0,2,0.0,1,2,0,,
+stage,time,5,enhanced:2400,Alpha-Beta,phase5b,2,2,0,0,1.0,1,2,0,,
+stage,time,5,Alpha-Beta,enhanced:2400,phase5b,2,0,0,2,0.0,1,2,0,,
+stage,time,5,enhanced:2400,raw:2400,phase5b,2,2,0,0,1.0,1,2,0,,
+stage,time,5,raw:2400,enhanced:2400,phase5b,2,0,0,2,0.0,1,2,0,,
+stage,phase3,depth4-node1000,Alpha-Beta,Pattern Heuristic,phase3,14,8,0,6,0.5714285714285714,7,14,0,0.5,0.7142857142857143
+stage,phase3,depth4-node1000,Pattern Heuristic,Alpha-Beta,phase3,14,6,0,8,0.42857142857142855,7,14,0,0.2857142857142857,0.5
+stage,phase3,depth4-node1000,Alpha-Beta,Random,phase3,14,14,0,0,1.0,7,14,0,1.0,1.0
+stage,phase3,depth4-node1000,Random,Alpha-Beta,phase3,14,0,0,14,0.0,7,14,0,0.0,0.0
+stage,phase3,depth4-node1000,Alpha-Beta,Tactical,phase3,14,14,0,0,1.0,7,14,0,1.0,1.0
+stage,phase3,depth4-node1000,Tactical,Alpha-Beta,phase3,14,0,0,14,0.0,7,14,0,0.0,0.0
+stage,phase3,depth4-node1000,Alpha-Beta,DDQN,phase3,14,2,0,12,0.14285714285714285,7,14,0,0.0,0.2857142857142857
+stage,phase3,depth4-node1000,DDQN,Alpha-Beta,phase3,14,12,0,2,0.8571428571428571,7,14,0,0.7142857142857143,1.0
+stage,phase3,depth4-node1000,Alpha-Beta,Original DDQN,phase3,14,5,0,9,0.35714285714285715,7,14,0,0.14285714285714285,0.6428571428571429
+stage,phase3,depth4-node1000,Original DDQN,Alpha-Beta,phase3,14,9,0,5,0.6428571428571429,7,14,0,0.35714285714285715,0.8571428571428571
+stage,phase3,depth4-node1000,Pattern Heuristic,Random,phase3,14,14,0,0,1.0,7,14,0,1.0,1.0
+stage,phase3,depth4-node1000,Random,Pattern Heuristic,phase3,14,0,0,14,0.0,7,14,0,0.0,0.0
+stage,phase3,depth4-node1000,Pattern Heuristic,Tactical,phase3,14,14,0,0,1.0,7,14,0,1.0,1.0
+stage,phase3,depth4-node1000,Tactical,Pattern Heuristic,phase3,14,0,0,14,0.0,7,14,0,0.0,0.0
+stage,phase3,depth4-node1000,Pattern Heuristic,DDQN,phase3,14,2,0,12,0.14285714285714285,7,14,0,0.0,0.287499999999974
+stage,phase3,depth4-node1000,DDQN,Pattern Heuristic,phase3,14,12,0,2,0.8571428571428571,7,14,0,0.7125000000000006,1.0
+stage,phase3,depth4-node1000,Pattern Heuristic,Original DDQN,phase3,14,2,0,12,0.14285714285714285,7,14,0,0.0,0.2857142857142857
+stage,phase3,depth4-node1000,Original DDQN,Pattern Heuristic,phase3,14,12,0,2,0.8571428571428571,7,14,0,0.7142857142857143,1.0
+stage,phase3,depth4-node1000,Random,Tactical,phase3,14,0,0,14,0.0,7,14,0,0.0,0.0
+stage,phase3,depth4-node1000,Tactical,Random,phase3,14,14,0,0,1.0,7,14,0,1.0,1.0
+stage,phase3,depth4-node1000,Random,DDQN,phase3,14,0,0,14,0.0,7,14,0,0.0,0.0
+stage,phase3,depth4-node1000,DDQN,Random,phase3,14,14,0,0,1.0,7,14,0,1.0,1.0
+stage,phase3,depth4-node1000,Random,Original DDQN,phase3,14,0,0,14,0.0,7,14,0,0.0,0.0
+stage,phase3,depth4-node1000,Original DDQN,Random,phase3,14,14,0,0,1.0,7,14,0,1.0,1.0
+stage,phase3,depth4-node1000,Tactical,DDQN,phase3,14,0,0,14,0.0,7,14,0,0.0,0.0
+stage,phase3,depth4-node1000,DDQN,Tactical,phase3,14,14,0,0,1.0,7,14,0,1.0,1.0
+stage,phase3,depth4-node1000,Tactical,Original DDQN,phase3,14,0,0,14,0.0,7,14,0,0.0,0.0
+stage,phase3,depth4-node1000,Original DDQN,Tactical,phase3,14,14,0,0,1.0,7,14,0,1.0,1.0
+stage,phase3,depth4-node1000,DDQN,Original DDQN,phase3,14,11,0,3,0.7857142857142857,7,14,0,0.5714285714285714,0.9285714285714286
+stage,phase3,depth4-node1000,Original DDQN,DDQN,phase3,14,3,0,11,0.21428571428571427,7,14,0,0.07142857142857142,0.42857142857142855
+stage,sim,128,Original AZ 4000,Random,original_az,6,6,0,0,1.0,3,6,0,1.0,1.0
+stage,sim,128,Random,Original AZ 4000,original_az,6,0,0,6,0.0,3,6,0,0.0,0.0
+stage,sim,128,Original AZ 4000,Tactical,original_az,6,1,0,5,0.16666666666666666,3,6,0,0.0,0.5
+stage,sim,128,Tactical,Original AZ 4000,original_az,6,5,0,1,0.8333333333333334,3,6,0,0.5,1.0
+stage,sim,128,Original AZ 4000,Pattern Heuristic,original_az,6,0,0,6,0.0,3,6,0,0.0,0.0
+stage,sim,128,Pattern Heuristic,Original AZ 4000,original_az,6,6,0,0,1.0,3,6,0,1.0,1.0
+stage,sim,128,Original AZ 4000,C2,original_az,6,2,0,4,0.3333333333333333,3,6,0,0.0,0.5
+stage,sim,128,C2,Original AZ 4000,original_az,6,4,0,2,0.6666666666666666,3,6,0,0.5,1.0
+stage,sim,128,enhanced:2400,Random,enhanced_az,6,6,0,0,1.0,3,6,0,1.0,1.0
+stage,sim,128,Random,enhanced:2400,enhanced_az,6,0,0,6,0.0,3,6,0,0.0,0.0
+stage,sim,128,enhanced:2400,Tactical,enhanced_az,6,6,0,0,1.0,3,6,0,1.0,1.0
+stage,sim,128,Tactical,enhanced:2400,enhanced_az,6,0,0,6,0.0,3,6,0,0.0,0.0
+stage,sim,128,enhanced:2400,Pattern Heuristic,enhanced_az,2,1,0,1,0.5,1,1,1,,
+stage,sim,128,Pattern Heuristic,enhanced:2400,enhanced_az,2,1,0,1,0.5,1,1,1,,
+stage,sim,128,enhanced:2400,C2,enhanced_az,2,2,0,0,1.0,1,2,0,,
+stage,sim,128,C2,enhanced:2400,enhanced_az,2,0,0,2,0.0,1,2,0,,
+stage,sim,128,enhanced:2400,Original AZ 4000,enhanced_az,6,6,0,0,1.0,3,6,0,1.0,1.0
+stage,sim,128,Original AZ 4000,enhanced:2400,enhanced_az,6,0,0,6,0.0,3,6,0,0.0,0.0
+opening,time,0.1,DDQN,raw:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,raw:2400,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,DDQN,raw:2400,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,raw:2400,DDQN,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,DDQN,Pattern Heuristic,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,Pattern Heuristic,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,DDQN,Pattern Heuristic,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,Pattern Heuristic,DDQN,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,Alpha-Beta,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,DDQN,Alpha-Beta,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,Alpha-Beta,DDQN,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,DDQN,Alpha-Beta,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,C2,DDQN,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,DDQN,C2,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,C2,DDQN,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,DDQN,C2,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,pure:2400,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,DDQN,pure:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,pure:2400,DDQN,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,DDQN,pure:2400,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,pure:2400,enhanced:2400,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,enhanced:2400,pure:2400,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,pure:2400,enhanced:2400,quiet_04,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,enhanced:2400,pure:2400,quiet_04,2,1,0,1,0.5,1,2,0,,
+opening,time,1,Alpha-Beta,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,DDQN,Alpha-Beta,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,Alpha-Beta,DDQN,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,1,DDQN,Alpha-Beta,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,1,Alpha-Beta,enhanced:2400,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,time,1,enhanced:2400,Alpha-Beta,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,1,Alpha-Beta,enhanced:2400,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,Alpha-Beta,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,1,C2,DDQN,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,1,DDQN,C2,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,time,1,C2,DDQN,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,1,DDQN,C2,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,1,pure:2400,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,DDQN,pure:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,pure:2400,DDQN,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,1,DDQN,pure:2400,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,1,pure:2400,enhanced:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,enhanced:2400,pure:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,pure:2400,enhanced:2400,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,pure:2400,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,1,enhanced:2400,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,DDQN,enhanced:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,enhanced:2400,DDQN,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,1,DDQN,enhanced:2400,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,1,enhanced:2400,raw:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,raw:2400,enhanced:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,enhanced:2400,raw:2400,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,1,raw:2400,enhanced:2400,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,5,Alpha-Beta,enhanced:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,5,enhanced:2400,Alpha-Beta,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,5,Alpha-Beta,enhanced:2400,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,5,enhanced:2400,Alpha-Beta,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,5,Alpha-Beta,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,5,DDQN,Alpha-Beta,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,5,enhanced:2400,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,5,DDQN,enhanced:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,pure:2400,enhanced:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,pure:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,pure:2400,enhanced:2400,quiet_04,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,pure:2400,quiet_04,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,pure:2400,enhanced:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,enhanced:2400,pure:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,pure:2400,enhanced:2400,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,pure:2400,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,Neural AB-P,Alpha-Beta,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,Alpha-Beta,Neural AB-P,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,Neural AB-P,enhanced:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,enhanced:2400,Neural AB-P,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,Neural AB-P,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,DDQN,Neural AB-P,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,Neural AB-PV,Alpha-Beta,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,Alpha-Beta,Neural AB-PV,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,Neural AB-PV,enhanced:2400,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,enhanced:2400,Neural AB-PV,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,Neural AB-PV,DDQN,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,DDQN,Neural AB-PV,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,time,1,Neural AB-P,Alpha-Beta,quiet_03,2,1,0,1,0.5,1,1,1,,
+opening,time,1,Alpha-Beta,Neural AB-P,quiet_03,2,1,0,1,0.5,1,1,1,,
+opening,time,1,Neural AB-P,enhanced:2400,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,Neural AB-P,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,time,1,Neural AB-P,enhanced:2400,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,Neural AB-P,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,1,Neural AB-P,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,DDQN,Neural AB-P,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,Neural AB-PV,Alpha-Beta,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,1,Alpha-Beta,Neural AB-PV,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,time,1,Neural AB-PV,enhanced:2400,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,Neural AB-PV,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,time,1,Neural AB-PV,enhanced:2400,quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,Neural AB-PV,quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,time,1,Neural AB-PV,DDQN,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,DDQN,Neural AB-PV,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,1,Neural AB-P,Neural AB-PV,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,time,1,Neural AB-PV,Neural AB-P,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,5,Neural AB-P,enhanced:2400,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,5,enhanced:2400,Neural AB-P,quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,time,5,Neural AB-PV,Alpha-Beta,quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,time,5,Alpha-Beta,Neural AB-PV,quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,enhanced:2400,Pattern Heuristic,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,Pattern Heuristic,enhanced:2400,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,Pattern Heuristic,corner_edge,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,Pattern Heuristic,enhanced:2400,corner_edge,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,DDQN,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,DDQN,enhanced:2400,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,DDQN,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,DDQN,enhanced:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,enhanced:2400,C2,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,C2,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,C2,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,C2,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,Alpha-Beta,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,Alpha-Beta,enhanced:2400,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,Alpha-Beta,corner_edge,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,Alpha-Beta,enhanced:2400,corner_edge,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,raw:2400,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,raw:2400,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,raw:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,raw:2400,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,Pattern Heuristic,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,Pattern Heuristic,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,Pattern Heuristic,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,Pattern Heuristic,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,DDQN,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,DDQN,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,DDQN,corner_edge,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,DDQN,enhanced:2400,corner_edge,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,enhanced:2400,C2,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,C2,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,C2,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,C2,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,Alpha-Beta,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,Alpha-Beta,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,Alpha-Beta,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,Alpha-Beta,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,raw:2400,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,raw:2400,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,raw:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,raw:2400,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,DDQN,distributed,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,DDQN,enhanced:2400,distributed,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,DDQN,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,DDQN,enhanced:2400,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,DDQN,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,DDQN,enhanced:2400,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,DDQN,fresh_quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,DDQN,enhanced:2400,fresh_quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,DDQN,fresh_quiet_04,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,DDQN,enhanced:2400,fresh_quiet_04,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,Alpha-Beta,distributed,2,1,0,1,0.5,1,1,1,,
+opening,sim,128,Alpha-Beta,enhanced:2400,distributed,2,1,0,1,0.5,1,1,1,,
+opening,sim,128,enhanced:2400,Alpha-Beta,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,Alpha-Beta,enhanced:2400,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,Alpha-Beta,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,Alpha-Beta,enhanced:2400,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,Alpha-Beta,fresh_quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,Alpha-Beta,enhanced:2400,fresh_quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,Alpha-Beta,fresh_quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Alpha-Beta,enhanced:2400,fresh_quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,raw:2400,distributed,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,raw:2400,enhanced:2400,distributed,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,raw:2400,fresh_quiet_01,2,1,0,1,0.5,1,1,1,,
+opening,sim,128,raw:2400,enhanced:2400,fresh_quiet_01,2,1,0,1,0.5,1,1,1,,
+opening,sim,128,enhanced:2400,raw:2400,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,raw:2400,enhanced:2400,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,raw:2400,fresh_quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,raw:2400,enhanced:2400,fresh_quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,raw:2400,fresh_quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,raw:2400,enhanced:2400,fresh_quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,DDQN,distributed,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,DDQN,enhanced:2400,distributed,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,enhanced:2400,DDQN,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,DDQN,enhanced:2400,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,enhanced:2400,DDQN,fresh_quiet_02,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,DDQN,enhanced:2400,fresh_quiet_02,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,DDQN,fresh_quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,DDQN,enhanced:2400,fresh_quiet_03,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,enhanced:2400,DDQN,fresh_quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,DDQN,enhanced:2400,fresh_quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,Alpha-Beta,distributed,2,1,0,1,0.5,1,1,1,,
+opening,sim,2048,Alpha-Beta,enhanced:2400,distributed,2,1,0,1,0.5,1,1,1,,
+opening,sim,2048,enhanced:2400,Alpha-Beta,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,Alpha-Beta,enhanced:2400,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,enhanced:2400,Alpha-Beta,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,Alpha-Beta,enhanced:2400,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,enhanced:2400,Alpha-Beta,fresh_quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,Alpha-Beta,enhanced:2400,fresh_quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,Alpha-Beta,fresh_quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,Alpha-Beta,enhanced:2400,fresh_quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,raw:2400,distributed,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,raw:2400,enhanced:2400,distributed,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,enhanced:2400,raw:2400,fresh_quiet_01,2,1,0,1,0.5,1,1,1,,
+opening,sim,2048,raw:2400,enhanced:2400,fresh_quiet_01,2,1,0,1,0.5,1,1,1,,
+opening,sim,2048,enhanced:2400,raw:2400,fresh_quiet_02,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,raw:2400,enhanced:2400,fresh_quiet_02,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,raw:2400,fresh_quiet_03,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,raw:2400,enhanced:2400,fresh_quiet_03,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,enhanced:2400,raw:2400,fresh_quiet_04,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,raw:2400,enhanced:2400,fresh_quiet_04,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,pure:2400,Pattern Heuristic,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,Pattern Heuristic,pure:2400,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,pure:2400,Pattern Heuristic,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,Pattern Heuristic,pure:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,pure:2400,raw:2400,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,raw:2400,pure:2400,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,pure:2400,raw:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,raw:2400,pure:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,pure:2400,Pattern Heuristic,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,Pattern Heuristic,pure:2400,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,pure:2400,Pattern Heuristic,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,Pattern Heuristic,pure:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,2048,pure:2400,raw:2400,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,raw:2400,pure:2400,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,2048,pure:2400,raw:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,2048,raw:2400,pure:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,enhanced:2400,Pattern Heuristic,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,Pattern Heuristic,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,enhanced:2400,DDQN,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,DDQN,enhanced:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,enhanced:2400,C2,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,C2,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,0.1,enhanced:2400,Alpha-Beta,corner_edge,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,Alpha-Beta,enhanced:2400,corner_edge,2,1,0,1,0.5,1,2,0,,
+opening,time,0.1,enhanced:2400,raw:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,0.1,raw:2400,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,Pattern Heuristic,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,1,Pattern Heuristic,enhanced:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,1,enhanced:2400,DDQN,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,1,DDQN,enhanced:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,1,enhanced:2400,C2,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,1,C2,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,Alpha-Beta,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,1,Alpha-Beta,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,raw:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,1,raw:2400,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,5,enhanced:2400,Pattern Heuristic,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,5,Pattern Heuristic,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,5,enhanced:2400,DDQN,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,5,DDQN,enhanced:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,5,enhanced:2400,C2,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,5,C2,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,5,enhanced:2400,Alpha-Beta,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,5,Alpha-Beta,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,5,enhanced:2400,raw:2400,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,time,5,raw:2400,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,DDQN,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,time,1,DDQN,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,DDQN,distributed,2,1,0,1,0.5,1,2,0,,
+opening,time,1,DDQN,enhanced:2400,distributed,2,1,0,1,0.5,1,2,0,,
+opening,time,1,enhanced:2400,DDQN,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,time,1,DDQN,enhanced:2400,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,time,1,enhanced:2400,DDQN,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,time,1,DDQN,enhanced:2400,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,time,1,enhanced:2400,Alpha-Beta,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,time,1,Alpha-Beta,enhanced:2400,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,time,1,enhanced:2400,Alpha-Beta,distributed,2,1,0,1,0.5,1,1,1,,
+opening,time,1,Alpha-Beta,enhanced:2400,distributed,2,1,0,1,0.5,1,1,1,,
+opening,time,1,enhanced:2400,Alpha-Beta,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,time,1,Alpha-Beta,enhanced:2400,fresh_quiet_01,2,1,0,1,0.5,1,2,0,,
+opening,time,1,enhanced:2400,Alpha-Beta,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,time,1,Alpha-Beta,enhanced:2400,fresh_quiet_02,2,1,0,1,0.5,1,2,0,,
+opening,time,1,enhanced:2400,raw:2400,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,time,1,raw:2400,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,time,1,enhanced:2400,raw:2400,distributed,2,1,0,1,0.5,1,2,0,,
+opening,time,1,raw:2400,enhanced:2400,distributed,2,1,0,1,0.5,1,2,0,,
+opening,time,1,enhanced:2400,raw:2400,fresh_quiet_01,2,1,0,1,0.5,1,1,1,,
+opening,time,1,raw:2400,enhanced:2400,fresh_quiet_01,2,1,0,1,0.5,1,1,1,,
+opening,time,1,enhanced:2400,raw:2400,fresh_quiet_02,2,2,0,0,1.0,1,2,0,,
+opening,time,1,raw:2400,enhanced:2400,fresh_quiet_02,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Pattern Heuristic,concentrated_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Alpha-Beta,concentrated_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Random,concentrated_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Alpha-Beta,concentrated_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Tactical,concentrated_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Alpha-Beta,concentrated_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,DDQN,concentrated_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Alpha-Beta,concentrated_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Original DDQN,concentrated_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Alpha-Beta,concentrated_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Random,concentrated_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Pattern Heuristic,concentrated_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Tactical,concentrated_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Pattern Heuristic,concentrated_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,DDQN,concentrated_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Pattern Heuristic,concentrated_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Original DDQN,concentrated_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Pattern Heuristic,concentrated_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Random,Tactical,concentrated_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Random,concentrated_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,DDQN,concentrated_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Random,concentrated_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Original DDQN,concentrated_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Random,concentrated_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,DDQN,concentrated_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Tactical,concentrated_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Original DDQN,concentrated_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Tactical,concentrated_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Original DDQN,concentrated_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,DDQN,concentrated_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Pattern Heuristic,concentrated_1,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Alpha-Beta,concentrated_1,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Random,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Alpha-Beta,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Tactical,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Alpha-Beta,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,DDQN,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Alpha-Beta,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Original DDQN,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Alpha-Beta,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Random,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Pattern Heuristic,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Tactical,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Pattern Heuristic,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,DDQN,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Pattern Heuristic,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Original DDQN,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Pattern Heuristic,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Tactical,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Random,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,DDQN,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Random,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Original DDQN,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Random,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,DDQN,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Tactical,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Original DDQN,concentrated_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Tactical,concentrated_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Original DDQN,concentrated_1,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,DDQN,concentrated_1,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Pattern Heuristic,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Alpha-Beta,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Random,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Alpha-Beta,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Tactical,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Alpha-Beta,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,DDQN,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Alpha-Beta,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Original DDQN,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Alpha-Beta,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Random,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Pattern Heuristic,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Tactical,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Pattern Heuristic,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,DDQN,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Pattern Heuristic,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Original DDQN,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Pattern Heuristic,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Tactical,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Random,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,DDQN,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Random,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Original DDQN,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Random,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,DDQN,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Tactical,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Original DDQN,concentrated_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Tactical,concentrated_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Original DDQN,concentrated_2,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,DDQN,concentrated_2,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Pattern Heuristic,empty_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Alpha-Beta,empty_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Random,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Alpha-Beta,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Tactical,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Alpha-Beta,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,DDQN,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Alpha-Beta,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Original DDQN,empty_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Alpha-Beta,empty_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Random,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Pattern Heuristic,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Tactical,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Pattern Heuristic,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,DDQN,empty_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Pattern Heuristic,empty_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Original DDQN,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Pattern Heuristic,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Tactical,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Random,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,DDQN,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Random,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Original DDQN,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Random,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,DDQN,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Tactical,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Original DDQN,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Tactical,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Original DDQN,empty_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,DDQN,empty_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Pattern Heuristic,uniform_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Alpha-Beta,uniform_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Random,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Alpha-Beta,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Tactical,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Alpha-Beta,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,DDQN,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Alpha-Beta,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Original DDQN,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Alpha-Beta,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Random,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Pattern Heuristic,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Tactical,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Pattern Heuristic,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,DDQN,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Pattern Heuristic,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Original DDQN,uniform_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Pattern Heuristic,uniform_0,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Random,Tactical,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Random,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,DDQN,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Random,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Original DDQN,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Random,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,DDQN,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Tactical,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Original DDQN,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Tactical,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Original DDQN,uniform_0,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,DDQN,uniform_0,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Pattern Heuristic,uniform_1,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Alpha-Beta,uniform_1,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Random,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Alpha-Beta,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Tactical,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Alpha-Beta,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,DDQN,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Alpha-Beta,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Original DDQN,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Alpha-Beta,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Random,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Pattern Heuristic,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Tactical,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Pattern Heuristic,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,DDQN,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Pattern Heuristic,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Original DDQN,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Pattern Heuristic,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Tactical,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Random,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,DDQN,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Random,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Original DDQN,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Random,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,DDQN,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Tactical,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Original DDQN,uniform_1,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Tactical,uniform_1,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Original DDQN,uniform_1,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,DDQN,uniform_1,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Pattern Heuristic,uniform_2,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Alpha-Beta,uniform_2,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Random,uniform_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Alpha-Beta,uniform_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Tactical,uniform_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Alpha-Beta,uniform_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,DDQN,uniform_2,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Alpha-Beta,uniform_2,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Alpha-Beta,Original DDQN,uniform_2,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Alpha-Beta,uniform_2,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Random,uniform_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Pattern Heuristic,uniform_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Tactical,uniform_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Pattern Heuristic,uniform_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,DDQN,uniform_2,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Pattern Heuristic,uniform_2,2,1,0,1,0.5,1,2,0,,
+opening,phase3,depth4-node1000,Pattern Heuristic,Original DDQN,uniform_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Pattern Heuristic,uniform_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Tactical,uniform_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Random,uniform_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,DDQN,uniform_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Random,uniform_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Random,Original DDQN,uniform_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Random,uniform_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,DDQN,uniform_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Tactical,uniform_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Tactical,Original DDQN,uniform_2,2,0,0,2,0.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,Tactical,uniform_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,DDQN,Original DDQN,uniform_2,2,2,0,0,1.0,1,2,0,,
+opening,phase3,depth4-node1000,Original DDQN,DDQN,uniform_2,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,Original AZ 4000,Random,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Random,Original AZ 4000,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,Original AZ 4000,Random,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Random,Original AZ 4000,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,Original AZ 4000,Random,distributed,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Random,Original AZ 4000,distributed,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,Original AZ 4000,Tactical,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,Tactical,Original AZ 4000,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,Original AZ 4000,Tactical,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,Tactical,Original AZ 4000,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Original AZ 4000,Tactical,distributed,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,Tactical,Original AZ 4000,distributed,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Original AZ 4000,Pattern Heuristic,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,Pattern Heuristic,Original AZ 4000,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Original AZ 4000,Pattern Heuristic,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,Pattern Heuristic,Original AZ 4000,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Original AZ 4000,Pattern Heuristic,distributed,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,Pattern Heuristic,Original AZ 4000,distributed,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Original AZ 4000,C2,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,C2,Original AZ 4000,quiet_core,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,Original AZ 4000,C2,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,C2,Original AZ 4000,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Original AZ 4000,C2,distributed,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,C2,Original AZ 4000,distributed,2,1,0,1,0.5,1,2,0,,
+opening,sim,128,enhanced:2400,Random,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Random,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,Random,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Random,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,Random,distributed,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Random,enhanced:2400,distributed,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,Tactical,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Tactical,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,Tactical,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Tactical,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,Tactical,distributed,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Tactical,enhanced:2400,distributed,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,Pattern Heuristic,distributed,2,1,0,1,0.5,1,1,1,,
+opening,sim,128,Pattern Heuristic,enhanced:2400,distributed,2,1,0,1,0.5,1,1,1,,
+opening,sim,128,enhanced:2400,C2,distributed,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,C2,enhanced:2400,distributed,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,Original AZ 4000,quiet_core,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Original AZ 4000,enhanced:2400,quiet_core,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,Original AZ 4000,corner_edge,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Original AZ 4000,enhanced:2400,corner_edge,2,0,0,2,0.0,1,2,0,,
+opening,sim,128,enhanced:2400,Original AZ 4000,distributed,2,2,0,0,1.0,1,2,0,,
+opening,sim,128,Original AZ 4000,enhanced:2400,distributed,2,0,0,2,0.0,1,2,0,,
+color,time,0.1,DDQN,raw:2400,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,0.1,raw:2400,DDQN,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,0.1,raw:2400,DDQN,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,0.1,DDQN,raw:2400,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,0.1,DDQN,Pattern Heuristic,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,0.1,Pattern Heuristic,DDQN,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,0.1,Pattern Heuristic,DDQN,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,0.1,DDQN,Pattern Heuristic,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,0.1,Alpha-Beta,DDQN,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,0.1,DDQN,Alpha-Beta,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,0.1,DDQN,Alpha-Beta,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,0.1,Alpha-Beta,DDQN,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,0.1,C2,DDQN,black,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,0.1,DDQN,C2,white,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,0.1,DDQN,C2,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,0.1,C2,DDQN,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,0.1,pure:2400,DDQN,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,0.1,DDQN,pure:2400,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,0.1,DDQN,pure:2400,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,0.1,pure:2400,DDQN,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,0.1,pure:2400,enhanced:2400,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,0.1,enhanced:2400,pure:2400,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,0.1,enhanced:2400,pure:2400,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,0.1,pure:2400,enhanced:2400,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,1,Alpha-Beta,DDQN,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,1,DDQN,Alpha-Beta,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,1,DDQN,Alpha-Beta,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,1,Alpha-Beta,DDQN,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,1,Alpha-Beta,enhanced:2400,black,7,3,0,4,0.42857142857142855,7,7,0,0.14285714285714285,0.8571428571428571
+color,time,1,enhanced:2400,Alpha-Beta,white,7,4,0,3,0.5714285714285714,7,7,0,0.14285714285714285,0.8571428571428571
+color,time,1,enhanced:2400,Alpha-Beta,black,7,3,0,4,0.42857142857142855,7,7,0,0.14285714285714285,0.7142857142857143
+color,time,1,Alpha-Beta,enhanced:2400,white,7,4,0,3,0.5714285714285714,7,7,0,0.2857142857142857,0.8571428571428571
+color,time,1,C2,DDQN,black,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,1,DDQN,C2,white,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,1,DDQN,C2,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,1,C2,DDQN,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,1,pure:2400,DDQN,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,1,DDQN,pure:2400,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,1,DDQN,pure:2400,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,1,pure:2400,DDQN,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,1,pure:2400,enhanced:2400,black,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,1,enhanced:2400,pure:2400,white,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,1,enhanced:2400,pure:2400,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,1,pure:2400,enhanced:2400,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,1,enhanced:2400,DDQN,black,7,4,0,3,0.5714285714285714,7,7,0,0.14285714285714285,0.8571428571428571
+color,time,1,DDQN,enhanced:2400,white,7,3,0,4,0.42857142857142855,7,7,0,0.14285714285714285,0.8571428571428571
+color,time,1,DDQN,enhanced:2400,black,7,5,0,2,0.7142857142857143,7,7,0,0.2857142857142857,1.0
+color,time,1,enhanced:2400,DDQN,white,7,2,0,5,0.2857142857142857,7,7,0,0.0,0.7142857142857143
+color,time,1,enhanced:2400,raw:2400,black,7,5,0,2,0.7142857142857143,7,7,0,0.42857142857142855,1.0
+color,time,1,raw:2400,enhanced:2400,white,7,2,0,5,0.2857142857142857,7,7,0,0.0,0.5714285714285714
+color,time,1,raw:2400,enhanced:2400,black,7,1,0,6,0.14285714285714285,7,7,0,0.0,0.42857142857142855
+color,time,1,enhanced:2400,raw:2400,white,7,6,0,1,0.8571428571428571,7,7,0,0.5714285714285714,1.0
+color,time,5,Alpha-Beta,enhanced:2400,black,3,1,0,2,0.3333333333333333,3,3,0,0.0,1.0
+color,time,5,enhanced:2400,Alpha-Beta,white,3,2,0,1,0.6666666666666666,3,3,0,0.0,1.0
+color,time,5,enhanced:2400,Alpha-Beta,black,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,time,5,Alpha-Beta,enhanced:2400,white,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,time,5,Alpha-Beta,DDQN,black,1,1,0,0,1.0,1,1,0,,
+color,time,5,DDQN,Alpha-Beta,white,1,0,0,1,0.0,1,1,0,,
+color,time,5,DDQN,Alpha-Beta,black,1,1,0,0,1.0,1,1,0,,
+color,time,5,Alpha-Beta,DDQN,white,1,0,0,1,0.0,1,1,0,,
+color,time,5,enhanced:2400,DDQN,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,5,DDQN,enhanced:2400,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,5,DDQN,enhanced:2400,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,5,enhanced:2400,DDQN,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,sim,128,pure:2400,enhanced:2400,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,128,enhanced:2400,pure:2400,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,128,enhanced:2400,pure:2400,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,128,pure:2400,enhanced:2400,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,2048,pure:2400,enhanced:2400,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,2048,enhanced:2400,pure:2400,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,2048,enhanced:2400,pure:2400,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,sim,2048,pure:2400,enhanced:2400,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,0.1,Neural AB-P,Alpha-Beta,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,Alpha-Beta,Neural AB-P,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,Alpha-Beta,Neural AB-P,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,Neural AB-P,Alpha-Beta,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,Neural AB-P,enhanced:2400,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,enhanced:2400,Neural AB-P,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,enhanced:2400,Neural AB-P,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,Neural AB-P,enhanced:2400,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,Neural AB-P,DDQN,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,DDQN,Neural AB-P,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,DDQN,Neural AB-P,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,Neural AB-P,DDQN,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,Neural AB-PV,Alpha-Beta,black,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,Alpha-Beta,Neural AB-PV,white,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,Alpha-Beta,Neural AB-PV,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,Neural AB-PV,Alpha-Beta,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,Neural AB-PV,enhanced:2400,black,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,enhanced:2400,Neural AB-PV,white,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,enhanced:2400,Neural AB-PV,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,Neural AB-PV,enhanced:2400,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,Neural AB-PV,DDQN,black,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,DDQN,Neural AB-PV,white,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,DDQN,Neural AB-PV,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,Neural AB-PV,DDQN,white,1,0,0,1,0.0,1,1,0,,
+color,time,1,Neural AB-P,Alpha-Beta,black,1,1,0,0,1.0,1,1,0,,
+color,time,1,Alpha-Beta,Neural AB-P,white,1,0,0,1,0.0,1,1,0,,
+color,time,1,Alpha-Beta,Neural AB-P,black,1,1,0,0,1.0,1,1,0,,
+color,time,1,Neural AB-P,Alpha-Beta,white,1,0,0,1,0.0,1,1,0,,
+color,time,1,Neural AB-P,enhanced:2400,black,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,1,enhanced:2400,Neural AB-P,white,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,1,enhanced:2400,Neural AB-P,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,1,Neural AB-P,enhanced:2400,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,1,Neural AB-P,DDQN,black,1,1,0,0,1.0,1,1,0,,
+color,time,1,DDQN,Neural AB-P,white,1,0,0,1,0.0,1,1,0,,
+color,time,1,DDQN,Neural AB-P,black,1,1,0,0,1.0,1,1,0,,
+color,time,1,Neural AB-P,DDQN,white,1,0,0,1,0.0,1,1,0,,
+color,time,1,Neural AB-PV,Alpha-Beta,black,1,0,0,1,0.0,1,1,0,,
+color,time,1,Alpha-Beta,Neural AB-PV,white,1,1,0,0,1.0,1,1,0,,
+color,time,1,Alpha-Beta,Neural AB-PV,black,1,1,0,0,1.0,1,1,0,,
+color,time,1,Neural AB-PV,Alpha-Beta,white,1,0,0,1,0.0,1,1,0,,
+color,time,1,Neural AB-PV,enhanced:2400,black,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,1,enhanced:2400,Neural AB-PV,white,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,1,enhanced:2400,Neural AB-PV,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,time,1,Neural AB-PV,enhanced:2400,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,time,1,Neural AB-PV,DDQN,black,1,1,0,0,1.0,1,1,0,,
+color,time,1,DDQN,Neural AB-PV,white,1,0,0,1,0.0,1,1,0,,
+color,time,1,DDQN,Neural AB-PV,black,1,1,0,0,1.0,1,1,0,,
+color,time,1,Neural AB-PV,DDQN,white,1,0,0,1,0.0,1,1,0,,
+color,time,1,Neural AB-P,Neural AB-PV,black,1,1,0,0,1.0,1,1,0,,
+color,time,1,Neural AB-PV,Neural AB-P,white,1,0,0,1,0.0,1,1,0,,
+color,time,1,Neural AB-PV,Neural AB-P,black,1,0,0,1,0.0,1,1,0,,
+color,time,1,Neural AB-P,Neural AB-PV,white,1,1,0,0,1.0,1,1,0,,
+color,time,5,Neural AB-P,enhanced:2400,black,1,1,0,0,1.0,1,1,0,,
+color,time,5,enhanced:2400,Neural AB-P,white,1,0,0,1,0.0,1,1,0,,
+color,time,5,enhanced:2400,Neural AB-P,black,1,1,0,0,1.0,1,1,0,,
+color,time,5,Neural AB-P,enhanced:2400,white,1,0,0,1,0.0,1,1,0,,
+color,time,5,Neural AB-PV,Alpha-Beta,black,1,0,0,1,0.0,1,1,0,,
+color,time,5,Alpha-Beta,Neural AB-PV,white,1,1,0,0,1.0,1,1,0,,
+color,time,5,Alpha-Beta,Neural AB-PV,black,1,1,0,0,1.0,1,1,0,,
+color,time,5,Neural AB-PV,Alpha-Beta,white,1,0,0,1,0.0,1,1,0,,
+color,sim,128,enhanced:2400,Pattern Heuristic,black,3,2,0,1,0.6666666666666666,3,3,0,0.0,1.0
+color,sim,128,Pattern Heuristic,enhanced:2400,white,3,1,0,2,0.3333333333333333,3,3,0,0.0,1.0
+color,sim,128,Pattern Heuristic,enhanced:2400,black,3,2,0,1,0.6666666666666666,3,3,0,0.0,1.0
+color,sim,128,enhanced:2400,Pattern Heuristic,white,3,1,0,2,0.3333333333333333,3,3,0,0.0,1.0
+color,sim,128,enhanced:2400,DDQN,black,7,4,0,3,0.5714285714285714,7,7,0,0.14285714285714285,0.8571428571428571
+color,sim,128,DDQN,enhanced:2400,white,7,3,0,4,0.42857142857142855,7,7,0,0.14285714285714285,0.8571428571428571
+color,sim,128,DDQN,enhanced:2400,black,7,5,0,2,0.7142857142857143,7,7,0,0.4250000000000012,1.0
+color,sim,128,enhanced:2400,DDQN,white,7,2,0,5,0.2857142857142857,7,7,0,0.0,0.574999999999948
+color,sim,128,enhanced:2400,C2,black,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,C2,enhanced:2400,white,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,C2,enhanced:2400,black,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,enhanced:2400,C2,white,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,enhanced:2400,Alpha-Beta,black,7,4,0,3,0.5714285714285714,7,7,0,0.14285714285714285,0.8571428571428571
+color,sim,128,Alpha-Beta,enhanced:2400,white,7,3,0,4,0.42857142857142855,7,7,0,0.14285714285714285,0.8571428571428571
+color,sim,128,Alpha-Beta,enhanced:2400,black,7,3,0,4,0.42857142857142855,7,7,0,0.14285714285714285,0.8571428571428571
+color,sim,128,enhanced:2400,Alpha-Beta,white,7,4,0,3,0.5714285714285714,7,7,0,0.14285714285714285,0.8571428571428571
+color,sim,128,enhanced:2400,raw:2400,black,7,4,0,3,0.5714285714285714,7,7,0,0.14285714285714285,0.8571428571428571
+color,sim,128,raw:2400,enhanced:2400,white,7,3,0,4,0.42857142857142855,7,7,0,0.14285714285714285,0.8571428571428571
+color,sim,128,raw:2400,enhanced:2400,black,7,1,0,6,0.14285714285714285,7,7,0,0.0,0.42857142857142855
+color,sim,128,enhanced:2400,raw:2400,white,7,6,0,1,0.8571428571428571,7,7,0,0.5714285714285714,1.0
+color,sim,2048,enhanced:2400,Pattern Heuristic,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,sim,2048,Pattern Heuristic,enhanced:2400,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,sim,2048,Pattern Heuristic,enhanced:2400,black,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,sim,2048,enhanced:2400,Pattern Heuristic,white,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,sim,2048,enhanced:2400,DDQN,black,7,5,0,2,0.7142857142857143,7,7,0,0.2857142857142857,1.0
+color,sim,2048,DDQN,enhanced:2400,white,7,2,0,5,0.2857142857142857,7,7,0,0.0,0.7142857142857143
+color,sim,2048,DDQN,enhanced:2400,black,7,2,0,5,0.2857142857142857,7,7,0,0.0,0.5714285714285714
+color,sim,2048,enhanced:2400,DDQN,white,7,5,0,2,0.7142857142857143,7,7,0,0.42857142857142855,1.0
+color,sim,2048,enhanced:2400,C2,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,sim,2048,C2,enhanced:2400,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,sim,2048,C2,enhanced:2400,black,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,sim,2048,enhanced:2400,C2,white,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,sim,2048,enhanced:2400,Alpha-Beta,black,7,5,0,2,0.7142857142857143,7,7,0,0.42857142857142855,1.0
+color,sim,2048,Alpha-Beta,enhanced:2400,white,7,2,0,5,0.2857142857142857,7,7,0,0.0,0.5714285714285714
+color,sim,2048,Alpha-Beta,enhanced:2400,black,7,1,0,6,0.14285714285714285,7,7,0,0.0,0.42857142857142855
+color,sim,2048,enhanced:2400,Alpha-Beta,white,7,6,0,1,0.8571428571428571,7,7,0,0.5714285714285714,1.0
+color,sim,2048,enhanced:2400,raw:2400,black,7,6,0,1,0.8571428571428571,7,7,0,0.5714285714285714,1.0
+color,sim,2048,raw:2400,enhanced:2400,white,7,1,0,6,0.14285714285714285,7,7,0,0.0,0.42857142857142855
+color,sim,2048,raw:2400,enhanced:2400,black,7,1,0,6,0.14285714285714285,7,7,0,0.0,0.42857142857142855
+color,sim,2048,enhanced:2400,raw:2400,white,7,6,0,1,0.8571428571428571,7,7,0,0.5714285714285714,1.0
+color,sim,128,pure:2400,Pattern Heuristic,black,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,sim,128,Pattern Heuristic,pure:2400,white,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,sim,128,Pattern Heuristic,pure:2400,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,128,pure:2400,Pattern Heuristic,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,128,pure:2400,raw:2400,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,128,raw:2400,pure:2400,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,128,raw:2400,pure:2400,black,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,sim,128,pure:2400,raw:2400,white,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,sim,2048,pure:2400,Pattern Heuristic,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,sim,2048,Pattern Heuristic,pure:2400,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,sim,2048,Pattern Heuristic,pure:2400,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,2048,pure:2400,Pattern Heuristic,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,2048,pure:2400,raw:2400,black,2,2,0,0,1.0,2,2,0,1.0,1.0
+color,sim,2048,raw:2400,pure:2400,white,2,0,0,2,0.0,2,2,0,0.0,0.0
+color,sim,2048,raw:2400,pure:2400,black,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,sim,2048,pure:2400,raw:2400,white,2,1,0,1,0.5,2,2,0,0.0,1.0
+color,time,0.1,enhanced:2400,Pattern Heuristic,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,Pattern Heuristic,enhanced:2400,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,Pattern Heuristic,enhanced:2400,black,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,enhanced:2400,Pattern Heuristic,white,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,enhanced:2400,DDQN,black,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,DDQN,enhanced:2400,white,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,DDQN,enhanced:2400,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,enhanced:2400,DDQN,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,enhanced:2400,C2,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,C2,enhanced:2400,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,C2,enhanced:2400,black,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,enhanced:2400,C2,white,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,enhanced:2400,Alpha-Beta,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,Alpha-Beta,enhanced:2400,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,Alpha-Beta,enhanced:2400,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,enhanced:2400,Alpha-Beta,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,enhanced:2400,raw:2400,black,1,1,0,0,1.0,1,1,0,,
+color,time,0.1,raw:2400,enhanced:2400,white,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,raw:2400,enhanced:2400,black,1,0,0,1,0.0,1,1,0,,
+color,time,0.1,enhanced:2400,raw:2400,white,1,1,0,0,1.0,1,1,0,,
+color,time,1,enhanced:2400,Pattern Heuristic,black,1,0,0,1,0.0,1,1,0,,
+color,time,1,Pattern Heuristic,enhanced:2400,white,1,1,0,0,1.0,1,1,0,,
+color,time,1,Pattern Heuristic,enhanced:2400,black,1,1,0,0,1.0,1,1,0,,
+color,time,1,enhanced:2400,Pattern Heuristic,white,1,0,0,1,0.0,1,1,0,,
+color,time,1,enhanced:2400,C2,black,1,1,0,0,1.0,1,1,0,,
+color,time,1,C2,enhanced:2400,white,1,0,0,1,0.0,1,1,0,,
+color,time,1,C2,enhanced:2400,black,1,0,0,1,0.0,1,1,0,,
+color,time,1,enhanced:2400,C2,white,1,1,0,0,1.0,1,1,0,,
+color,time,5,enhanced:2400,Pattern Heuristic,black,1,1,0,0,1.0,1,1,0,,
+color,time,5,Pattern Heuristic,enhanced:2400,white,1,0,0,1,0.0,1,1,0,,
+color,time,5,Pattern Heuristic,enhanced:2400,black,1,0,0,1,0.0,1,1,0,,
+color,time,5,enhanced:2400,Pattern Heuristic,white,1,1,0,0,1.0,1,1,0,,
+color,time,5,enhanced:2400,C2,black,1,1,0,0,1.0,1,1,0,,
+color,time,5,C2,enhanced:2400,white,1,0,0,1,0.0,1,1,0,,
+color,time,5,C2,enhanced:2400,black,1,0,0,1,0.0,1,1,0,,
+color,time,5,enhanced:2400,C2,white,1,1,0,0,1.0,1,1,0,,
+color,time,5,enhanced:2400,raw:2400,black,1,1,0,0,1.0,1,1,0,,
+color,time,5,raw:2400,enhanced:2400,white,1,0,0,1,0.0,1,1,0,,
+color,time,5,raw:2400,enhanced:2400,black,1,0,0,1,0.0,1,1,0,,
+color,time,5,enhanced:2400,raw:2400,white,1,1,0,0,1.0,1,1,0,,
+color,phase3,depth4-node1000,Alpha-Beta,Pattern Heuristic,black,7,6,0,1,0.8571428571428571,7,7,0,0.5714285714285714,1.0
+color,phase3,depth4-node1000,Pattern Heuristic,Alpha-Beta,white,7,1,0,6,0.14285714285714285,7,7,0,0.0,0.42857142857142855
+color,phase3,depth4-node1000,Alpha-Beta,Random,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Random,Alpha-Beta,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Alpha-Beta,Tactical,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Tactical,Alpha-Beta,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Alpha-Beta,DDQN,black,7,2,0,5,0.2857142857142857,7,7,0,0.0,0.5714285714285714
+color,phase3,depth4-node1000,DDQN,Alpha-Beta,white,7,5,0,2,0.7142857142857143,7,7,0,0.42857142857142855,1.0
+color,phase3,depth4-node1000,Alpha-Beta,Original DDQN,black,7,4,0,3,0.5714285714285714,7,7,0,0.14285714285714285,0.8571428571428571
+color,phase3,depth4-node1000,Original DDQN,Alpha-Beta,white,7,3,0,4,0.42857142857142855,7,7,0,0.14285714285714285,0.8571428571428571
+color,phase3,depth4-node1000,Pattern Heuristic,Alpha-Beta,black,7,5,0,2,0.7142857142857143,7,7,0,0.42857142857142855,1.0
+color,phase3,depth4-node1000,Alpha-Beta,Pattern Heuristic,white,7,2,0,5,0.2857142857142857,7,7,0,0.0,0.5714285714285714
+color,phase3,depth4-node1000,Pattern Heuristic,Random,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Random,Pattern Heuristic,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Pattern Heuristic,Tactical,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Tactical,Pattern Heuristic,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Pattern Heuristic,DDQN,black,7,2,0,5,0.2857142857142857,7,7,0,0.0,0.574999999999948
+color,phase3,depth4-node1000,DDQN,Pattern Heuristic,white,7,5,0,2,0.7142857142857143,7,7,0,0.4250000000000012,1.0
+color,phase3,depth4-node1000,Pattern Heuristic,Original DDQN,black,7,2,0,5,0.2857142857142857,7,7,0,0.0,0.5714285714285714
+color,phase3,depth4-node1000,Original DDQN,Pattern Heuristic,white,7,5,0,2,0.7142857142857143,7,7,0,0.42857142857142855,1.0
+color,phase3,depth4-node1000,Random,Alpha-Beta,black,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Alpha-Beta,Random,white,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Random,Pattern Heuristic,black,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Pattern Heuristic,Random,white,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Random,Tactical,black,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Tactical,Random,white,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Random,DDQN,black,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,DDQN,Random,white,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Random,Original DDQN,black,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Original DDQN,Random,white,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Tactical,Alpha-Beta,black,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Alpha-Beta,Tactical,white,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Tactical,Pattern Heuristic,black,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Pattern Heuristic,Tactical,white,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Tactical,Random,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Random,Tactical,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Tactical,DDQN,black,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,DDQN,Tactical,white,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Tactical,Original DDQN,black,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Original DDQN,Tactical,white,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,DDQN,Alpha-Beta,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Alpha-Beta,DDQN,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,DDQN,Pattern Heuristic,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Pattern Heuristic,DDQN,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,DDQN,Random,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Random,DDQN,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,DDQN,Tactical,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Tactical,DDQN,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,DDQN,Original DDQN,black,7,6,0,1,0.8571428571428571,7,7,0,0.5714285714285714,1.0
+color,phase3,depth4-node1000,Original DDQN,DDQN,white,7,1,0,6,0.14285714285714285,7,7,0,0.0,0.42857142857142855
+color,phase3,depth4-node1000,Original DDQN,Alpha-Beta,black,7,6,0,1,0.8571428571428571,7,7,0,0.5714285714285714,1.0
+color,phase3,depth4-node1000,Alpha-Beta,Original DDQN,white,7,1,0,6,0.14285714285714285,7,7,0,0.0,0.42857142857142855
+color,phase3,depth4-node1000,Original DDQN,Pattern Heuristic,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Pattern Heuristic,Original DDQN,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Original DDQN,Random,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Random,Original DDQN,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Original DDQN,Tactical,black,7,7,0,0,1.0,7,7,0,1.0,1.0
+color,phase3,depth4-node1000,Tactical,Original DDQN,white,7,0,0,7,0.0,7,7,0,0.0,0.0
+color,phase3,depth4-node1000,Original DDQN,DDQN,black,7,2,0,5,0.2857142857142857,7,7,0,0.0,0.5714285714285714
+color,phase3,depth4-node1000,DDQN,Original DDQN,white,7,5,0,2,0.7142857142857143,7,7,0,0.42857142857142855,1.0
+color,sim,128,Original AZ 4000,Random,black,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,Random,Original AZ 4000,white,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,Random,Original AZ 4000,black,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,Original AZ 4000,Random,white,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,Original AZ 4000,Tactical,black,3,1,0,2,0.3333333333333333,3,3,0,0.0,1.0
+color,sim,128,Tactical,Original AZ 4000,white,3,2,0,1,0.6666666666666666,3,3,0,0.0,1.0
+color,sim,128,Tactical,Original AZ 4000,black,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,Original AZ 4000,Tactical,white,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,Original AZ 4000,Pattern Heuristic,black,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,Pattern Heuristic,Original AZ 4000,white,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,Pattern Heuristic,Original AZ 4000,black,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,Original AZ 4000,Pattern Heuristic,white,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,Original AZ 4000,C2,black,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,C2,Original AZ 4000,white,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,C2,Original AZ 4000,black,3,1,0,2,0.3333333333333333,3,3,0,0.0,1.0
+color,sim,128,Original AZ 4000,C2,white,3,2,0,1,0.6666666666666666,3,3,0,0.0,1.0
+color,sim,128,enhanced:2400,Random,black,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,Random,enhanced:2400,white,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,Random,enhanced:2400,black,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,enhanced:2400,Random,white,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,enhanced:2400,Tactical,black,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,Tactical,enhanced:2400,white,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,Tactical,enhanced:2400,black,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,enhanced:2400,Tactical,white,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,enhanced:2400,Original AZ 4000,black,3,3,0,0,1.0,3,3,0,1.0,1.0
+color,sim,128,Original AZ 4000,enhanced:2400,white,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,Original AZ 4000,enhanced:2400,black,3,0,0,3,0.0,3,3,0,0.0,0.0
+color,sim,128,enhanced:2400,Original AZ 4000,white,3,3,0,0,1.0,3,3,0,1.0,1.0

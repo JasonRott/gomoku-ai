@@ -1,0 +1,553 @@
+family,policy,opponent,role,games,wins,draws,losses,win_rate,draw_rate,loss_rate,expected_return,mean_decision_seconds
+concentrated,Pattern Heuristic,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.008211188846164279
+concentrated,Pattern Heuristic,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.011006949748843909
+concentrated,Pattern Heuristic,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.007589766652219825
+concentrated,Pattern Heuristic,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.008513724974667033
+concentrated,Pattern Heuristic,enhanced_0,black,3,3,0,0,1.0,0.0,0.0,1.0,0.007342155401905377
+concentrated,Pattern Heuristic,enhanced_0,white,3,3,0,0,1.0,0.0,0.0,1.0,0.008046490140259266
+concentrated,Pattern Heuristic,enhanced_10000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.007356944493949413
+concentrated,Pattern Heuristic,enhanced_10000,white,3,3,0,0,1.0,0.0,0.0,1.0,0.007529646086578186
+concentrated,Pattern Heuristic,enhanced_100000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.009274065373060495
+concentrated,Pattern Heuristic,enhanced_100000,white,3,3,0,0,1.0,0.0,0.0,1.0,0.008305665600346401
+concentrated,Pattern Heuristic,enhanced_1000000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.01070855837315321
+concentrated,Pattern Heuristic,enhanced_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.008863356488291174
+concentrated,Pattern Heuristic,enhanced_200000,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.011497775986790658
+concentrated,Pattern Heuristic,enhanced_200000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.008745425147935748
+concentrated,Pattern Heuristic,enhanced_333652,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.011226633369612197
+concentrated,Pattern Heuristic,enhanced_333652,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.007878420796866218
+concentrated,Pattern Heuristic,enhanced_50000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.009259306127205491
+concentrated,Pattern Heuristic,enhanced_50000,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.007791953949401012
+concentrated,Pattern Heuristic,enhanced_500000,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.011153585643374495
+concentrated,Pattern Heuristic,enhanced_500000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.008409737376496196
+concentrated,Pattern Heuristic,enhanced_750000,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.009760712844229514
+concentrated,Pattern Heuristic,enhanced_750000,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.008564270539757083
+concentrated,Pattern Heuristic,original_1000000,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.010258686263114214
+concentrated,Pattern Heuristic,original_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00866443986694018
+concentrated,Pattern Heuristic,original_333652,black,3,3,0,0,1.0,0.0,0.0,1.0,0.00805760003053225
+concentrated,Pattern Heuristic,original_333652,white,3,3,0,0,1.0,0.0,0.0,1.0,0.00808621444074171
+concentrated,Pattern Heuristic,original_500000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.008607849811336823
+concentrated,Pattern Heuristic,original_500000,white,3,3,0,0,1.0,0.0,0.0,1.0,0.007449447471452386
+concentrated,Pattern Heuristic,original_750000,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0101358499766017
+concentrated,Pattern Heuristic,original_750000,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.006923120740490655
+concentrated,Random,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,4.940014332532883e-05
+concentrated,Random,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,5.039991810917854e-05
+concentrated,Random,Tactical,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.4164637327194214e-05
+concentrated,Random,Tactical,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.468245267868042e-05
+concentrated,Random,enhanced_0,black,3,0,0,3,0.0,0.0,1.0,-1.0,2.3677855908513783e-05
+concentrated,Random,enhanced_0,white,3,0,0,3,0.0,0.0,1.0,-1.0,2.3488968829898274e-05
+concentrated,Random,enhanced_10000,black,3,0,0,3,0.0,0.0,1.0,-1.0,2.7170032262802123e-05
+concentrated,Random,enhanced_10000,white,3,0,0,3,0.0,0.0,1.0,-1.0,2.781434782913753e-05
+concentrated,Random,enhanced_100000,black,3,0,0,3,0.0,0.0,1.0,-1.0,2.798816079602522e-05
+concentrated,Random,enhanced_100000,white,3,0,0,3,0.0,0.0,1.0,-1.0,2.875184801257687e-05
+concentrated,Random,enhanced_1000000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.131814865451871e-05
+concentrated,Random,enhanced_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.2821470605475565e-05
+concentrated,Random,enhanced_200000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.3319834619760515e-05
+concentrated,Random,enhanced_200000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.325556301408344e-05
+concentrated,Random,enhanced_333652,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.307992592453957e-05
+concentrated,Random,enhanced_333652,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.2714301986353735e-05
+concentrated,Random,enhanced_50000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.016311185140359e-05
+concentrated,Random,enhanced_50000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.05065524674231e-05
+concentrated,Random,enhanced_500000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.151104061139954e-05
+concentrated,Random,enhanced_500000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.2741654043396316e-05
+concentrated,Random,enhanced_750000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.150501288473606e-05
+concentrated,Random,enhanced_750000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.129377728328109e-05
+concentrated,Random,original_1000000,black,3,0,0,3,0.0,0.0,1.0,-1.0,2.8964198593582425e-05
+concentrated,Random,original_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,2.5978644511529376e-05
+concentrated,Random,original_333652,black,3,0,0,3,0.0,0.0,1.0,-1.0,2.8579868376255037e-05
+concentrated,Random,original_333652,white,3,0,0,3,0.0,0.0,1.0,-1.0,2.6385698999677387e-05
+concentrated,Random,original_500000,black,3,0,0,3,0.0,0.0,1.0,-1.0,2.364477078462469e-05
+concentrated,Random,original_500000,white,3,0,0,3,0.0,0.0,1.0,-1.0,2.0305184941542776e-05
+concentrated,Random,original_750000,black,3,0,0,3,0.0,0.0,1.0,-1.0,2.8233302550183402e-05
+concentrated,Random,original_750000,white,3,0,0,3,0.0,0.0,1.0,-1.0,2.8490850871259514e-05
+concentrated,Tactical,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.00024087502000232538
+concentrated,Tactical,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00021749998753269514
+concentrated,Tactical,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0002841150388121605
+concentrated,Tactical,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0002920117010088528
+concentrated,Tactical,enhanced_0,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0002464420211158301
+concentrated,Tactical,enhanced_0,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0002542351756025763
+concentrated,Tactical,enhanced_10000,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.00024130898104472593
+concentrated,Tactical,enhanced_10000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.000252228496330125
+concentrated,Tactical,enhanced_100000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002368616943175976
+concentrated,Tactical,enhanced_100000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00023514986969530582
+concentrated,Tactical,enhanced_1000000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.00026776942496116343
+concentrated,Tactical,enhanced_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00025993347581889894
+concentrated,Tactical,enhanced_200000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.00025610016802182566
+concentrated,Tactical,enhanced_200000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00025542214926746156
+concentrated,Tactical,enhanced_333652,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002496691707235116
+concentrated,Tactical,enhanced_333652,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00023629995329039439
+concentrated,Tactical,enhanced_50000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002560247667133808
+concentrated,Tactical,enhanced_50000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002516334255536397
+concentrated,Tactical,enhanced_500000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002489998781432708
+concentrated,Tactical,enhanced_500000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002413000911474228
+concentrated,Tactical,enhanced_750000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002517133951187134
+concentrated,Tactical,enhanced_750000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00024345016572624445
+concentrated,Tactical,original_1000000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.00021682299960118072
+concentrated,Tactical,original_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00020954997411796024
+concentrated,Tactical,original_333652,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.00022655437615784732
+concentrated,Tactical,original_333652,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00022251655658086142
+concentrated,Tactical,original_500000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002168444399204519
+concentrated,Tactical,original_500000,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0002261810004711151
+concentrated,Tactical,original_750000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.00020979181863367558
+concentrated,Tactical,original_750000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00022085716149636677
+concentrated,enhanced_0,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0014200400561094283
+concentrated,enhanced_0,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0016813335629800956
+concentrated,enhanced_0,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0012914711716685364
+concentrated,enhanced_0,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0013069113671868862
+concentrated,enhanced_0,Tactical,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0015954998157480184
+concentrated,enhanced_0,Tactical,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0013586311251856387
+concentrated,enhanced_10000,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0014715999221572508
+concentrated,enhanced_10000,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0015884001428882282
+concentrated,enhanced_10000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0013818402774631977
+concentrated,enhanced_10000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0013193899765610694
+concentrated,enhanced_10000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0014330700039863586
+concentrated,enhanced_10000,Tactical,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0013415900059044362
+concentrated,enhanced_100000,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.001450043695513159
+concentrated,enhanced_100000,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0017089999746531248
+concentrated,enhanced_100000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0014753178582482395
+concentrated,enhanced_100000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0014154471402220866
+concentrated,enhanced_100000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0012942454354329543
+concentrated,enhanced_100000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001279784653049249
+concentrated,enhanced_1000000,Pattern Heuristic,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0016229367373805296
+concentrated,enhanced_1000000,Pattern Heuristic,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001700725018357237
+concentrated,enhanced_1000000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015853940892745467
+concentrated,enhanced_1000000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015508545223962176
+concentrated,enhanced_1000000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015119082139184077
+concentrated,enhanced_1000000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015628539169063936
+concentrated,enhanced_1000000,original_1000000,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0014998576460549464
+concentrated,enhanced_1000000,original_1000000,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0015591647778008435
+concentrated,enhanced_200000,Pattern Heuristic,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0016699399178226788
+concentrated,enhanced_200000,Pattern Heuristic,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0016457247935856383
+concentrated,enhanced_200000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015723582667609055
+concentrated,enhanced_200000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015270499512553214
+concentrated,enhanced_200000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015634250982354085
+concentrated,enhanced_200000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001570092227596503
+concentrated,enhanced_333652,Pattern Heuristic,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0016222148443813676
+concentrated,enhanced_333652,Pattern Heuristic,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.001643230328741281
+concentrated,enhanced_333652,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015158399939537049
+concentrated,enhanced_333652,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0014981199987232686
+concentrated,enhanced_333652,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015097001567482948
+concentrated,enhanced_333652,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001513392377931338
+concentrated,enhanced_333652,original_333652,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015712299384176732
+concentrated,enhanced_333652,original_333652,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015388561296276748
+concentrated,enhanced_50000,Pattern Heuristic,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0016500800848007202
+concentrated,enhanced_50000,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0016342845673744495
+concentrated,enhanced_50000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015105706201318432
+concentrated,enhanced_50000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001524968342365403
+concentrated,enhanced_50000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.001516544363564915
+concentrated,enhanced_50000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015414001730581124
+concentrated,enhanced_500000,Pattern Heuristic,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0016279895544836396
+concentrated,enhanced_500000,Pattern Heuristic,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0016932615365546483
+concentrated,enhanced_500000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015506066381931304
+concentrated,enhanced_500000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015055167281793223
+concentrated,enhanced_500000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015051999891346152
+concentrated,enhanced_500000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015182249868909519
+concentrated,enhanced_500000,original_500000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015735690696881367
+concentrated,enhanced_500000,original_500000,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015312080830335616
+concentrated,enhanced_750000,Pattern Heuristic,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0016198262180152692
+concentrated,enhanced_750000,Pattern Heuristic,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0016977586622895866
+concentrated,enhanced_750000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.001502873817164647
+concentrated,enhanced_750000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0014903750736266375
+concentrated,enhanced_750000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015071182596412573
+concentrated,enhanced_750000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.00152118019759655
+concentrated,enhanced_750000,original_750000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015504499315284193
+concentrated,enhanced_750000,original_750000,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0015387417127688725
+concentrated,original_1000000,Pattern Heuristic,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0012657553888857365
+concentrated,original_1000000,Pattern Heuristic,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.001420999965852215
+concentrated,original_1000000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.001220882431987454
+concentrated,original_1000000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001161164338035243
+concentrated,original_1000000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0010191000011913916
+concentrated,original_1000000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0011003076886901488
+concentrated,original_1000000,enhanced_1000000,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0013652711273416092
+concentrated,original_1000000,enhanced_1000000,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0013127626152709126
+concentrated,original_333652,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.001309771423361131
+concentrated,original_333652,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0014422000385820866
+concentrated,original_333652,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0011399499140679835
+concentrated,original_333652,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0011432699859142304
+concentrated,original_333652,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0011507556256320742
+concentrated,original_333652,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0011442269791256297
+concentrated,original_333652,enhanced_333652,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0013702376745641232
+concentrated,original_333652,enhanced_333652,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0013895714655518532
+concentrated,original_500000,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0012669421144221957
+concentrated,original_500000,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0012614635581319983
+concentrated,original_500000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.000949759247966788
+concentrated,original_500000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0010514964895515606
+concentrated,original_500000,Tactical,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0008826608486149622
+concentrated,original_500000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0011364111883772744
+concentrated,original_500000,enhanced_500000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.001363067999482155
+concentrated,original_500000,enhanced_500000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.001393620204180479
+concentrated,original_750000,Pattern Heuristic,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0011340692782631288
+concentrated,original_750000,Pattern Heuristic,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.001444078253015228
+concentrated,original_750000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0011966214515268803
+concentrated,original_750000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0011916167309714688
+concentrated,original_750000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0011618799529969693
+concentrated,original_750000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0010371583824356396
+concentrated,original_750000,enhanced_750000,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.001364799921174307
+concentrated,original_750000,enhanced_750000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.001360120733493361
+empty,Pattern Heuristic,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0044866399839520454
+empty,Pattern Heuristic,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0070289397612214085
+empty,Pattern Heuristic,Tactical,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0033577000722289085
+empty,Pattern Heuristic,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.003715239651501179
+empty,Pattern Heuristic,enhanced_0,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0029749996960163117
+empty,Pattern Heuristic,enhanced_0,white,1,1,0,0,1.0,0.0,0.0,1.0,0.003810839913785458
+empty,Pattern Heuristic,enhanced_10000,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0037387795746326447
+empty,Pattern Heuristic,enhanced_10000,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0033413714596203397
+empty,Pattern Heuristic,enhanced_100000,black,1,1,0,0,1.0,0.0,0.0,1.0,0.005957645084708929
+empty,Pattern Heuristic,enhanced_100000,white,1,1,0,0,1.0,0.0,0.0,1.0,0.004195425193756819
+empty,Pattern Heuristic,enhanced_1000000,black,1,1,0,0,1.0,0.0,0.0,1.0,0.004570299875922501
+empty,Pattern Heuristic,enhanced_1000000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.004170999862253666
+empty,Pattern Heuristic,enhanced_200000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0043518998261008945
+empty,Pattern Heuristic,enhanced_200000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.006590350065380335
+empty,Pattern Heuristic,enhanced_333652,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0047788307643853705
+empty,Pattern Heuristic,enhanced_333652,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.005995900116183541
+empty,Pattern Heuristic,enhanced_50000,black,1,1,0,0,1.0,0.0,0.0,1.0,0.003989187651313841
+empty,Pattern Heuristic,enhanced_50000,white,1,1,0,0,1.0,0.0,0.0,1.0,0.006174299937601273
+empty,Pattern Heuristic,enhanced_500000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.003936385735869408
+empty,Pattern Heuristic,enhanced_500000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.005074321358863797
+empty,Pattern Heuristic,enhanced_750000,black,1,1,0,0,1.0,0.0,0.0,1.0,0.005411158863674192
+empty,Pattern Heuristic,enhanced_750000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.005655633130421241
+empty,Pattern Heuristic,original_1000000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0050508597865700725
+empty,Pattern Heuristic,original_1000000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.004524133478601773
+empty,Pattern Heuristic,original_333652,black,1,1,0,0,1.0,0.0,0.0,1.0,0.003732200339436531
+empty,Pattern Heuristic,original_333652,white,1,1,0,0,1.0,0.0,0.0,1.0,0.00388014984006683
+empty,Pattern Heuristic,original_500000,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0034727003425359727
+empty,Pattern Heuristic,original_500000,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0040017169279356795
+empty,Pattern Heuristic,original_750000,black,1,1,0,0,1.0,0.0,0.0,1.0,0.007509216666221619
+empty,Pattern Heuristic,original_750000,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0048037428142769
+empty,Random,Pattern Heuristic,black,1,0,0,1,0.0,0.0,1.0,-1.0,2.2500194609165193e-05
+empty,Random,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,2.2149644792079926e-05
+empty,Random,Tactical,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.703326900800069e-05
+empty,Random,Tactical,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.5149979541699091e-05
+empty,Random,enhanced_0,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.6248689439052192e-05
+empty,Random,enhanced_0,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.4020825055108141e-05
+empty,Random,enhanced_10000,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.5600025653839113e-05
+empty,Random,enhanced_10000,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.5074620023369789e-05
+empty,Random,enhanced_100000,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.5084560100848858e-05
+empty,Random,enhanced_100000,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.6384507314516948e-05
+empty,Random,enhanced_1000000,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.527508720755577e-05
+empty,Random,enhanced_1000000,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.528346911072731e-05
+empty,Random,enhanced_200000,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.630016292134921e-05
+empty,Random,enhanced_200000,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.613963395357132e-05
+empty,Random,enhanced_333652,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.6066711395978928e-05
+empty,Random,enhanced_333652,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.5049939975142479e-05
+empty,Random,enhanced_50000,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.4822205735577478e-05
+empty,Random,enhanced_50000,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.4303932682825969e-05
+empty,Random,enhanced_500000,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.5885569155216217e-05
+empty,Random,enhanced_500000,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.5483082582553227e-05
+empty,Random,enhanced_750000,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.7633351186911266e-05
+empty,Random,enhanced_750000,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.5100072088994479e-05
+empty,Random,original_1000000,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.5685733939920154e-05
+empty,Random,original_1000000,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.7699630310138065e-05
+empty,Random,original_333652,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.5350058674812317e-05
+empty,Random,original_333652,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.520998775959015e-05
+empty,Random,original_500000,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.5600118786096573e-05
+empty,Random,original_500000,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.7380155622959136e-05
+empty,Random,original_750000,black,1,0,0,1,0.0,0.0,1.0,-1.0,1.68798491358757e-05
+empty,Random,original_750000,white,1,0,0,1,0.0,0.0,1.0,-1.0,1.5824800357222557e-05
+empty,Tactical,Pattern Heuristic,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.00015997979789972305
+empty,Tactical,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.00015715993940830232
+empty,Tactical,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.00020659994333982468
+empty,Tactical,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.00020175023625294367
+empty,Tactical,enhanced_0,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0001726667396724224
+empty,Tactical,enhanced_0,white,1,1,0,0,1.0,0.0,0.0,1.0,0.00019924979036053023
+empty,Tactical,enhanced_10000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.00018316004425287247
+empty,Tactical,enhanced_10000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.00017889984883368015
+empty,Tactical,enhanced_100000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.00017118006944656373
+empty,Tactical,enhanced_100000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0001869499683380127
+empty,Tactical,enhanced_1000000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0001750666027267774
+empty,Tactical,enhanced_1000000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.00018393974751234053
+empty,Tactical,enhanced_200000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0001761498861014843
+empty,Tactical,enhanced_200000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.00018325988203287124
+empty,Tactical,enhanced_333652,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.00016916003078222276
+empty,Tactical,enhanced_333652,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.00016302498988807201
+empty,Tactical,enhanced_50000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.00017191991209983826
+empty,Tactical,enhanced_50000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.00016830000095069408
+empty,Tactical,enhanced_500000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0001715167115132014
+empty,Tactical,enhanced_500000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.00016720015555620192
+empty,Tactical,enhanced_750000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.00017709999034802118
+empty,Tactical,enhanced_750000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.00017751995474100113
+empty,Tactical,original_1000000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.000215133186429739
+empty,Tactical,original_1000000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0003514500955740611
+empty,Tactical,original_333652,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.00017108004540205
+empty,Tactical,original_333652,white,1,1,0,0,1.0,0.0,0.0,1.0,0.00022523564153483937
+empty,Tactical,original_500000,black,1,1,0,0,1.0,0.0,0.0,1.0,0.00019613350741565228
+empty,Tactical,original_500000,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0002424649428576231
+empty,Tactical,original_750000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.00017018001526594161
+empty,Tactical,original_750000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0001775003969669342
+empty,enhanced_0,Pattern Heuristic,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0009432600811123848
+empty,enhanced_0,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0009313751943409443
+empty,enhanced_0,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0011473911102203762
+empty,enhanced_0,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008241102003898376
+empty,enhanced_0,Tactical,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0008331999803582827
+empty,enhanced_0,Tactical,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0008325802162289619
+empty,enhanced_10000,Pattern Heuristic,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.000886957161128521
+empty,enhanced_10000,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.000897600082680583
+empty,enhanced_10000,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008291400969028473
+empty,enhanced_10000,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008331401273608208
+empty,enhanced_10000,Tactical,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008554795756936073
+empty,enhanced_10000,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.000829320028424263
+empty,enhanced_100000,Pattern Heuristic,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0008812001906335354
+empty,enhanced_100000,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0009203159593437848
+empty,enhanced_100000,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008289444225805777
+empty,enhanced_100000,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008250269322441175
+empty,enhanced_100000,Tactical,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008427402004599571
+empty,enhanced_100000,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008187398314476013
+empty,enhanced_1000000,Pattern Heuristic,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008691999440391859
+empty,enhanced_1000000,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0010093140548893384
+empty,enhanced_1000000,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008535568735429219
+empty,enhanced_1000000,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.000818991723159949
+empty,enhanced_1000000,Tactical,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008544499675432841
+empty,enhanced_1000000,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008244668133556843
+empty,enhanced_1000000,original_1000000,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008947764358976308
+empty,enhanced_1000000,original_1000000,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008631200219194094
+empty,enhanced_200000,Pattern Heuristic,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0011758286772029741
+empty,enhanced_200000,Pattern Heuristic,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0009198287235839027
+empty,enhanced_200000,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.000847250067939361
+empty,enhanced_200000,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008321334607899189
+empty,enhanced_200000,Tactical,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008372833641866843
+empty,enhanced_200000,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008215500662724177
+empty,enhanced_333652,Pattern Heuristic,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0009117249865084887
+empty,enhanced_333652,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0008993250473091999
+empty,enhanced_333652,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008209999650716782
+empty,enhanced_333652,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008204501743117968
+empty,enhanced_333652,Tactical,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008513398468494415
+empty,enhanced_333652,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008203001692891121
+empty,enhanced_333652,original_333652,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008348800241947174
+empty,enhanced_333652,original_333652,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008222331913808981
+empty,enhanced_50000,Pattern Heuristic,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.000949846079143194
+empty,enhanced_50000,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0008851283096841403
+empty,enhanced_50000,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008326703682541847
+empty,enhanced_50000,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008224278895391359
+empty,enhanced_50000,Tactical,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008310401812195778
+empty,enhanced_50000,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008563799783587456
+empty,enhanced_500000,Pattern Heuristic,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0009525666013360023
+empty,enhanced_500000,Pattern Heuristic,white,1,1,0,0,1.0,0.0,0.0,1.0,0.000919714170907225
+empty,enhanced_500000,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008350142410823277
+empty,enhanced_500000,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.000832300101007734
+empty,enhanced_500000,Tactical,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008378336206078529
+empty,enhanced_500000,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008384664542973042
+empty,enhanced_500000,original_500000,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008126554182834096
+empty,enhanced_500000,original_500000,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008177571663899082
+empty,enhanced_750000,Pattern Heuristic,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0009591000686798777
+empty,enhanced_750000,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0008776374161243439
+empty,enhanced_750000,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008228900376707315
+empty,enhanced_750000,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008156445498267809
+empty,enhanced_750000,Tactical,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008429498411715031
+empty,enhanced_750000,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0008615168432394663
+empty,enhanced_750000,original_750000,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0008261750917881727
+empty,enhanced_750000,original_750000,white,1,1,0,0,1.0,0.0,0.0,1.0,0.000809914299419948
+empty,original_1000000,Pattern Heuristic,black,1,1,0,0,1.0,0.0,0.0,1.0,0.000766242588204997
+empty,original_1000000,Pattern Heuristic,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0007960098795592785
+empty,original_1000000,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.018349300005606244
+empty,original_1000000,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0007206427731684276
+empty,original_1000000,Tactical,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0007655430319053787
+empty,original_1000000,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0007603497554858526
+empty,original_1000000,enhanced_1000000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007579666872819265
+empty,original_1000000,enhanced_1000000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007913311128504574
+empty,original_333652,Pattern Heuristic,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007617504646380743
+empty,original_333652,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.000774475047364831
+empty,original_333652,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.00072250904684717
+empty,original_333652,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0007313503883779049
+empty,original_333652,Tactical,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007333069640610899
+empty,original_333652,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0007306400686502457
+empty,original_333652,enhanced_333652,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007430332091947397
+empty,original_333652,enhanced_333652,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007220248226076365
+empty,original_500000,Pattern Heuristic,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0009161164052784443
+empty,original_500000,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0008561003487557173
+empty,original_500000,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0007471818984909491
+empty,original_500000,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0007067834182331959
+empty,original_500000,Tactical,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007676201406866312
+empty,original_500000,Tactical,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007413001731038094
+empty,original_500000,enhanced_500000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007384285729910646
+empty,original_500000,enhanced_500000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007315251277759671
+empty,original_750000,Pattern Heuristic,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0008076998804296766
+empty,original_750000,Pattern Heuristic,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0009164182807911526
+empty,original_750000,Random,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0007640998810529709
+empty,original_750000,Random,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0007624600082635879
+empty,original_750000,Tactical,black,1,1,0,0,1.0,0.0,0.0,1.0,0.0007923669181764126
+empty,original_750000,Tactical,white,1,1,0,0,1.0,0.0,0.0,1.0,0.0007764400914311409
+empty,original_750000,enhanced_750000,black,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007313215173780918
+empty,original_750000,enhanced_750000,white,1,0,0,1,0.0,0.0,1.0,-1.0,0.0007284142609153475
+uniform,Pattern Heuristic,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.015727483356992405
+uniform,Pattern Heuristic,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.017567458484942716
+uniform,Pattern Heuristic,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.01518566650338471
+uniform,Pattern Heuristic,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.016819684479672175
+uniform,Pattern Heuristic,enhanced_0,black,3,3,0,0,1.0,0.0,0.0,1.0,0.015757971576281955
+uniform,Pattern Heuristic,enhanced_0,white,3,3,0,0,1.0,0.0,0.0,1.0,0.015735175072525937
+uniform,Pattern Heuristic,enhanced_10000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.015266508484880129
+uniform,Pattern Heuristic,enhanced_10000,white,3,3,0,0,1.0,0.0,0.0,1.0,0.014546787773724645
+uniform,Pattern Heuristic,enhanced_100000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.017452838400808666
+uniform,Pattern Heuristic,enhanced_100000,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.014648590871894901
+uniform,Pattern Heuristic,enhanced_1000000,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.01821955524641892
+uniform,Pattern Heuristic,enhanced_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.018346931145060807
+uniform,Pattern Heuristic,enhanced_200000,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.018545088429863636
+uniform,Pattern Heuristic,enhanced_200000,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.015482538897130225
+uniform,Pattern Heuristic,enhanced_333652,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.018587788929127984
+uniform,Pattern Heuristic,enhanced_333652,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0149086134818693
+uniform,Pattern Heuristic,enhanced_50000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.016546036042273046
+uniform,Pattern Heuristic,enhanced_50000,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.017963307530239777
+uniform,Pattern Heuristic,enhanced_500000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.018295015845643848
+uniform,Pattern Heuristic,enhanced_500000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.015653045157030705
+uniform,Pattern Heuristic,enhanced_750000,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.01890176662709564
+uniform,Pattern Heuristic,enhanced_750000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.012032455609490475
+uniform,Pattern Heuristic,original_1000000,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.019437230475570843
+uniform,Pattern Heuristic,original_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.017358452718901008
+uniform,Pattern Heuristic,original_333652,black,3,3,0,0,1.0,0.0,0.0,1.0,0.016356123253129996
+uniform,Pattern Heuristic,original_333652,white,3,3,0,0,1.0,0.0,0.0,1.0,0.015843021350779703
+uniform,Pattern Heuristic,original_500000,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.01657223335156838
+uniform,Pattern Heuristic,original_500000,white,3,3,0,0,1.0,0.0,0.0,1.0,0.01568508124910295
+uniform,Pattern Heuristic,original_750000,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.01801661424161423
+uniform,Pattern Heuristic,original_750000,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.018027649881939094
+uniform,Random,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,5.260839437445005e-05
+uniform,Random,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,4.828886853324043e-05
+uniform,Random,Tactical,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.298262701086376e-05
+uniform,Random,Tactical,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.139383625239134e-05
+uniform,Random,enhanced_0,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,2.8432501148592475e-05
+uniform,Random,enhanced_0,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,2.8453654790884698e-05
+uniform,Random,enhanced_10000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.2758417849739395e-05
+uniform,Random,enhanced_10000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.27777945333057e-05
+uniform,Random,enhanced_100000,black,3,0,0,3,0.0,0.0,1.0,-1.0,2.889609073891359e-05
+uniform,Random,enhanced_100000,white,3,0,0,3,0.0,0.0,1.0,-1.0,2.881706588798099e-05
+uniform,Random,enhanced_1000000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.075455738739534e-05
+uniform,Random,enhanced_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.180719379867826e-05
+uniform,Random,enhanced_200000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.0030903052276287e-05
+uniform,Random,enhanced_200000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.086986641089122e-05
+uniform,Random,enhanced_333652,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.309992070381458e-05
+uniform,Random,enhanced_333652,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.300979733467102e-05
+uniform,Random,enhanced_50000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.0967855959066325e-05
+uniform,Random,enhanced_50000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.1571984291076663e-05
+uniform,Random,enhanced_500000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.278846494280375e-05
+uniform,Random,enhanced_500000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.1392572930565587e-05
+uniform,Random,enhanced_750000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.1795479695905336e-05
+uniform,Random,enhanced_750000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.1683542248275546e-05
+uniform,Random,original_1000000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.0419287773279044e-05
+uniform,Random,original_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.0880095437169075e-05
+uniform,Random,original_333652,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.18299513310194e-05
+uniform,Random,original_333652,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.132987767457962e-05
+uniform,Random,original_500000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.0517977263246265e-05
+uniform,Random,original_500000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.087196499109268e-05
+uniform,Random,original_750000,black,3,0,0,3,0.0,0.0,1.0,-1.0,3.290016736303057e-05
+uniform,Random,original_750000,white,3,0,0,3,0.0,0.0,1.0,-1.0,3.097238468712774e-05
+uniform,Tactical,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002622612966940953
+uniform,Tactical,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00025130011555221345
+uniform,Tactical,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0002939684414549878
+uniform,Tactical,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0003203434626693311
+uniform,Tactical,enhanced_0,black,3,3,0,0,1.0,0.0,0.0,1.0,0.00028824198402856524
+uniform,Tactical,enhanced_0,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0003099499270319939
+uniform,Tactical,enhanced_10000,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0002824666702912913
+uniform,Tactical,enhanced_10000,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0002913736297111762
+uniform,Tactical,enhanced_100000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002759601299961408
+uniform,Tactical,enhanced_100000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00028420712000557354
+uniform,Tactical,enhanced_1000000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002872376353479922
+uniform,Tactical,enhanced_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00028503070083948283
+uniform,Tactical,enhanced_200000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002695416721204917
+uniform,Tactical,enhanced_200000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002906635742295872
+uniform,Tactical,enhanced_333652,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.00027990853413939476
+uniform,Tactical,enhanced_333652,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00027667991816997527
+uniform,Tactical,enhanced_50000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002958175781018594
+uniform,Tactical,enhanced_50000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00028243340137932036
+uniform,Tactical,enhanced_500000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.00028939244265739736
+uniform,Tactical,enhanced_500000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0003147001067797343
+uniform,Tactical,enhanced_750000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.00029968996532261374
+uniform,Tactical,enhanced_750000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002887856348284653
+uniform,Tactical,original_1000000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002892071248165199
+uniform,Tactical,original_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.00029629158476988476
+uniform,Tactical,original_333652,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.000304531856355342
+uniform,Tactical,original_333652,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.00031692785624828603
+uniform,Tactical,original_500000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0002744291753818591
+uniform,Tactical,original_500000,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.00029106259656449157
+uniform,Tactical,original_750000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.00028973747976124287
+uniform,Tactical,original_750000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0002961624995805323
+uniform,enhanced_0,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.001612966802592079
+uniform,enhanced_0,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0016483453695069659
+uniform,enhanced_0,Random,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0015059516746674152
+uniform,enhanced_0,Random,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0015269815231914873
+uniform,enhanced_0,Tactical,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.001499135047197342
+uniform,enhanced_0,Tactical,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0015205187373794615
+uniform,enhanced_10000,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0016315500251948833
+uniform,enhanced_10000,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0016046888712379667
+uniform,enhanced_10000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015369084818909566
+uniform,enhanced_10000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001502899918705225
+uniform,enhanced_10000,Tactical,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0015237380617431232
+uniform,enhanced_10000,Tactical,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0015100938035175204
+uniform,enhanced_100000,Pattern Heuristic,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0016426261028517847
+uniform,enhanced_100000,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0016871825184511101
+uniform,enhanced_100000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015032746140723643
+uniform,enhanced_100000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0014974930798452273
+uniform,enhanced_100000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.001499147099607131
+uniform,enhanced_100000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015008198097348213
+uniform,enhanced_1000000,Pattern Heuristic,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0016642999702266284
+uniform,enhanced_1000000,Pattern Heuristic,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.001721239382667201
+uniform,enhanced_1000000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015141057836658815
+uniform,enhanced_1000000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001492521245822762
+uniform,enhanced_1000000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015192436403594911
+uniform,enhanced_1000000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0014964686706662178
+uniform,enhanced_1000000,original_1000000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.001530057138630322
+uniform,enhanced_1000000,original_1000000,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0014914838416922476
+uniform,enhanced_200000,Pattern Heuristic,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0016700865549815667
+uniform,enhanced_200000,Pattern Heuristic,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0017497560009360313
+uniform,enhanced_200000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.001528421247547323
+uniform,enhanced_200000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015276324292513685
+uniform,enhanced_200000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015146140275256975
+uniform,enhanced_200000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015144497932245333
+uniform,enhanced_333652,Pattern Heuristic,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.001704831258393824
+uniform,enhanced_333652,Pattern Heuristic,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0019019165904157692
+uniform,enhanced_333652,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015590306944572008
+uniform,enhanced_333652,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015337769515239275
+uniform,enhanced_333652,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015395074509657347
+uniform,enhanced_333652,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015348667123665412
+uniform,enhanced_333652,original_333652,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015089624794200063
+uniform,enhanced_333652,original_333652,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0014979144159172262
+uniform,enhanced_50000,Pattern Heuristic,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0019034535424517734
+uniform,enhanced_50000,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0018599271689626303
+uniform,enhanced_50000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015521830580425711
+uniform,enhanced_50000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015484232655061142
+uniform,enhanced_50000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015712498376766841
+uniform,enhanced_50000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0016312116537900532
+uniform,enhanced_500000,Pattern Heuristic,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0017588234177845366
+uniform,enhanced_500000,Pattern Heuristic,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001787268458620498
+uniform,enhanced_500000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015515367190043132
+uniform,enhanced_500000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0016111000799215757
+uniform,enhanced_500000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0016852666313449541
+uniform,enhanced_500000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015639848290727688
+uniform,enhanced_500000,original_500000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015174999995076139
+uniform,enhanced_500000,original_500000,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015248839533136738
+uniform,enhanced_750000,Pattern Heuristic,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0017140256718565256
+uniform,enhanced_750000,Pattern Heuristic,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0017464499158615415
+uniform,enhanced_750000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.001531438148092656
+uniform,enhanced_750000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0015553864650428295
+uniform,enhanced_750000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015262822784921702
+uniform,enhanced_750000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.00154149504378438
+uniform,enhanced_750000,original_750000,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015187772329558027
+uniform,enhanced_750000,original_750000,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001534287966787815
+uniform,original_1000000,Pattern Heuristic,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0015204727903685787
+uniform,original_1000000,Pattern Heuristic,white,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.001603104682131247
+uniform,original_1000000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0013880826046933298
+uniform,original_1000000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0013124770126663721
+uniform,original_1000000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.001331380009651184
+uniform,original_1000000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001325692781912429
+uniform,original_1000000,enhanced_1000000,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0013211094192229211
+uniform,original_1000000,enhanced_1000000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0013408811937551945
+uniform,original_333652,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0015310072340071201
+uniform,original_333652,Pattern Heuristic,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0016360200941562652
+uniform,original_333652,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.0013284738297047822
+uniform,original_333652,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.001304139941930771
+uniform,original_333652,Tactical,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.0013370025952003505
+uniform,original_333652,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0013699408366598866
+uniform,original_333652,enhanced_333652,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0013377570680209569
+uniform,original_333652,enhanced_333652,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0013067307523809946
+uniform,original_500000,Pattern Heuristic,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0014520876575261354
+uniform,original_500000,Pattern Heuristic,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0015127538488461422
+uniform,original_500000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.001343457227838891
+uniform,original_500000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0013260642133120979
+uniform,original_500000,Tactical,black,3,2,0,1,0.6666666666666666,0.0,0.3333333333333333,0.3333333333333333,0.001333411532239272
+uniform,original_500000,Tactical,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0013382239267230034
+uniform,original_500000,enhanced_500000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0013241388144031648
+uniform,original_500000,enhanced_500000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0013206548988819121
+uniform,original_750000,Pattern Heuristic,black,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0015138736190764529
+uniform,original_750000,Pattern Heuristic,white,3,1,0,2,0.3333333333333333,0.0,0.6666666666666666,-0.3333333333333333,0.0015658947492116376
+uniform,original_750000,Random,black,3,3,0,0,1.0,0.0,0.0,1.0,0.00136971240863204
+uniform,original_750000,Random,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0013686143127935274
+uniform,original_750000,Tactical,black,3,3,0,0,1.0,0.0,0.0,1.0,0.00137458423054532
+uniform,original_750000,Tactical,white,3,3,0,0,1.0,0.0,0.0,1.0,0.0013704813900403678
+uniform,original_750000,enhanced_750000,black,3,0,0,3,0.0,0.0,1.0,-1.0,0.0013406999409198762
+uniform,original_750000,enhanced_750000,white,3,0,0,3,0.0,0.0,1.0,-1.0,0.0013253895173731603

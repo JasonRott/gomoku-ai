@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "system": "Windows",
+  "release": "11",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+}

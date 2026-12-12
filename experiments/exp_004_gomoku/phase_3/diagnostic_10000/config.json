@@ -1,0 +1,381 @@
+{
+  "seed": 4306,
+  "device": "cuda",
+  "torch": "2.13.0+cu130",
+  "openings": [
+    [
+      25,
+      99,
+      140,
+      154,
+      37,
+      193
+    ],
+    [
+      128,
+      60,
+      39,
+      25,
+      190,
+      105
+    ],
+    [
+      12,
+      72,
+      102,
+      187,
+      94,
+      106
+    ],
+    [
+      142,
+      33,
+      207,
+      162,
+      34,
+      166
+    ],
+    [
+      142,
+      87,
+      177,
+      121,
+      43,
+      219
+    ],
+    [
+      3,
+      139,
+      219,
+      9,
+      65,
+      76
+    ],
+    [
+      211,
+      71,
+      54,
+      7,
+      44,
+      48
+    ],
+    [
+      183,
+      42,
+      159,
+      200,
+      143,
+      137
+    ],
+    [
+      165,
+      98,
+      1,
+      82,
+      15,
+      36
+    ],
+    [
+      72,
+      29,
+      217,
+      124,
+      182,
+      173
+    ],
+    [
+      69,
+      169,
+      99,
+      24,
+      31,
+      131
+    ],
+    [
+      58,
+      5,
+      170,
+      222,
+      79,
+      155
+    ],
+    [
+      209,
+      198,
+      184,
+      77,
+      99,
+      30
+    ],
+    [
+      155,
+      67,
+      79,
+      18,
+      100,
+      145
+    ],
+    [
+      198,
+      138,
+      87,
+      182,
+      166,
+      153
+    ]
+  ],
+  "checkpoints": {
+    "0": {
+      "sha256": "0be50a14fdc3b2451875b5d0ad65346669ddb6e10a622cead5915579a0e9a9a5",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "ddqn",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "batch": 256,
+          "capacity": 200000,
+          "warmup": 5000,
+          "target_every": 1000,
+          "update_every": 4,
+          "epsilon_steps": 500000,
+          "simulations": 64,
+          "round_games": 20,
+          "round_updates": 100,
+          "temperature_plies": 20,
+          "l2": 0.0001,
+          "seed": 404
+        },
+        "stats": {
+          "games": 0,
+          "transitions": 0,
+          "updates": 0,
+          "wall_seconds": 0.0,
+          "round_games": 0,
+          "pending_updates": 0,
+          "loss": null
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0"
+      }
+    },
+    "100": {
+      "sha256": "e605be533a9264b3cf22edd54bd0c7cf0d04f4d4391f89df904217a8e7f6abdf",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "ddqn",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "batch": 256,
+          "capacity": 200000,
+          "warmup": 5000,
+          "target_every": 1000,
+          "update_every": 4,
+          "epsilon_steps": 500000,
+          "simulations": 64,
+          "round_games": 20,
+          "round_updates": 100,
+          "temperature_plies": 20,
+          "l2": 0.0001,
+          "seed": 404
+        },
+        "stats": {
+          "games": 100,
+          "transitions": 10860,
+          "updates": 1466,
+          "wall_seconds": 26.01860269997269,
+          "round_games": 0,
+          "pending_updates": 0,
+          "loss": 0.006346948413093659
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0"
+      }
+    },
+    "500": {
+      "sha256": "13fec9fa693e145167176c7ee9e90b2dfe2e9e0430b53a547ea718db743ff1d8",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "ddqn",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "batch": 256,
+          "capacity": 200000,
+          "warmup": 5000,
+          "target_every": 1000,
+          "update_every": 4,
+          "epsilon_steps": 500000,
+          "simulations": 64,
+          "round_games": 20,
+          "round_updates": 100,
+          "temperature_plies": 20,
+          "l2": 0.0001,
+          "seed": 404
+        },
+        "stats": {
+          "games": 500,
+          "transitions": 40834,
+          "updates": 8959,
+          "wall_seconds": 153.36954519990832,
+          "round_games": 0,
+          "pending_updates": 0,
+          "loss": 0.04464681322375933
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0"
+      }
+    },
+    "1000": {
+      "sha256": "ce34f2f04bc1ac609548232147c5b7b0813d05fbac34081062ce943134b03363",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "ddqn",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "batch": 256,
+          "capacity": 200000,
+          "warmup": 5000,
+          "target_every": 1000,
+          "update_every": 4,
+          "epsilon_steps": 500000,
+          "simulations": 64,
+          "round_games": 20,
+          "round_updates": 100,
+          "temperature_plies": 20,
+          "l2": 0.0001,
+          "seed": 404
+        },
+        "stats": {
+          "games": 1000,
+          "transitions": 71582,
+          "updates": 16646,
+          "wall_seconds": 282.9615618996322,
+          "round_games": 0,
+          "pending_updates": 0,
+          "loss": 0.03114989058425029
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0"
+      }
+    },
+    "2000": {
+      "sha256": "5ba2d08edd1e51f5a627f1579b11576908ea3a4a7c87d640e1e498c84b0c55ae",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "ddqn",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "batch": 256,
+          "capacity": 200000,
+          "warmup": 5000,
+          "target_every": 1000,
+          "update_every": 4,
+          "epsilon_steps": 500000,
+          "simulations": 64,
+          "round_games": 20,
+          "round_updates": 100,
+          "temperature_plies": 20,
+          "l2": 0.0001,
+          "seed": 404
+        },
+        "stats": {
+          "games": 2000,
+          "transitions": 121368,
+          "updates": 29093,
+          "wall_seconds": 531.9399415999651,
+          "round_games": 0,
+          "pending_updates": 0,
+          "loss": 0.019045954156253073
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0"
+      }
+    },
+    "5000": {
+      "sha256": "a1aca514ec5edcdc5f0903e9db4b0a2fa20ad7078ed24d41c4f3901e02057c28",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "ddqn",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "batch": 256,
+          "capacity": 200000,
+          "warmup": 5000,
+          "target_every": 1000,
+          "update_every": 4,
+          "epsilon_steps": 500000,
+          "simulations": 64,
+          "round_games": 20,
+          "round_updates": 100,
+          "temperature_plies": 20,
+          "l2": 0.0001,
+          "seed": 404
+        },
+        "stats": {
+          "games": 5000,
+          "transitions": 217026,
+          "updates": 53007,
+          "wall_seconds": 1030.9401912996545,
+          "round_games": 0,
+          "pending_updates": 0,
+          "loss": 0.025310891680419445
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0"
+      }
+    },
+    "10000": {
+      "sha256": "345867c2c10ff466c2f713ef3b221030155f1c38be680e4be7dda8ac0a7a6248",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "ddqn",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "batch": 256,
+          "capacity": 200000,
+          "warmup": 5000,
+          "target_every": 1000,
+          "update_every": 4,
+          "epsilon_steps": 500000,
+          "simulations": 64,
+          "round_games": 20,
+          "round_updates": 100,
+          "temperature_plies": 20,
+          "l2": 0.0001,
+          "seed": 404
+        },
+        "stats": {
+          "games": 10000,
+          "transitions": 333652,
+          "updates": 82164,
+          "wall_seconds": 1670.4786260994151,
+          "round_games": 0,
+          "pending_updates": 0,
+          "loss": 0.018778398633003235
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0"
+      }
+    }
+  }
+}

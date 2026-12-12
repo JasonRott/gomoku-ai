@@ -1,0 +1,139 @@
+{
+  "clocks": {
+    "expert_exit": {
+      "started": "2026-12-09T15:21:09.2498013+08:00",
+      "wall_seconds": 89.3947395,
+      "ended": "2026-12-09T15:22:38.6443963+08:00",
+      "exit": 0
+    },
+    "evaluation_exit": {
+      "exit": 0,
+      "ended": "2026-12-09T16:02:29.0349065+08:00",
+      "started": "2026-12-09T16:00:20.3863699+08:00",
+      "wall_seconds": 128.6485743
+    },
+    "resume_probe_exit": {
+      "ended": "2026-12-09T16:00:20.3375455+08:00",
+      "started": "2026-12-09T16:00:05.3687739+08:00",
+      "games": 4000,
+      "conda_exit_code": 0,
+      "wall_seconds": 14.9687716,
+      "resume": true,
+      "launcher_exit_code": 0,
+      "additional_games": 0
+    },
+    "formal": [
+      {
+        "started": "2026-12-09T15:28:10.4032116+08:00",
+        "resume": false,
+        "conda_exit_code": 0,
+        "wall_seconds": 1898.1782139,
+        "launcher_exit_code": 0,
+        "games": 4000,
+        "ended": "2026-12-09T15:59:48.5814255+08:00"
+      }
+    ],
+    "pilot": [
+      {
+        "started": "2026-12-09T15:24:57.8578871+08:00",
+        "resume": false,
+        "conda_exit_code": 0,
+        "wall_seconds": 49.3443491,
+        "launcher_exit_code": 0,
+        "games": 80,
+        "ended": "2026-12-09T15:25:47.2022362+08:00"
+      },
+      {
+        "started": "2026-12-09T15:25:47.2329823+08:00",
+        "resume": true,
+        "conda_exit_code": 0,
+        "wall_seconds": 28.5072025,
+        "launcher_exit_code": 0,
+        "games": 100,
+        "ended": "2026-12-09T15:26:15.7401848+08:00"
+      },
+      {
+        "started": "2026-12-09T15:26:15.7479608+08:00",
+        "resume": true,
+        "conda_exit_code": 0,
+        "wall_seconds": 25.9437463,
+        "launcher_exit_code": 0,
+        "games": 120,
+        "ended": "2026-12-09T15:26:41.6917071+08:00"
+      },
+      {
+        "started": "2026-12-09T15:26:41.6981710+08:00",
+        "resume": true,
+        "conda_exit_code": 0,
+        "wall_seconds": 22.9358364,
+        "launcher_exit_code": 0,
+        "games": 140,
+        "ended": "2026-12-09T15:27:04.6340074+08:00"
+      },
+      {
+        "started": "2026-12-09T15:27:04.6401630+08:00",
+        "resume": true,
+        "conda_exit_code": 0,
+        "wall_seconds": 22.7757571,
+        "launcher_exit_code": 0,
+        "games": 160,
+        "ended": "2026-12-09T15:27:27.4159201+08:00"
+      },
+      {
+        "started": "2026-12-09T15:27:27.4220411+08:00",
+        "resume": true,
+        "conda_exit_code": 0,
+        "wall_seconds": 21.6585302,
+        "launcher_exit_code": 0,
+        "games": 180,
+        "ended": "2026-12-09T15:27:49.0805713+08:00"
+      },
+      {
+        "started": "2026-12-09T15:27:56.5545517+08:00",
+        "resume": true,
+        "conda_exit_code": 0,
+        "wall_seconds": 13.8428508,
+        "launcher_exit_code": 0,
+        "games": 180,
+        "ended": "2026-12-09T15:28:10.3974025+08:00"
+      }
+    ]
+  },
+  "target_columns": [
+    "source",
+    "policy_valid",
+    "value_source",
+    "value_target",
+    "terminal_outcome",
+    "simulations",
+    "candidates",
+    "coverage",
+    "internal_exact",
+    "internal_singletons",
+    "guidance_seconds",
+    "guidance_tv",
+    "noise_tv"
+  ],
+  "expert_dataset_sha256": {
+    "dataset.npz": "ef9e5f874316cb36a6c2c7f05710f5a6bf7fc99243bfa7f174d86bbca0243b78",
+    "expert_positions.jsonl": "23b66f069f4a4421a5d34f478dc026185776a8ff7891a10481f5fbd51725a59a"
+  },
+  "training": {
+    "width": 64,
+    "blocks": 4,
+    "lr": 0.0001,
+    "l2": 0.0001,
+    "capacity": 10000,
+    "warmup": 2048,
+    "batch": 256,
+    "replay_ratio": 8,
+    "round_games": 20,
+    "formal_budget": 4000,
+    "seed": 7864,
+    "simulations": 128,
+    "inference_batch": 20,
+    "pilot": false,
+    "enhanced": true,
+    "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+  }
+}

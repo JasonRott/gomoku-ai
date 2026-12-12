@@ -1,0 +1,19 @@
+{
+  "variant": "S3",
+  "basis": "engineering_choice",
+  "checkpoint": "latest",
+  "sha256": "8e06518cc52d74393927cef6224ea177e64bdb2acd481e003be621b4d0ba8655",
+  "backend": "cuda-graph",
+  "s3_score": 0.525,
+  "s3_95": [
+    0.5,
+    0.5625
+  ],
+  "snapshot_positions": 18,
+  "additional_proofs": 1,
+  "proof_regressions": 0,
+  "unknown_work_ratio": 0.9984888763038223,
+  "safety_gate": true,
+  "verified_games": 44,
+  "seconds": 6482.154051902704
+}

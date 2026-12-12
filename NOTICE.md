@@ -1,0 +1,9 @@
+# Third-party and artifact notices
+
+Original implementation and original model assets in this release are provided under the [MIT License](LICENSE). The original experiment data in this release (generated games, metrics and derived figures) are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite JasonRott/gomoku-ai and the relevant phase and cohort when reusing results. This grant covers original contributions only. Published research papers are cited and are not redistributed.
+
+The weights are exported from project-created experiments. Enhanced DDQN was trained against project-built opponents and self-play. Enhanced AlphaZero used project-generated positions and targets from Enhanced DDQN and the project's pattern and tactical rules, then self-play. The final phase's historical and current opponents were project policies and models. The release includes model state dictionaries and metadata. The [model card](models/README.md) identifies individual checkpoints and limitations.
+
+The optional external Rapfi benchmark communicates with the engine through the public Gomocup/Piskvork text protocol. Rapfi is developed separately and is distributed upstream under GPLv3. This project includes its own protocol adapter and measured match results. Obtain the [official 250615 engine release](https://github.com/dotb1ue/rapfi/releases/tag/250615) separately if reproducing the external benchmark. Rapfi binaries, NNUE weights, configuration, third-party training data and source distributions are excluded from this repository and its release assets.
+
+Python dependencies are installed from their own distributions. Their licenses and copyright notices remain with those distributions. Key dependencies include PyTorch, NumPy, SciPy, NiceGUI and filelock. Consult the installed package metadata for exact versions and bundled notices.

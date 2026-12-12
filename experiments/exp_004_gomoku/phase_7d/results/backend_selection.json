@@ -1,0 +1,16 @@
+{
+  "selected": {
+    "backend": "cuda-graph",
+    "eligible": true,
+    "q_max": 0.0,
+    "visit_tv_max": 0.0,
+    "trace_matches": 20,
+    "checked": 20,
+    "fixed512_median": 0.45585850020870566,
+    "fixed512_p95": 0.4950437651481478,
+    "evaluations_per_second": 1096.8132434353734,
+    "timed_simulations_per_second": 1009.6381232965753,
+    "speedup": 3.2327509519332054
+  },
+  "failures": {}
+}

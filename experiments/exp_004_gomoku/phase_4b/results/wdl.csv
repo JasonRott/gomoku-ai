@@ -1,0 +1,55 @@
+opening,budget,time_limit,variant,opponent,W,D,L
+middle,1000000,0.5,Pattern Heuristic,Pattern MCTS,1,0,1
+middle,1000000,0.5,Pattern Heuristic,Random MCTS,2,0,0
+middle,1000000,0.5,Pattern Heuristic,Tactical MCTS,2,0,0
+middle,1000000,0.5,Pattern MCTS,Pattern Heuristic,1,0,1
+middle,1000000,0.5,Pattern MCTS,Random MCTS,2,0,0
+middle,1000000,0.5,Pattern MCTS,Tactical MCTS,2,0,0
+middle,1000000,0.5,Pattern MCTS,Tactical,1,0,1
+middle,1000000,0.5,Random MCTS,Pattern Heuristic,0,0,2
+middle,1000000,0.5,Random MCTS,Pattern MCTS,0,0,2
+middle,1000000,0.5,Random MCTS,Tactical MCTS,0,0,2
+middle,1000000,0.5,Random MCTS,Tactical,2,0,0
+middle,1000000,0.5,Tactical MCTS,Pattern Heuristic,0,0,2
+middle,1000000,0.5,Tactical MCTS,Pattern MCTS,0,0,2
+middle,1000000,0.5,Tactical MCTS,Random MCTS,2,0,0
+middle,1000000,0.5,Tactical MCTS,Tactical,0,0,2
+middle,1000000,0.5,Tactical,Pattern MCTS,1,0,1
+middle,1000000,0.5,Tactical,Random MCTS,0,0,2
+middle,1000000,0.5,Tactical,Tactical MCTS,2,0,0
+middle,1000000,2.0,Pattern MCTS,Random MCTS,1,0,1
+middle,1000000,2.0,Pattern MCTS,Tactical MCTS,1,0,1
+middle,1000000,2.0,Random MCTS,Pattern MCTS,1,0,1
+middle,1000000,2.0,Random MCTS,Tactical MCTS,1,0,1
+middle,1000000,2.0,Tactical MCTS,Pattern MCTS,1,0,1
+middle,1000000,2.0,Tactical MCTS,Random MCTS,1,0,1
+middle,1024,,Random MCTS,Tactical MCTS,1,0,1
+middle,1024,,Tactical MCTS,Random MCTS,1,0,1
+middle,256,,Pattern Heuristic,Pattern MCTS,2,0,0
+middle,256,,Pattern Heuristic,Random MCTS,2,0,0
+middle,256,,Pattern Heuristic,Tactical MCTS,2,0,0
+middle,256,,Pattern MCTS,Pattern Heuristic,0,0,2
+middle,256,,Pattern MCTS,Random MCTS,2,0,0
+middle,256,,Pattern MCTS,Tactical MCTS,2,0,0
+middle,256,,Pattern MCTS,Tactical,2,0,0
+middle,256,,Random MCTS,Pattern Heuristic,0,0,2
+middle,256,,Random MCTS,Pattern MCTS,0,0,2
+middle,256,,Random MCTS,Tactical MCTS,0,0,2
+middle,256,,Random MCTS,Tactical,0,0,2
+middle,256,,Tactical MCTS,Pattern Heuristic,0,0,2
+middle,256,,Tactical MCTS,Pattern MCTS,0,0,2
+middle,256,,Tactical MCTS,Random MCTS,2,0,0
+middle,256,,Tactical MCTS,Tactical,0,0,2
+middle,256,,Tactical,Pattern MCTS,0,0,2
+middle,256,,Tactical,Random MCTS,2,0,0
+middle,256,,Tactical,Tactical MCTS,2,0,0
+middle,64,,Pattern MCTS,Random MCTS,2,0,0
+middle,64,,Pattern MCTS,Tactical MCTS,2,0,0
+middle,64,,Random MCTS,Pattern MCTS,0,0,2
+middle,64,,Random MCTS,Tactical MCTS,1,0,1
+middle,64,,Tactical MCTS,Pattern MCTS,0,0,2
+middle,64,,Tactical MCTS,Random MCTS,1,0,1
+quiet,256,,Pattern MCTS,Tactical MCTS,1,0,1
+quiet,256,,Random MCTS,Tactical MCTS,1,0,1
+quiet,256,,Tactical MCTS,Pattern MCTS,1,0,1
+quiet,256,,Tactical MCTS,Random MCTS,1,0,1

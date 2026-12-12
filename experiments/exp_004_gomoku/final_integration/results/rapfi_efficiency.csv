@@ -1,0 +1,9 @@
+cohort,strategy,moves,mean_ms,median_ms,median_nodes,median_simulations,median_depth,median_neural_evals,max_overrun_ms,direct,fallback,stops
+Rapfi/0.1,rapfi,45,89.95063996149435,89.79609981179237,,,0.0,0.0,146.73259910196066,0,0,"{""deadline"":11,""search-returned"":34}"
+Rapfi/0.1,latest-tactical,15,2.78971338023742,3.046799451112747,,0.0,0.0,1.0,0,3,0,"{""native"":12,""unique_defense"":1,""multiple_threats"":1,""immediate_win"":1}"
+Rapfi/0.1,t31701-p0,15,81.64086677134037,101.66050028055906,,60.0,3.0,60.0,2.527000010013575,3,0,"{""deadline"":12,""unique_defense"":1,""multiple_threats"":1,""immediate_win"":1}"
+Rapfi/0.1,latest-p0,15,81.62259999662638,101.25999990850687,,60.0,3.0,60.0,2.730699814856047,3,0,"{""deadline"":12,""unique_defense"":1,""multiple_threats"":1,""immediate_win"":1}"
+Rapfi/1,rapfi,45,336.84523322929937,55.77030032873154,,,0.0,0.0,141.4681999012828,0,0,"{""deadline"":7,""search-returned"":38}"
+Rapfi/1,latest-tactical,15,2.401600033044815,3.0025001615285873,,0.0,0.0,1.0,0,3,0,"{""native"":12,""unique_defense"":1,""multiple_threats"":1,""immediate_win"":1}"
+Rapfi/1,t31701-p0,15,802.0506400614977,1002.1986998617649,,604.0,5.0,561.0,3.285100683569908,3,0,"{""deadline"":12,""unique_defense"":1,""multiple_threats"":1,""immediate_win"":1}"
+Rapfi/1,latest-p0,15,802.0629600311319,1001.936299726367,,603.0,4.0,538.0,3.582899458706379,3,0,"{""deadline"":12,""unique_defense"":1,""multiple_threats"":1,""immediate_win"":1}"

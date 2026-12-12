@@ -1,0 +1,48 @@
+{
+  "jobs": [
+    [
+      "latest-p0",
+      "t31701-p0",
+      712000
+    ],
+    [
+      "t31701-p0",
+      "latest-p0",
+      712000
+    ],
+    [
+      "t31701-pv",
+      "latest-tactical",
+      712100
+    ],
+    [
+      "latest-tactical",
+      "t31701-pv",
+      712100
+    ],
+    [
+      "ab",
+      "ddqn-enhanced",
+      712200
+    ],
+    [
+      "ddqn-enhanced",
+      "ab",
+      712200
+    ],
+    [
+      "rapfi",
+      "latest-p0",
+      712300
+    ],
+    [
+      "latest-p0",
+      "rapfi",
+      712300
+    ]
+  ],
+  "cohort": "pilot",
+  "plies": 0,
+  "k": 2,
+  "prefix_only": false
+}

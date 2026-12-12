@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "rules": "freestyle-15-current-player-v1",
+  "kind": "az",
+  "config": {
+    "width": 64,
+    "blocks": 4,
+    "lr": 0.0001,
+    "l2": 0.0001,
+    "capacity": 10000,
+    "warmup": 2048,
+    "batch": 256,
+    "replay_ratio": 8,
+    "round_games": 20,
+    "formal_budget": 1000,
+    "seed": 5506,
+    "simulations": 128,
+    "inference_batch": 20,
+    "pilot": true
+  },
+  "stats": {
+    "games": 100,
+    "transitions": 3686,
+    "updates": 51,
+    "version": 3,
+    "update_credit": 48,
+    "eligible": 1638,
+    "evictions": 0,
+    "selfplay_seconds": 272.87752659991384,
+    "update_seconds": 2.3144416008144617,
+    "active_seconds": 279.1216507004574
+  },
+  "torch": "2.13.0+cu130",
+  "cuda": "13.0",
+  "architecture": "az_global_context_v1",
+  "training_mode": "az_context_v1",
+  "initialization_seed": 5504,
+  "checkpoint_save_seconds": 2.28,
+  "nonempty_holdout_d4_classes": 16,
+  "checkpoint_sha256": {
+    "latest.model.pt": "ef2cd431094d716410e5af95ce86e289556c43bb6e57f662caf7e63b668a498d",
+    "latest.resume.pt": "8b8a184543c074e94225c381ef765a6354381ff8c6cc022c2517f8912a83c01d"
+  },
+  "checkpoints": [
+    {
+      "name": "transition_0",
+      "transition_0.model.pt": "eb2ff6edfe00755f6742ec8c9990ae2b86282b4fcbb99978b4da0400690be852",
+      "transition_0.resume.pt": "19dcce5ceb168d3627edf37ea73dd1e319691c42c2904ae7f8ec98bd10ab4e3a"
+    },
+    {
+      "name": "transition_1424",
+      "transition_1424.model.pt": "bf5a6e4c7420099499e12704c6c6e0861679c7356b7e4066fdffbcc196a45fdd",
+      "transition_1424.resume.pt": "ff3db6bc746cffb57ad7f1ae8225b2a39890fd8c5f128ad44bf4eb973de064a0"
+    },
+    {
+      "name": "transition_2214",
+      "transition_2214.model.pt": "8e649da01f1c62fa0e5554632b61b4a0c888a9f568631cef4129e7e42888defb",
+      "transition_2214.resume.pt": "322231bd2f5f87da2e17fe906c0ebc7d076d10ce01ae0701f4fd93f3cf8624c1"
+    },
+    {
+      "name": "transition_3065",
+      "transition_3065.model.pt": "8f3c4416adec615b87e2bf1071c96ce36892c654102332a95dfe8cef8bda2ea4",
+      "transition_3065.resume.pt": "7f42e1d39ea6ac19210749e010247e6961ffb7f3a1b718d4ee94827e9ffa37e1"
+    },
+    {
+      "name": "transition_3686",
+      "transition_3686.model.pt": "6e437322b8b76625014894d7c5f420271da9fde4577b58b4e45ebc30fdc26668",
+      "transition_3686.resume.pt": "6aaeb6603a1ed2c74ca7a9f8addddd04322d353bfb4bf1df29f0376a96da3d55"
+    },
+    {
+      "name": "transition_704",
+      "transition_704.model.pt": "663c59d5f81e23568615972096e672942a4cdb31fdfb6bfce25c6dd455065c1e",
+      "transition_704.resume.pt": "bc95e70a14ced6cf861980f6330b9a5be4de80160ddc4075b9a65e66876b89dc"
+    }
+  ]
+}

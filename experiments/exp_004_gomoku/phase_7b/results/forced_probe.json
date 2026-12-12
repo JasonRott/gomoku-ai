@@ -1,0 +1,21 @@
+{
+  "prefix": [
+    30,
+    0,
+    31,
+    1,
+    32,
+    2,
+    45,
+    3
+  ],
+  "forced_action": 4,
+  "forced_simulations": 0,
+  "opponent_node_simulations": 128,
+  "projected_reply": 34,
+  "hit": true,
+  "unexplored_reply": 7,
+  "unexplored_hit": false,
+  "charged_seconds": 0.21777729969471693,
+  "neural_evals": 129
+}

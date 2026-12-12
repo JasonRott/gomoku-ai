@@ -1,0 +1,116 @@
+{
+  "status": {
+    "phase": "complete",
+    "active_seconds": 28876.500194299966,
+    "limit_seconds": 28800.0,
+    "games": 6420,
+    "transitions": 120824,
+    "updates": 28956,
+    "version": 308,
+    "games_hour": 800.3740011596751,
+    "transitions_hour": 15062.988834286072,
+    "updates_hour": 3609.9111491556937,
+    "detail": ""
+  },
+  "launcher_exit": {
+    "ended": "2026-12-11T05:32:08.4346709+08:00",
+    "exit_code": 0,
+    "conda_exit_code": 0,
+    "launcher_pid": 7588
+  },
+  "checkpoint": {
+    "games": 6420,
+    "transitions": 120824,
+    "updates": 28956,
+    "version": 308,
+    "active_seconds": 28864.234827400185,
+    "credit": 0,
+    "rounds": 321,
+    "last_recovery": 28763.470224499702,
+    "last_archive": 27833.37390370015
+  },
+  "stages": {
+    "A": {
+      "rounds": 170,
+      "updates": 13901,
+      "games": 3400,
+      "transitions": 60605,
+      "simulations": 18461824,
+      "selfplay_seconds": 13794.53682290297,
+      "optimizer_seconds": 542.4169733952731,
+      "selfplay_cpu_seconds": 7863.669036743231,
+      "selfplay_gpu_seconds": 4541.184832372703,
+      "inference_transfer_seconds": 1389.6829537870362,
+      "policy_evidence_fraction": 0.4762148337595908,
+      "families": {
+        "Empty": 1377,
+        "Concentrated": 1013,
+        "Distributed": 1010
+      },
+      "outcomes": {
+        "-1": 1391,
+        "1": 2009
+      },
+      "policy_sources": {
+        "no_evidence": 15454,
+        "external_td": 12891,
+        "search_evidence": 19944,
+        "unique_defense": 5517,
+        "multiple_threats": 3399,
+        "immediate_win": 3400
+      }
+    },
+    "B": {
+      "rounds": 151,
+      "updates": 15055,
+      "games": 3020,
+      "transitions": 60219,
+      "simulations": 18719488,
+      "selfplay_seconds": 13313.826165596023,
+      "optimizer_seconds": 583.0477657038718,
+      "selfplay_cpu_seconds": 7826.244183660485,
+      "selfplay_gpu_seconds": 4195.7654188741,
+      "inference_transfer_seconds": 1291.8165630614385,
+      "policy_evidence_fraction": 0.4251316029824474,
+      "families": {
+        "Distributed": 457,
+        "Concentrated": 458,
+        "Empty": 2105
+      },
+      "outcomes": {
+        "1": 1787,
+        "-1": 1233
+      },
+      "policy_sources": {
+        "no_evidence": 18403,
+        "search_evidence": 17433,
+        "multiple_threats": 3019,
+        "immediate_win": 3020,
+        "unique_defense": 5148,
+        "external_td": 13196
+      }
+    }
+  },
+  "unique_games": 6420,
+  "canonical_state_ratio": 0.8682132688869761,
+  "independent_tactics": {
+    "block": 10665,
+    "multiple": 6418,
+    "win": 6420
+  },
+  "preferred_opponents": {
+    "frozen": 1281,
+    "az": 672,
+    "current": 3206,
+    "historical": 987,
+    "pattern": 128,
+    "alphabeta": 146
+  },
+  "peak_gpu_bytes": 272871424,
+  "checkpoint_manifests_verified": 18,
+  "source_sha256": {
+    "games.jsonl": "3f7af2d3a0ca1356ced15f3b0e21f4ea7a24d7ff45188c6bec6f9b9cdf488697",
+    "training.jsonl": "cfccf6b56fcd5ed9edd609b40842f90c5356441e0bf2016042bde9b435ccf796",
+    "config.json": "f80700d328a4f33a25157cdf2cf25728bcf536b895a6272695123265a0a64f94"
+  }
+}

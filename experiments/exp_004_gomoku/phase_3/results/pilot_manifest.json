@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "schema": 1,
+    "rules": "freestyle-15-current-player-v1",
+    "kind": "ddqn",
+    "config": {
+      "width": 64,
+      "blocks": 4,
+      "lr": 0.0001,
+      "batch": 16,
+      "capacity": 2048,
+      "warmup": 16,
+      "target_every": 4,
+      "update_every": 4,
+      "epsilon_steps": 500000,
+      "simulations": 64,
+      "round_games": 20,
+      "round_updates": 100,
+      "temperature_plies": 20,
+      "l2": 0.0001,
+      "seed": 404
+    },
+    "stats": {
+      "games": 100,
+      "transitions": 10579,
+      "updates": 2641,
+      "wall_seconds": 21.262993200682104,
+      "round_games": 0,
+      "pending_updates": 0,
+      "loss": 0.003839560610815949
+    },
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0"
+  },
+  "sha256": {
+    "latest.model.pt": "6f5bd6e18c59a60181fbfe8d311e4a971937d3b5c7498960c9f7de2b6b8910ff",
+    "latest.resume.pt": "bf4eede960c5bbcebccff01dcaae0bfd97bf294a2549989d3f0c1a884e585547"
+  }
+}

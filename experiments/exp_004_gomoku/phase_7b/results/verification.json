@@ -1,0 +1,12 @@
+{
+  "games": 592,
+  "distinct_games": 490,
+  "decisions": 13357,
+  "fixed": 4743,
+  "scaling": 497,
+  "cohorts": {
+    "screen": 136,
+    "holdout": 408,
+    "budget": 48
+  }
+}

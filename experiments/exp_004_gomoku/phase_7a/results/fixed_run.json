@@ -1,0 +1,29 @@
+{
+  "shortlist": [
+    "DDQN-P0",
+    "DDQN-PVQ"
+  ],
+  "temperature_variants": [
+    "DDQN-P0",
+    "DDQN-PVQ"
+  ],
+  "seconds": 11.47297800052911,
+  "screening_scores": {
+    "DDQN-P": [
+      60,
+      -825.3428571428572
+    ],
+    "DDQN-PV": [
+      57,
+      -899.1619047619048
+    ],
+    "DDQN-P0": [
+      91,
+      -759.6
+    ],
+    "DDQN-PVQ": [
+      66,
+      -723.9904761904762
+    ]
+  }
+}

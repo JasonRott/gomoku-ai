@@ -1,0 +1,19 @@
+policy,case,expected,chosen,correct
+Random,win,4,185,0
+Random,block,4,185,0
+Tactical,win,4,4,1
+Tactical,block,4,4,1
+Pattern Heuristic,win,4,4,1
+Pattern Heuristic,block,4,4,1
+Alpha-Beta,win,4,4,1
+Alpha-Beta,block,4,4,1
+DDQN,win,4,46,0
+DDQN,block,4,16,0
+UCT MCTS,win,4,185,0
+UCT MCTS,block,4,196,0
+Neural Policy,win,4,5,0
+Neural Policy,block,4,19,0
+Neural Alpha-Beta,win,4,4,1
+Neural Alpha-Beta,block,4,4,1
+AlphaZero-style,win,4,61,0
+AlphaZero-style,block,4,19,0

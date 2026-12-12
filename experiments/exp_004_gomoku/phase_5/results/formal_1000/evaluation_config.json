@@ -1,0 +1,2779 @@
+{
+  "checkpoints": {
+    "0": {
+      "stem": "transition_0",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 1000,
+          "seed": 5506,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false
+        },
+        "stats": {
+          "games": 0,
+          "transitions": 0,
+          "updates": 0,
+          "version": 0,
+          "update_credit": 0,
+          "eligible": 0,
+          "evictions": 0,
+          "selfplay_seconds": 0.0,
+          "update_seconds": 0.0,
+          "active_seconds": 0.0
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "az_global_context_v1"
+      },
+      "sha256": {
+        "transition_0.model.pt": "b40eef52e2280e4743ea86ef85f3e0291fc754ec30325a3764dff6f22ef587ca",
+        "transition_0.resume.pt": "b17bd90fb91ea066fe6d4c0706c2990afb8bbd610a98e661d71548135507dbbc"
+      }
+    },
+    "100": {
+      "stem": "transition_3686",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 1000,
+          "seed": 5506,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false
+        },
+        "stats": {
+          "games": 100,
+          "transitions": 3686,
+          "updates": 51,
+          "version": 3,
+          "update_credit": 48,
+          "eligible": 1638,
+          "evictions": 0,
+          "selfplay_seconds": 271.22219599969685,
+          "update_seconds": 1.6006718017160892,
+          "active_seconds": 276.6335922004655
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "az_global_context_v1"
+      },
+      "sha256": {
+        "transition_3686.model.pt": "0685fa8b152f4efe0181ededfb5dda7303ecb5ffa916c4e8135f035e54a0bff6",
+        "transition_3686.resume.pt": "bcaab44b9c6cf529d784150b9c46620b9976059c58e76b3e1ea98dd11057da8b"
+      }
+    },
+    "300": {
+      "stem": "transition_9583",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 1000,
+          "seed": 5506,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false
+        },
+        "stats": {
+          "games": 300,
+          "transitions": 9583,
+          "updates": 235,
+          "version": 13,
+          "update_credit": 120,
+          "eligible": 7535,
+          "evictions": 0,
+          "selfplay_seconds": 699.8216401999816,
+          "update_seconds": 5.73555170185864,
+          "active_seconds": 719.7135064005852
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "az_global_context_v1"
+      },
+      "sha256": {
+        "transition_9583.model.pt": "dd9717f6142628394afac45a10980933fa4cc6bc2aa1faa9be7ae067085305c0",
+        "transition_9583.resume.pt": "d823e3b00ad1bde70583603246008dc48602d9845774dd1bbfe92d1be72dcdfe"
+      }
+    },
+    "600": {
+      "stem": "transition_20795",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 1000,
+          "seed": 5506,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false
+        },
+        "stats": {
+          "games": 600,
+          "transitions": 20795,
+          "updates": 585,
+          "version": 28,
+          "update_credit": 216,
+          "eligible": 18747,
+          "evictions": 10795,
+          "selfplay_seconds": 1175.111359900795,
+          "update_seconds": 12.557318200357258,
+          "active_seconds": 1204.1517101014033
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "az_global_context_v1"
+      },
+      "sha256": {
+        "transition_20795.model.pt": "43e4b22f67228379fec2d336e38c12ac90d51c1872f843b7b2c404843fc9b216",
+        "transition_20795.resume.pt": "ed80d0774a349615d1fc459f44ec2fbb20db0b81ac4c62491e1b23e16532dfba"
+      }
+    },
+    "1000": {
+      "stem": "transition_33190",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 1000,
+          "seed": 5506,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false
+        },
+        "stats": {
+          "games": 1000,
+          "transitions": 33190,
+          "updates": 973,
+          "version": 48,
+          "update_credit": 48,
+          "eligible": 31142,
+          "evictions": 23190,
+          "selfplay_seconds": 1623.9240686977282,
+          "update_seconds": 19.564901700243354,
+          "active_seconds": 1660.1109741004184
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "az_global_context_v1"
+      },
+      "sha256": {
+        "transition_33190.model.pt": "11aeede94aabd1641552140e2265e7be0c9a851f695b7fd134754d46e998b704",
+        "transition_33190.resume.pt": "c007194ac7361d7d2f8474ba7ba48d663050448771cc21d3c7ba65a00e0022a4"
+      }
+    }
+  },
+  "case_seed": 7604,
+  "definitions": {
+    "quiet": [
+      112,
+      113,
+      128,
+      96,
+      127,
+      111
+    ],
+    "middle": [
+      112,
+      113,
+      128,
+      96,
+      127,
+      111,
+      143,
+      97,
+      125,
+      141
+    ],
+    "direct_win": [
+      110,
+      125,
+      111,
+      126,
+      112,
+      127,
+      113,
+      144
+    ],
+    "empty": [],
+    "edge_opening": [
+      0,
+      16
+    ],
+    "unique_block": [
+      109,
+      110,
+      0,
+      111,
+      30,
+      112,
+      64,
+      113
+    ],
+    "late": [
+      56,
+      198,
+      74,
+      1,
+      170,
+      45,
+      195,
+      13,
+      223,
+      102,
+      21,
+      47,
+      126,
+      181,
+      180,
+      156,
+      176,
+      22,
+      79,
+      133,
+      215,
+      76,
+      139,
+      189,
+      116,
+      123,
+      161,
+      5,
+      66,
+      127,
+      192,
+      187,
+      205,
+      164,
+      194,
+      117,
+      46,
+      214,
+      151,
+      152,
+      2,
+      218,
+      211,
+      131,
+      64,
+      121,
+      147,
+      96,
+      14,
+      113,
+      31,
+      16,
+      163,
+      88,
+      159,
+      38,
+      134,
+      138,
+      182,
+      98,
+      70,
+      136,
+      110,
+      158,
+      199,
+      11,
+      81,
+      216,
+      114,
+      42,
+      72,
+      92,
+      50,
+      171,
+      4,
+      90,
+      101,
+      9,
+      207,
+      142,
+      137,
+      150,
+      172,
+      202,
+      8,
+      210,
+      54,
+      69,
+      25,
+      224,
+      19,
+      220,
+      41,
+      125,
+      23,
+      183,
+      106,
+      3,
+      178,
+      140,
+      33,
+      208,
+      43,
+      200,
+      135,
+      53,
+      155,
+      204,
+      128,
+      59,
+      60,
+      144,
+      77,
+      196,
+      0,
+      55,
+      27,
+      107,
+      15,
+      111,
+      37,
+      105,
+      95,
+      146,
+      184,
+      162,
+      174,
+      20,
+      197,
+      165,
+      143,
+      115,
+      52,
+      179,
+      201,
+      30,
+      221,
+      193,
+      35,
+      119,
+      186,
+      109,
+      188,
+      73,
+      99,
+      28,
+      203,
+      65,
+      141,
+      169,
+      209,
+      167,
+      103,
+      63,
+      85,
+      51,
+      122,
+      100,
+      108,
+      34
+    ],
+    "white_diagonal_gap_win": [
+      14,
+      32,
+      210,
+      48,
+      193,
+      80,
+      121,
+      96,
+      154
+    ],
+    "white_boundary_vertical_block": [
+      13,
+      210,
+      28,
+      121,
+      43,
+      154,
+      58
+    ],
+    "black_antidiagonal_win_vs_threat": [
+      42,
+      180,
+      56,
+      181,
+      70,
+      182,
+      84,
+      183
+    ],
+    "white_horizontal_gap_block": [
+      125,
+      210,
+      126,
+      184,
+      128,
+      154,
+      129
+    ],
+    "black_multiple_threats": [
+      16,
+      79,
+      57,
+      80,
+      120,
+      81,
+      224,
+      82
+    ],
+    "white_wins_despite_boundary_threat": [
+      0,
+      70,
+      15,
+      84,
+      30,
+      112,
+      45,
+      126,
+      208
+    ],
+    "white_two_opponent_wins": [
+      3,
+      211,
+      4,
+      167,
+      5,
+      148,
+      6,
+      110,
+      192
+    ],
+    "quiet_black_allows_fork": [
+      0,
+      111,
+      34,
+      112,
+      62,
+      113,
+      160,
+      183
+    ],
+    "quiet_white_allows_fork": [
+      111,
+      0,
+      112,
+      34,
+      113,
+      62,
+      183,
+      160,
+      222
+    ],
+    "quiet_black_creates_fork": [
+      111,
+      0,
+      112,
+      34,
+      113,
+      62,
+      183,
+      160
+    ],
+    "new_black_horizontal_edge_win": [
+      0,
+      45,
+      26,
+      23,
+      151,
+      15,
+      24,
+      180,
+      1,
+      164,
+      19,
+      67,
+      22,
+      44,
+      3,
+      141,
+      104,
+      43,
+      146,
+      30,
+      49,
+      80,
+      215,
+      7,
+      2,
+      134
+    ],
+    "new_white_vertical_gap_win": [
+      182,
+      106,
+      130,
+      118,
+      163,
+      138,
+      17,
+      134,
+      166,
+      39,
+      141,
+      89,
+      186,
+      74,
+      20,
+      173,
+      168,
+      202,
+      32,
+      204,
+      10,
+      70,
+      36,
+      119,
+      180,
+      33,
+      128
+    ],
+    "new_black_diagonal_gap_win": [
+      144,
+      28,
+      192,
+      114,
+      139,
+      29,
+      214,
+      140,
+      49,
+      7,
+      160,
+      92,
+      152,
+      104,
+      88,
+      79,
+      149,
+      96,
+      86,
+      206,
+      208,
+      177,
+      72,
+      38,
+      55,
+      127
+    ],
+    "new_white_antidiagonal_edge_win": [
+      62,
+      102,
+      3,
+      31,
+      164,
+      181,
+      90,
+      224,
+      220,
+      212,
+      38,
+      56,
+      64,
+      22,
+      50,
+      20,
+      126,
+      131,
+      103,
+      67,
+      23,
+      28,
+      149,
+      14,
+      77,
+      42,
+      9
+    ],
+    "new_white_horizontal_gap_block": [
+      133,
+      203,
+      28,
+      217,
+      157,
+      137,
+      116,
+      190,
+      154,
+      174,
+      136,
+      163,
+      144,
+      179,
+      155,
+      35,
+      18,
+      89,
+      195,
+      147,
+      134,
+      173,
+      115,
+      91,
+      158,
+      20,
+      103
+    ],
+    "new_black_vertical_edge_block": [
+      128,
+      208,
+      93,
+      15,
+      81,
+      34,
+      220,
+      27,
+      166,
+      181,
+      205,
+      97,
+      9,
+      213,
+      154,
+      0,
+      109,
+      14,
+      194,
+      112,
+      118,
+      99,
+      96,
+      45,
+      214,
+      30
+    ],
+    "new_white_diagonal_gap_block": [
+      161,
+      86,
+      129,
+      146,
+      218,
+      184,
+      119,
+      101,
+      124,
+      83,
+      95,
+      36,
+      96,
+      27,
+      128,
+      152,
+      112,
+      79,
+      64,
+      212,
+      115,
+      141,
+      165,
+      97,
+      195,
+      179,
+      157
+    ],
+    "new_black_antidiagonal_gap_block": [
+      166,
+      47,
+      119,
+      207,
+      86,
+      44,
+      35,
+      167,
+      85,
+      210,
+      204,
+      69,
+      174,
+      168,
+      121,
+      81,
+      215,
+      196,
+      131,
+      154,
+      171,
+      50,
+      188,
+      122,
+      109,
+      184
+    ],
+    "new_black_multi_horizontal": [
+      42,
+      141,
+      52,
+      200,
+      80,
+      196,
+      212,
+      34,
+      69,
+      159,
+      147,
+      201,
+      20,
+      202,
+      62,
+      79,
+      38,
+      41,
+      103,
+      148,
+      71,
+      111,
+      157,
+      177,
+      128,
+      199
+    ],
+    "new_white_multi_antidiagonal": [
+      197,
+      22,
+      107,
+      123,
+      48,
+      211,
+      120,
+      192,
+      55,
+      47,
+      9,
+      100,
+      224,
+      182,
+      147,
+      33,
+      86,
+      217,
+      52,
+      209,
+      97,
+      135,
+      83,
+      189,
+      69,
+      105,
+      213
+    ],
+    "new_distributed_black": [
+      173,
+      203,
+      192,
+      107,
+      193,
+      66,
+      157,
+      57,
+      123,
+      133,
+      69,
+      35,
+      93,
+      51,
+      75,
+      195,
+      223,
+      32,
+      27,
+      13,
+      46,
+      8,
+      78,
+      91,
+      76,
+      153
+    ],
+    "new_distributed_white": [
+      121,
+      187,
+      106,
+      177,
+      165,
+      100,
+      44,
+      41,
+      99,
+      127,
+      129,
+      222,
+      57,
+      198,
+      90,
+      203,
+      144,
+      25,
+      16,
+      78,
+      126,
+      21,
+      217,
+      40,
+      199,
+      92,
+      150
+    ]
+  },
+  "openings": {
+    "quiet_core": [
+      112,
+      113,
+      128,
+      96,
+      127,
+      111
+    ],
+    "corner_edge": [
+      0,
+      16
+    ],
+    "distributed": [
+      173,
+      203,
+      192,
+      107,
+      193,
+      66,
+      157,
+      57,
+      123,
+      133,
+      69,
+      35,
+      93,
+      51,
+      75,
+      195,
+      223,
+      32,
+      27,
+      13,
+      46,
+      8,
+      78,
+      91,
+      76,
+      153
+    ]
+  },
+  "labels": {
+    "quiet": [
+      [],
+      []
+    ],
+    "middle": [
+      [],
+      []
+    ],
+    "direct_win": [
+      [
+        109,
+        114
+      ],
+      []
+    ],
+    "empty": [
+      [],
+      []
+    ],
+    "edge_opening": [
+      [],
+      []
+    ],
+    "unique_block": [
+      [],
+      [
+        114
+      ]
+    ],
+    "late": [
+      [],
+      []
+    ],
+    "white_diagonal_gap_win": [
+      [
+        64
+      ],
+      []
+    ],
+    "white_boundary_vertical_block": [
+      [],
+      [
+        73
+      ]
+    ],
+    "black_antidiagonal_win_vs_threat": [
+      [
+        28,
+        98
+      ],
+      [
+        184
+      ]
+    ],
+    "white_horizontal_gap_block": [
+      [],
+      [
+        127
+      ]
+    ],
+    "black_multiple_threats": [
+      [],
+      [
+        78,
+        83
+      ]
+    ],
+    "white_wins_despite_boundary_threat": [
+      [
+        98
+      ],
+      [
+        60
+      ]
+    ],
+    "white_two_opponent_wins": [
+      [],
+      [
+        2,
+        7
+      ]
+    ],
+    "quiet_black_allows_fork": [
+      [],
+      []
+    ],
+    "quiet_white_allows_fork": [
+      [],
+      []
+    ],
+    "quiet_black_creates_fork": [
+      [],
+      []
+    ],
+    "new_black_horizontal_edge_win": [
+      [
+        4
+      ],
+      []
+    ],
+    "new_white_vertical_gap_win": [
+      [
+        104
+      ],
+      []
+    ],
+    "new_black_diagonal_gap_win": [
+      [
+        176
+      ],
+      []
+    ],
+    "new_white_antidiagonal_edge_win": [
+      [
+        70
+      ],
+      []
+    ],
+    "new_white_horizontal_gap_block": [
+      [],
+      [
+        156
+      ]
+    ],
+    "new_black_vertical_edge_block": [
+      [],
+      [
+        60
+      ]
+    ],
+    "new_white_diagonal_gap_block": [
+      [],
+      [
+        80
+      ]
+    ],
+    "new_black_antidiagonal_gap_block": [
+      [],
+      [
+        182
+      ]
+    ],
+    "new_black_multi_horizontal": [
+      [],
+      [
+        198,
+        203
+      ]
+    ],
+    "new_white_multi_antidiagonal": [
+      [],
+      [
+        41,
+        111
+      ]
+    ],
+    "new_distributed_black": [
+      [],
+      []
+    ],
+    "new_distributed_white": [
+      [],
+      []
+    ]
+  },
+  "schedules": [
+    [
+      [
+        "external",
+        0,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Random",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Random",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Tactical",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Tactical",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Tactical",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Tactical",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Tactical",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Tactical",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ]
+    ],
+    [
+      [
+        "external",
+        100,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Random",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Random",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Tactical",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Tactical",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Tactical",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Tactical",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Tactical",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Tactical",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        100,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ]
+    ],
+    [
+      [
+        "external",
+        300,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Random",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Random",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Tactical",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Tactical",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Tactical",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Tactical",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Tactical",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Tactical",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        300,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ]
+    ],
+    [
+      [
+        "external",
+        600,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Random",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Random",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Tactical",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Tactical",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Tactical",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Tactical",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Tactical",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Tactical",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        600,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ]
+    ],
+    [
+      [
+        "external",
+        1000,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Random",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Random",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Tactical",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Tactical",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Tactical",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Tactical",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Tactical",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Tactical",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "external",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ]
+    ],
+    [
+      [
+        "direct",
+        1000,
+        "AZ-0",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-0",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-0",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-0",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-0",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-0",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-100",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-100",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-100",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-100",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-100",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-100",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-300",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-300",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-300",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-300",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-300",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-300",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-600",
+        "quiet_core",
+        7610,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-600",
+        "quiet_core",
+        7610,
+        true,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-600",
+        "corner_edge",
+        7611,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-600",
+        "corner_edge",
+        7611,
+        true,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-600",
+        "distributed",
+        7612,
+        false,
+        "search"
+      ],
+      [
+        "direct",
+        1000,
+        "AZ-600",
+        "distributed",
+        7612,
+        true,
+        "search"
+      ]
+    ],
+    [
+      [
+        "raw",
+        1000,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "raw"
+      ],
+      [
+        "raw",
+        1000,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "raw"
+      ],
+      [
+        "raw",
+        1000,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "raw"
+      ],
+      [
+        "raw",
+        1000,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "raw"
+      ],
+      [
+        "raw",
+        1000,
+        "Random",
+        "distributed",
+        7612,
+        false,
+        "raw"
+      ],
+      [
+        "raw",
+        1000,
+        "Random",
+        "distributed",
+        7612,
+        true,
+        "raw"
+      ],
+      [
+        "raw",
+        1000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "raw"
+      ],
+      [
+        "raw",
+        1000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "raw"
+      ],
+      [
+        "raw",
+        1000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "raw"
+      ],
+      [
+        "raw",
+        1000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "raw"
+      ],
+      [
+        "raw",
+        1000,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        false,
+        "raw"
+      ],
+      [
+        "raw",
+        1000,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        true,
+        "raw"
+      ]
+    ]
+  ],
+  "holdout_openings": {
+    "quiet_core": [
+      112,
+      113,
+      128,
+      96,
+      127,
+      111
+    ],
+    "corner_edge": [
+      0,
+      16
+    ],
+    "distributed": [
+      173,
+      203,
+      192,
+      107,
+      193,
+      66,
+      157,
+      57,
+      123,
+      133,
+      69,
+      35,
+      93,
+      51,
+      75,
+      195,
+      223,
+      32,
+      27,
+      13,
+      46,
+      8,
+      78,
+      91,
+      76,
+      153
+    ],
+    "holdout_middle": [
+      56,
+      198,
+      74,
+      1,
+      170,
+      45,
+      195,
+      13,
+      223,
+      102,
+      21,
+      47,
+      126,
+      181,
+      180,
+      156,
+      176,
+      22,
+      79,
+      133,
+      215,
+      76,
+      139,
+      189,
+      116,
+      123,
+      161,
+      5,
+      66,
+      127,
+      192,
+      187,
+      205,
+      164,
+      194,
+      117,
+      46,
+      214,
+      151,
+      152,
+      2,
+      218,
+      211,
+      131,
+      64,
+      121,
+      147,
+      96,
+      14,
+      113
+    ],
+    "holdout_late": [
+      56,
+      198,
+      74,
+      1,
+      170,
+      45,
+      195,
+      13,
+      223,
+      102,
+      21,
+      47,
+      126,
+      181,
+      180,
+      156,
+      176,
+      22,
+      79,
+      133,
+      215,
+      76,
+      139,
+      189,
+      116,
+      123,
+      161,
+      5,
+      66,
+      127,
+      192,
+      187,
+      205,
+      164,
+      194,
+      117,
+      46,
+      214,
+      151,
+      152,
+      2,
+      218,
+      211,
+      131,
+      64,
+      121,
+      147,
+      96,
+      14,
+      113,
+      31,
+      16,
+      163,
+      88,
+      159,
+      38,
+      134,
+      138,
+      182,
+      98,
+      70,
+      136,
+      110,
+      158,
+      199,
+      11,
+      81,
+      216,
+      114,
+      42,
+      72,
+      92,
+      50,
+      171,
+      4,
+      90,
+      101,
+      9,
+      207,
+      142,
+      137,
+      150,
+      172,
+      202,
+      8,
+      210,
+      54,
+      69,
+      25,
+      224,
+      19,
+      220,
+      41,
+      125,
+      23,
+      183,
+      106,
+      3,
+      178,
+      140,
+      33,
+      208,
+      43,
+      200,
+      135,
+      53,
+      155,
+      204,
+      128,
+      59,
+      60,
+      144,
+      77,
+      196,
+      0,
+      55,
+      27,
+      107,
+      15,
+      111,
+      37,
+      105,
+      95,
+      146,
+      184,
+      162,
+      174,
+      20,
+      197,
+      165,
+      143,
+      115,
+      52,
+      179,
+      201,
+      30,
+      221,
+      193,
+      35,
+      119,
+      186,
+      109,
+      188,
+      73,
+      99,
+      28,
+      203,
+      65,
+      141,
+      169,
+      209,
+      167,
+      103,
+      63,
+      85,
+      51,
+      122,
+      100,
+      108,
+      34
+    ]
+  },
+  "holdout_seeds": {
+    "quiet_core": 7610,
+    "corner_edge": 7611,
+    "distributed": 7612,
+    "holdout_middle": 7613,
+    "holdout_late": 7614
+  },
+  "noise": false,
+  "temperature": false,
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4070 SUPER"
+  }
+}

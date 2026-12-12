@@ -1,0 +1,2 @@
+{"games": 1, "transitions": 101, "updates": 4, "wall_seconds": 1.0619410993531346, "round_games": 0, "pending_updates": 0, "loss": 6.180596828460693, "transitions_per_second": 95.10885308189185, "gpu_peak_bytes": 33815552, "device": "cuda"}
+{"games": 2, "transitions": 200, "updates": 8, "wall_seconds": 2.1084329998120666, "round_games": 0, "pending_updates": 0, "loss": 6.186045527458191, "transitions_per_second": 94.60178330724224, "gpu_peak_bytes": 33815552, "device": "cuda"}

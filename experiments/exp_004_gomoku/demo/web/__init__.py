@@ -1,0 +1,1 @@
+"""Local Gomoku Web Demo."""

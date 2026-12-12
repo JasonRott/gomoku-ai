@@ -1,0 +1,160 @@
+{
+  "seed": 704231,
+  "models": {
+    "az": {
+      "file": "transition_26256.model.pt",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 2400,
+          "transitions": 26256,
+          "updates": 756,
+          "version": 109,
+          "update_credit": 128,
+          "eligible": 24208,
+          "evictions": 16256,
+          "selfplay_seconds": 1025.389425395988,
+          "update_seconds": 16.14844680018723,
+          "active_seconds": 1074.233215102926,
+          "simulations": 2449280
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_26256.model.pt": "e2f2982d905a1a2d8b244705f0a416c7c0aee377061142dfb3c5920daf306732",
+        "transition_26256.resume.pt": "39ce138284e5fcecf9254a68ab5012d3122e903b43fc6d5a4595be8db15a50c5"
+      }
+    },
+    "ddqn": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "ddqn",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "batch": 256,
+          "capacity": 200000,
+          "warmup": 5000,
+          "target_every": 1000,
+          "update_every": 4,
+          "epsilon_steps": 500000,
+          "simulations": 64,
+          "round_games": 20,
+          "round_updates": 100,
+          "temperature_plies": 20,
+          "l2": 0.0001,
+          "seed": 404,
+          "global_context": true,
+          "clip_target": true
+        },
+        "stats": {
+          "games": 49747,
+          "transitions": 1000004,
+          "updates": 248752,
+          "wall_seconds": 6956.415703100152,
+          "loss": 0.005752691067755222
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "global_context_v1",
+        "training_mode": "enhanced",
+        "features": {
+          "global_context": true,
+          "clip_target": true,
+          "opponents": true,
+          "curriculum": true,
+          "guidance": true,
+          "historical": true,
+          "temperature": 50.0
+        }
+      },
+      "sha256": {
+        "transition_1000000.model.pt": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27",
+        "transition_1000000.resume.pt": "f5b87a888aab7cfb7dbcfce2b763abf60437fac728f94a1f0714f5e3d0319074"
+      }
+    },
+    "device": "NVIDIA GeForce RTX 4070 SUPER",
+    "driver_cuda": "13.0",
+    "torch": "2.13.0+cu130"
+  },
+  "fixed_names": [
+    "forced3_01",
+    "forced3_02",
+    "forced3_03",
+    "forced3_04",
+    "forced3_05",
+    "forced3_06",
+    "forced3_07",
+    "forced3_08",
+    "forced5_01",
+    "forced5_02",
+    "forced5_03",
+    "forced5_04",
+    "forced5_05",
+    "forced5_06",
+    "forced5_07",
+    "forced5_08",
+    "defense_01",
+    "defense_02",
+    "defense_03",
+    "defense_04",
+    "defense_05",
+    "defense_06",
+    "defense_07",
+    "defense_08",
+    "double_three_01",
+    "double_three_02",
+    "double_three_03",
+    "double_three_04",
+    "four_three_01",
+    "four_three_02",
+    "four_three_03",
+    "four_three_04",
+    "composite_01",
+    "composite_03",
+    "composite_04",
+    "quiet_01",
+    "quiet_03",
+    "quiet_04",
+    "history_310/22",
+    "history_1113/22",
+    "history_1119/20"
+  ],
+  "budgets": [
+    128,
+    512,
+    1024,
+    2048
+  ],
+  "temperature": 0.2,
+  "cpuct": 1.5,
+  "radius": 2,
+  "noise": false,
+  "temperature_sampling": false,
+  "pattern_guidance": false
+}

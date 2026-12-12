@@ -1,0 +1,3310 @@
+{
+  "checkpoints": {
+    "100": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 100,
+          "transitions": 1048,
+          "updates": 0,
+          "version": 0,
+          "update_credit": 0,
+          "eligible": 0,
+          "evictions": 0,
+          "selfplay_seconds": 34.028726200573146,
+          "update_seconds": 1.0099261999130249e-05,
+          "active_seconds": 35.750468000769615,
+          "simulations": 95232
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_1048.model.pt": "1de760b09e744b2b9443b913cd044538c8713edf2f7b3f8f8e85935b77496ecb",
+        "transition_1048.resume.pt": "94cbd138b623150b42cb9ff531e6ba32a20f1babab1782477a9fa2cf043ab381"
+      }
+    },
+    "1200": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 1200,
+          "transitions": 11593,
+          "updates": 298,
+          "version": 49,
+          "update_credit": 72,
+          "eligible": 9545,
+          "evictions": 1593,
+          "selfplay_seconds": 454.6725069982931,
+          "update_seconds": 6.515370097011328,
+          "active_seconds": 481.3305981038138,
+          "simulations": 1038464
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_11593.model.pt": "533b26aaced889d3e20a61a45960f1f06b3d2c31a48cfa74cac5e1adfe00a688",
+        "transition_11593.resume.pt": "5967028d4f5009ae3defb10c9816b2b7f503acfa13ebc758e531746ea2431e54"
+      }
+    },
+    "2000": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 2000,
+          "transitions": 21282,
+          "updates": 601,
+          "version": 89,
+          "update_credit": 16,
+          "eligible": 19234,
+          "evictions": 11282,
+          "selfplay_seconds": 835.5614820960909,
+          "update_seconds": 12.888569097965956,
+          "active_seconds": 876.9637253014371,
+          "simulations": 1970560
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_21282.model.pt": "e31de81a02b4233e33bc2be40467d123d6d60d4f2bf9e5be4e1a4ed2287fc9ba",
+        "transition_21282.resume.pt": "d6e041a2ff2bdee3bf1045c22e3ad9686b4d14eed22a0d5b5c1aac21b9f1cac5"
+      }
+    },
+    "2400": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 2400,
+          "transitions": 26256,
+          "updates": 756,
+          "version": 109,
+          "update_credit": 128,
+          "eligible": 24208,
+          "evictions": 16256,
+          "selfplay_seconds": 1025.389425395988,
+          "update_seconds": 16.14844680018723,
+          "active_seconds": 1074.233215102926,
+          "simulations": 2449280
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_26256.model.pt": "e2f2982d905a1a2d8b244705f0a416c7c0aee377061142dfb3c5920daf306732",
+        "transition_26256.resume.pt": "39ce138284e5fcecf9254a68ab5012d3122e903b43fc6d5a4595be8db15a50c5"
+      }
+    },
+    "300": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 300,
+          "transitions": 2827,
+          "updates": 24,
+          "version": 4,
+          "update_credit": 88,
+          "eligible": 779,
+          "evictions": 0,
+          "selfplay_seconds": 97.30349259916693,
+          "update_seconds": 0.7495047003030777,
+          "active_seconds": 102.93696070089936,
+          "simulations": 255488
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_2827.model.pt": "1a3780a38abab70d361f9d168a4c8fac3901511cc9bf7b264785965b79d80430",
+        "transition_2827.resume.pt": "dc78db3771284a3370487ccb52cbf63407c4407ef7338f7abfa1fb19e78be5e5"
+      }
+    },
+    "3000": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 3000,
+          "transitions": 34026,
+          "updates": 999,
+          "version": 139,
+          "update_credit": 80,
+          "eligible": 31978,
+          "evictions": 24026,
+          "selfplay_seconds": 1294.2784951915964,
+          "update_seconds": 21.275067296810448,
+          "active_seconds": 1350.6938786040992,
+          "simulations": 3228800
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_34026.model.pt": "32d8590c8a420adc067bf5007d775e2834b9f199132ef84ad00fda103844bbe3",
+        "transition_34026.resume.pt": "d44c5b96f1d609f091d80722587d71cec2ed2843ab4ec3114fe165c3ef9343c5"
+      }
+    },
+    "4000": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 4000,
+          "transitions": 46581,
+          "updates": 1391,
+          "version": 189,
+          "update_credit": 168,
+          "eligible": 44533,
+          "evictions": 36581,
+          "selfplay_seconds": 1718.2002912946045,
+          "update_seconds": 29.540030201897025,
+          "active_seconds": 1786.9914130019024,
+          "simulations": 4488320
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_46581.model.pt": "74ec04c9d4a5c68c7266d0d1032f48069712384d9383d35d2b1da9b57f59c54d",
+        "transition_46581.resume.pt": "48a71608e932007bdfa8b95253885a31efcc54e6ff3e510fed09a3c54de3bdd4"
+      }
+    },
+    "600": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 600,
+          "transitions": 5450,
+          "updates": 106,
+          "version": 19,
+          "update_credit": 80,
+          "eligible": 3402,
+          "evictions": 0,
+          "selfplay_seconds": 197.64935879781842,
+          "update_seconds": 2.4731352012604475,
+          "active_seconds": 209.23549370281398,
+          "simulations": 489856
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_5450.model.pt": "8ff56c672b42e7dcd47d12cd0dd8dbc7242f29f22d02981b38ae872f105d9a98",
+        "transition_5450.resume.pt": "93c4b1169b42c8840d985b06c9200e4d4150ff781be08a4ce0b2a2c970013f4b"
+      }
+    },
+    "1000": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 1000,
+          "transitions": 9504,
+          "updates": 233,
+          "version": 39,
+          "update_credit": 0,
+          "eligible": 7456,
+          "evictions": 0,
+          "selfplay_seconds": 368.0304583981633,
+          "update_seconds": 5.150933699682355,
+          "active_seconds": 388.8052888037637,
+          "simulations": 852736
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_9504.model.pt": "9d87df113de1b587f538597ab7e579c2f98548c6af625c66cbaf0fc294c2b57f",
+        "transition_9504.resume.pt": "905c644acd0b8c1101264a80b0cea4cd3af1139bc61ae19a64ac7bae28b553bc"
+      }
+    },
+    "init": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "init_seed": 7861,
+          "teacher_sha": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27"
+        },
+        "stats": {
+          "games": 0,
+          "transitions": 0,
+          "updates": 0
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "random_init.model.pt": "4b72677604f8ac46433e526a0b1b6f9a3d1c8d0e725acc8878f4150c1d06fa14",
+        "random_init.resume.pt": "eacf71bd9ced7fa58bb71c25674821efa9c3fdbb1d1c7d21489571088e78026b"
+      }
+    },
+    "0": {
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "init_seed": 7861,
+          "teacher_sha": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27"
+        },
+        "stats": {
+          "games": 0,
+          "transitions": 0,
+          "updates": 500
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "pretrained.model.pt": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c",
+        "pretrained.resume.pt": "7306b627a27e997dbdbd9db8e2a89a65866dd2e27f74e3beee7e3b77ed350000"
+      }
+    }
+  },
+  "original": {
+    "1000": {
+      "stem": "transition_33190",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 1000,
+          "seed": 5506,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false
+        },
+        "stats": {
+          "games": 1000,
+          "transitions": 33190,
+          "updates": 973,
+          "version": 48,
+          "update_credit": 48,
+          "eligible": 31142,
+          "evictions": 23190,
+          "selfplay_seconds": 1623.9240686977282,
+          "update_seconds": 19.564901700243354,
+          "active_seconds": 1660.1109741004184
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "az_global_context_v1"
+      },
+      "sha256": {
+        "transition_33190.model.pt": "11aeede94aabd1641552140e2265e7be0c9a851f695b7fd134754d46e998b704",
+        "transition_33190.resume.pt": "c007194ac7361d7d2f8474ba7ba48d663050448771cc21d3c7ba65a00e0022a4"
+      }
+    },
+    "4000": {
+      "stem": "transition_117650",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 1000,
+          "seed": 5506,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false
+        },
+        "stats": {
+          "games": 4000,
+          "transitions": 117650,
+          "updates": 3612,
+          "version": 198,
+          "update_credit": 144,
+          "eligible": 115602,
+          "evictions": 107650,
+          "selfplay_seconds": 4240.318446593359,
+          "update_seconds": 67.27046950533986,
+          "active_seconds": 4325.481214093044
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "az_global_context_v1"
+      },
+      "sha256": {
+        "transition_117650.model.pt": "30d22f786dbdf0475e45971a394256ddeba56f5f39da6c74412a15d4e87ed0ca",
+        "transition_117650.resume.pt": "51e081929cae073f6d5d2588038d84df1596cd22b44bc5b258fd1d8ce5dd87fa"
+      }
+    }
+  },
+  "teacher": {
+    "schema": 1,
+    "rules": "freestyle-15-current-player-v1",
+    "kind": "ddqn",
+    "config": {
+      "width": 64,
+      "blocks": 4,
+      "lr": 0.0001,
+      "batch": 256,
+      "capacity": 200000,
+      "warmup": 5000,
+      "target_every": 1000,
+      "update_every": 4,
+      "epsilon_steps": 500000,
+      "simulations": 64,
+      "round_games": 20,
+      "round_updates": 100,
+      "temperature_plies": 20,
+      "l2": 0.0001,
+      "seed": 404,
+      "global_context": true,
+      "clip_target": true
+    },
+    "stats": {
+      "games": 49747,
+      "transitions": 1000004,
+      "updates": 248752,
+      "wall_seconds": 6956.415703100152,
+      "loss": 0.005752691067755222
+    },
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "architecture": "global_context_v1",
+    "training_mode": "enhanced",
+    "features": {
+      "global_context": true,
+      "clip_target": true,
+      "opponents": true,
+      "curriculum": true,
+      "guidance": true,
+      "historical": true,
+      "temperature": 50.0
+    }
+  },
+  "definitions": {
+    "quiet": [
+      112,
+      113,
+      128,
+      96,
+      127,
+      111
+    ],
+    "middle": [
+      112,
+      113,
+      128,
+      96,
+      127,
+      111,
+      143,
+      97,
+      125,
+      141
+    ],
+    "direct_win": [
+      110,
+      125,
+      111,
+      126,
+      112,
+      127,
+      113,
+      144
+    ],
+    "empty": [],
+    "edge_opening": [
+      0,
+      16
+    ],
+    "unique_block": [
+      109,
+      110,
+      0,
+      111,
+      30,
+      112,
+      64,
+      113
+    ],
+    "late": [
+      56,
+      198,
+      74,
+      1,
+      170,
+      45,
+      195,
+      13,
+      223,
+      102,
+      21,
+      47,
+      126,
+      181,
+      180,
+      156,
+      176,
+      22,
+      79,
+      133,
+      215,
+      76,
+      139,
+      189,
+      116,
+      123,
+      161,
+      5,
+      66,
+      127,
+      192,
+      187,
+      205,
+      164,
+      194,
+      117,
+      46,
+      214,
+      151,
+      152,
+      2,
+      218,
+      211,
+      131,
+      64,
+      121,
+      147,
+      96,
+      14,
+      113,
+      31,
+      16,
+      163,
+      88,
+      159,
+      38,
+      134,
+      138,
+      182,
+      98,
+      70,
+      136,
+      110,
+      158,
+      199,
+      11,
+      81,
+      216,
+      114,
+      42,
+      72,
+      92,
+      50,
+      171,
+      4,
+      90,
+      101,
+      9,
+      207,
+      142,
+      137,
+      150,
+      172,
+      202,
+      8,
+      210,
+      54,
+      69,
+      25,
+      224,
+      19,
+      220,
+      41,
+      125,
+      23,
+      183,
+      106,
+      3,
+      178,
+      140,
+      33,
+      208,
+      43,
+      200,
+      135,
+      53,
+      155,
+      204,
+      128,
+      59,
+      60,
+      144,
+      77,
+      196,
+      0,
+      55,
+      27,
+      107,
+      15,
+      111,
+      37,
+      105,
+      95,
+      146,
+      184,
+      162,
+      174,
+      20,
+      197,
+      165,
+      143,
+      115,
+      52,
+      179,
+      201,
+      30,
+      221,
+      193,
+      35,
+      119,
+      186,
+      109,
+      188,
+      73,
+      99,
+      28,
+      203,
+      65,
+      141,
+      169,
+      209,
+      167,
+      103,
+      63,
+      85,
+      51,
+      122,
+      100,
+      108,
+      34
+    ],
+    "white_diagonal_gap_win": [
+      14,
+      32,
+      210,
+      48,
+      193,
+      80,
+      121,
+      96,
+      154
+    ],
+    "white_boundary_vertical_block": [
+      13,
+      210,
+      28,
+      121,
+      43,
+      154,
+      58
+    ],
+    "black_antidiagonal_win_vs_threat": [
+      42,
+      180,
+      56,
+      181,
+      70,
+      182,
+      84,
+      183
+    ],
+    "white_horizontal_gap_block": [
+      125,
+      210,
+      126,
+      184,
+      128,
+      154,
+      129
+    ],
+    "black_multiple_threats": [
+      16,
+      79,
+      57,
+      80,
+      120,
+      81,
+      224,
+      82
+    ],
+    "white_wins_despite_boundary_threat": [
+      0,
+      70,
+      15,
+      84,
+      30,
+      112,
+      45,
+      126,
+      208
+    ],
+    "white_two_opponent_wins": [
+      3,
+      211,
+      4,
+      167,
+      5,
+      148,
+      6,
+      110,
+      192
+    ],
+    "quiet_black_allows_fork": [
+      0,
+      111,
+      34,
+      112,
+      62,
+      113,
+      160,
+      183
+    ],
+    "quiet_white_allows_fork": [
+      111,
+      0,
+      112,
+      34,
+      113,
+      62,
+      183,
+      160,
+      222
+    ],
+    "quiet_black_creates_fork": [
+      111,
+      0,
+      112,
+      34,
+      113,
+      62,
+      183,
+      160
+    ],
+    "new_black_horizontal_edge_win": [
+      0,
+      45,
+      26,
+      23,
+      151,
+      15,
+      24,
+      180,
+      1,
+      164,
+      19,
+      67,
+      22,
+      44,
+      3,
+      141,
+      104,
+      43,
+      146,
+      30,
+      49,
+      80,
+      215,
+      7,
+      2,
+      134
+    ],
+    "new_white_vertical_gap_win": [
+      182,
+      106,
+      130,
+      118,
+      163,
+      138,
+      17,
+      134,
+      166,
+      39,
+      141,
+      89,
+      186,
+      74,
+      20,
+      173,
+      168,
+      202,
+      32,
+      204,
+      10,
+      70,
+      36,
+      119,
+      180,
+      33,
+      128
+    ],
+    "new_black_diagonal_gap_win": [
+      144,
+      28,
+      192,
+      114,
+      139,
+      29,
+      214,
+      140,
+      49,
+      7,
+      160,
+      92,
+      152,
+      104,
+      88,
+      79,
+      149,
+      96,
+      86,
+      206,
+      208,
+      177,
+      72,
+      38,
+      55,
+      127
+    ],
+    "new_white_antidiagonal_edge_win": [
+      62,
+      102,
+      3,
+      31,
+      164,
+      181,
+      90,
+      224,
+      220,
+      212,
+      38,
+      56,
+      64,
+      22,
+      50,
+      20,
+      126,
+      131,
+      103,
+      67,
+      23,
+      28,
+      149,
+      14,
+      77,
+      42,
+      9
+    ],
+    "new_white_horizontal_gap_block": [
+      133,
+      203,
+      28,
+      217,
+      157,
+      137,
+      116,
+      190,
+      154,
+      174,
+      136,
+      163,
+      144,
+      179,
+      155,
+      35,
+      18,
+      89,
+      195,
+      147,
+      134,
+      173,
+      115,
+      91,
+      158,
+      20,
+      103
+    ],
+    "new_black_vertical_edge_block": [
+      128,
+      208,
+      93,
+      15,
+      81,
+      34,
+      220,
+      27,
+      166,
+      181,
+      205,
+      97,
+      9,
+      213,
+      154,
+      0,
+      109,
+      14,
+      194,
+      112,
+      118,
+      99,
+      96,
+      45,
+      214,
+      30
+    ],
+    "new_white_diagonal_gap_block": [
+      161,
+      86,
+      129,
+      146,
+      218,
+      184,
+      119,
+      101,
+      124,
+      83,
+      95,
+      36,
+      96,
+      27,
+      128,
+      152,
+      112,
+      79,
+      64,
+      212,
+      115,
+      141,
+      165,
+      97,
+      195,
+      179,
+      157
+    ],
+    "new_black_antidiagonal_gap_block": [
+      166,
+      47,
+      119,
+      207,
+      86,
+      44,
+      35,
+      167,
+      85,
+      210,
+      204,
+      69,
+      174,
+      168,
+      121,
+      81,
+      215,
+      196,
+      131,
+      154,
+      171,
+      50,
+      188,
+      122,
+      109,
+      184
+    ],
+    "new_black_multi_horizontal": [
+      42,
+      141,
+      52,
+      200,
+      80,
+      196,
+      212,
+      34,
+      69,
+      159,
+      147,
+      201,
+      20,
+      202,
+      62,
+      79,
+      38,
+      41,
+      103,
+      148,
+      71,
+      111,
+      157,
+      177,
+      128,
+      199
+    ],
+    "new_white_multi_antidiagonal": [
+      197,
+      22,
+      107,
+      123,
+      48,
+      211,
+      120,
+      192,
+      55,
+      47,
+      9,
+      100,
+      224,
+      182,
+      147,
+      33,
+      86,
+      217,
+      52,
+      209,
+      97,
+      135,
+      83,
+      189,
+      69,
+      105,
+      213
+    ],
+    "new_distributed_black": [
+      173,
+      203,
+      192,
+      107,
+      193,
+      66,
+      157,
+      57,
+      123,
+      133,
+      69,
+      35,
+      93,
+      51,
+      75,
+      195,
+      223,
+      32,
+      27,
+      13,
+      46,
+      8,
+      78,
+      91,
+      76,
+      153
+    ],
+    "new_distributed_white": [
+      121,
+      187,
+      106,
+      177,
+      165,
+      100,
+      44,
+      41,
+      99,
+      127,
+      129,
+      222,
+      57,
+      198,
+      90,
+      203,
+      144,
+      25,
+      16,
+      78,
+      126,
+      21,
+      217,
+      40,
+      199,
+      92,
+      150
+    ]
+  },
+  "labels": {
+    "quiet": [
+      [],
+      []
+    ],
+    "middle": [
+      [],
+      []
+    ],
+    "direct_win": [
+      [
+        109,
+        114
+      ],
+      []
+    ],
+    "empty": [
+      [],
+      []
+    ],
+    "edge_opening": [
+      [],
+      []
+    ],
+    "unique_block": [
+      [],
+      [
+        114
+      ]
+    ],
+    "late": [
+      [],
+      []
+    ],
+    "white_diagonal_gap_win": [
+      [
+        64
+      ],
+      []
+    ],
+    "white_boundary_vertical_block": [
+      [],
+      [
+        73
+      ]
+    ],
+    "black_antidiagonal_win_vs_threat": [
+      [
+        28,
+        98
+      ],
+      [
+        184
+      ]
+    ],
+    "white_horizontal_gap_block": [
+      [],
+      [
+        127
+      ]
+    ],
+    "black_multiple_threats": [
+      [],
+      [
+        78,
+        83
+      ]
+    ],
+    "white_wins_despite_boundary_threat": [
+      [
+        98
+      ],
+      [
+        60
+      ]
+    ],
+    "white_two_opponent_wins": [
+      [],
+      [
+        2,
+        7
+      ]
+    ],
+    "quiet_black_allows_fork": [
+      [],
+      []
+    ],
+    "quiet_white_allows_fork": [
+      [],
+      []
+    ],
+    "quiet_black_creates_fork": [
+      [],
+      []
+    ],
+    "new_black_horizontal_edge_win": [
+      [
+        4
+      ],
+      []
+    ],
+    "new_white_vertical_gap_win": [
+      [
+        104
+      ],
+      []
+    ],
+    "new_black_diagonal_gap_win": [
+      [
+        176
+      ],
+      []
+    ],
+    "new_white_antidiagonal_edge_win": [
+      [
+        70
+      ],
+      []
+    ],
+    "new_white_horizontal_gap_block": [
+      [],
+      [
+        156
+      ]
+    ],
+    "new_black_vertical_edge_block": [
+      [],
+      [
+        60
+      ]
+    ],
+    "new_white_diagonal_gap_block": [
+      [],
+      [
+        80
+      ]
+    ],
+    "new_black_antidiagonal_gap_block": [
+      [],
+      [
+        182
+      ]
+    ],
+    "new_black_multi_horizontal": [
+      [],
+      [
+        198,
+        203
+      ]
+    ],
+    "new_white_multi_antidiagonal": [
+      [],
+      [
+        41,
+        111
+      ]
+    ],
+    "new_distributed_black": [
+      [],
+      []
+    ],
+    "new_distributed_white": [
+      [],
+      []
+    ]
+  },
+  "openings": {
+    "quiet_core": [
+      112,
+      113,
+      128,
+      96,
+      127,
+      111
+    ],
+    "corner_edge": [
+      0,
+      16
+    ],
+    "distributed": [
+      173,
+      203,
+      192,
+      107,
+      193,
+      66,
+      157,
+      57,
+      123,
+      133,
+      69,
+      35,
+      93,
+      51,
+      75,
+      195,
+      223,
+      32,
+      27,
+      13,
+      46,
+      8,
+      78,
+      91,
+      76,
+      153
+    ]
+  },
+  "seeds": {
+    "quiet_core": 7610,
+    "corner_edge": 7611,
+    "distributed": 7612
+  },
+  "reference_sha256": {
+    "fixed.csv": "4bd9a5baeaaf581340961b38eb0c26e9a1e52e7b7f31a8e3f168f71a0b58ae48",
+    "value.csv": "cb5fbb975ca577ae9eaf32eca028287560e288701bc5ef1480f3d8cc027db058",
+    "games.csv": "b0839e515b2d26a6270b3d7f228a4ddc976a4fe6e406785bd8bd1c29be2a4442",
+    "decisions.csv": "c62c45bb63b64fad81454e52585fca65a85dc0d0041b09aef32aa14d5dbc883c",
+    "holdout_games.csv": "46e56f0fc6a8903ba496c4eaa91a2c3680c8f9a1c052264b87ea005fdb91d7f6",
+    "evaluation_config.json": "a46f5b716761b8a63b5149aece7c4355a977cf029b2b14c1f233a6522a7231dc",
+    "formal_4000/fixed.csv": "ed97f985f62437584d1cc27e2ac421d4d52b65bffca1e95b0c3a88c0a691f62a"
+  },
+  "sim_plan": [
+    [
+      [
+        "sim",
+        0,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Random",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Random",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Tactical",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Tactical",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Tactical",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Tactical",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Tactical",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Tactical",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-1000",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-1000",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-1000",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-1000",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-1000",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-1000",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-4000",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-4000",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-4000",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-4000",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-4000",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "O-4000",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "DDQN",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "DDQN",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "DDQN",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "DDQN",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "DDQN",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        0,
+        "DDQN",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ]
+    ],
+    [
+      [
+        "sim",
+        1000,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Random",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Random",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Tactical",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Tactical",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Tactical",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Tactical",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Tactical",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Tactical",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-1000",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-1000",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-1000",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-1000",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-1000",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-1000",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-4000",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-4000",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-4000",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-4000",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-4000",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "O-4000",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "DDQN",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "DDQN",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "DDQN",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "DDQN",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "DDQN",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        1000,
+        "DDQN",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ]
+    ],
+    [
+      [
+        "sim",
+        2400,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Random",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Random",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Tactical",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Tactical",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Tactical",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Tactical",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Tactical",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Tactical",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-1000",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-1000",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-1000",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-1000",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-1000",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-1000",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-4000",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-4000",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-4000",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-4000",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-4000",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "O-4000",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "DDQN",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "DDQN",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "DDQN",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "DDQN",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "DDQN",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        2400,
+        "DDQN",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ]
+    ],
+    [
+      [
+        "sim",
+        4000,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Random",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Random",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Tactical",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Tactical",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Tactical",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Tactical",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Tactical",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Tactical",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "C2 Tactical-filtered MCTS",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-1000",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-1000",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-1000",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-1000",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-1000",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-1000",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "DDQN",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "DDQN",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "DDQN",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "DDQN",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "DDQN",
+        "distributed",
+        7612,
+        false,
+        "E"
+      ],
+      [
+        "sim",
+        4000,
+        "DDQN",
+        "distributed",
+        7612,
+        true,
+        "E"
+      ]
+    ],
+    [
+      [
+        "sim",
+        4000,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "R"
+      ],
+      [
+        "sim",
+        4000,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "R"
+      ],
+      [
+        "sim",
+        4000,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "R"
+      ],
+      [
+        "sim",
+        4000,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "R"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "R"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "R"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "R"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "R"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "quiet_core",
+        7610,
+        false,
+        "R"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "quiet_core",
+        7610,
+        true,
+        "R"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "corner_edge",
+        7611,
+        false,
+        "R"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "corner_edge",
+        7611,
+        true,
+        "R"
+      ]
+    ],
+    [
+      [
+        "sim",
+        4000,
+        "Random",
+        "quiet_core",
+        7610,
+        false,
+        "P"
+      ],
+      [
+        "sim",
+        4000,
+        "Random",
+        "quiet_core",
+        7610,
+        true,
+        "P"
+      ],
+      [
+        "sim",
+        4000,
+        "Random",
+        "corner_edge",
+        7611,
+        false,
+        "P"
+      ],
+      [
+        "sim",
+        4000,
+        "Random",
+        "corner_edge",
+        7611,
+        true,
+        "P"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        false,
+        "P"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "quiet_core",
+        7610,
+        true,
+        "P"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        false,
+        "P"
+      ],
+      [
+        "sim",
+        4000,
+        "Pattern Heuristic",
+        "corner_edge",
+        7611,
+        true,
+        "P"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "quiet_core",
+        7610,
+        false,
+        "P"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "quiet_core",
+        7610,
+        true,
+        "P"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "corner_edge",
+        7611,
+        false,
+        "P"
+      ],
+      [
+        "sim",
+        4000,
+        "O-4000",
+        "corner_edge",
+        7611,
+        true,
+        "P"
+      ]
+    ]
+  ],
+  "time_plan": [
+    [
+      [
+        "time",
+        4000,
+        "O-4000",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "time",
+        4000,
+        "O-4000",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "time",
+        4000,
+        "O-4000",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "time",
+        4000,
+        "O-4000",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ]
+    ],
+    [
+      [
+        "time",
+        4000,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        false,
+        "E"
+      ],
+      [
+        "time",
+        4000,
+        "C2 Tactical-filtered MCTS",
+        "quiet_core",
+        7610,
+        true,
+        "E"
+      ],
+      [
+        "time",
+        4000,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        false,
+        "E"
+      ],
+      [
+        "time",
+        4000,
+        "C2 Tactical-filtered MCTS",
+        "corner_edge",
+        7611,
+        true,
+        "E"
+      ]
+    ]
+  ],
+  "time_seconds": 0.25,
+  "color_baseline": {
+    "1": 0.6529996985227615,
+    "-1": -0.5919608174294883
+  },
+  "color_fit": "Actual Enhanced terminal outcomes, positions generated in games 3001\u20134000",
+  "noise": false,
+  "temperature_sampling": false,
+  "pattern_guidance": false
+}

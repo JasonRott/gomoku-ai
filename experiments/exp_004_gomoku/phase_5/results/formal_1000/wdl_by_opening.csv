@@ -1,0 +1,79 @@
+lane,checkpoint,subject,opponent,opening,games,W,D,L,score
+external,0,AZ-0,Random,quiet_core,2,1,0,1,0.5
+external,0,AZ-0,Random,corner_edge,2,2,0,0,1.0
+external,0,AZ-0,Random,distributed,2,1,0,1,0.5
+external,0,AZ-0,Tactical,quiet_core,2,0,0,2,0.0
+external,0,AZ-0,Tactical,corner_edge,2,0,0,2,0.0
+external,0,AZ-0,Tactical,distributed,2,0,0,2,0.0
+external,0,AZ-0,Pattern Heuristic,quiet_core,2,0,0,2,0.0
+external,0,AZ-0,Pattern Heuristic,corner_edge,2,0,0,2,0.0
+external,0,AZ-0,Pattern Heuristic,distributed,2,0,0,2,0.0
+external,0,AZ-0,C2 Tactical-filtered MCTS,quiet_core,2,2,0,0,1.0
+external,0,AZ-0,C2 Tactical-filtered MCTS,corner_edge,2,1,0,1,0.5
+external,0,AZ-0,C2 Tactical-filtered MCTS,distributed,2,0,0,2,0.0
+external,100,AZ-100,Random,quiet_core,2,2,0,0,1.0
+external,100,AZ-100,Random,corner_edge,2,2,0,0,1.0
+external,100,AZ-100,Random,distributed,2,2,0,0,1.0
+external,100,AZ-100,Tactical,quiet_core,2,0,0,2,0.0
+external,100,AZ-100,Tactical,corner_edge,2,0,0,2,0.0
+external,100,AZ-100,Tactical,distributed,2,1,0,1,0.5
+external,100,AZ-100,Pattern Heuristic,quiet_core,2,0,0,2,0.0
+external,100,AZ-100,Pattern Heuristic,corner_edge,2,0,0,2,0.0
+external,100,AZ-100,Pattern Heuristic,distributed,2,0,0,2,0.0
+external,100,AZ-100,C2 Tactical-filtered MCTS,quiet_core,2,0,0,2,0.0
+external,100,AZ-100,C2 Tactical-filtered MCTS,corner_edge,2,1,0,1,0.5
+external,100,AZ-100,C2 Tactical-filtered MCTS,distributed,2,1,0,1,0.5
+external,300,AZ-300,Random,quiet_core,2,2,0,0,1.0
+external,300,AZ-300,Random,corner_edge,2,2,0,0,1.0
+external,300,AZ-300,Random,distributed,2,2,0,0,1.0
+external,300,AZ-300,Tactical,quiet_core,2,1,0,1,0.5
+external,300,AZ-300,Tactical,corner_edge,2,0,0,2,0.0
+external,300,AZ-300,Tactical,distributed,2,1,0,1,0.5
+external,300,AZ-300,Pattern Heuristic,quiet_core,2,0,0,2,0.0
+external,300,AZ-300,Pattern Heuristic,corner_edge,2,0,0,2,0.0
+external,300,AZ-300,Pattern Heuristic,distributed,2,0,0,2,0.0
+external,300,AZ-300,C2 Tactical-filtered MCTS,quiet_core,2,1,0,1,0.5
+external,300,AZ-300,C2 Tactical-filtered MCTS,corner_edge,2,0,0,2,0.0
+external,300,AZ-300,C2 Tactical-filtered MCTS,distributed,2,2,0,0,1.0
+external,600,AZ-600,Random,quiet_core,2,2,0,0,1.0
+external,600,AZ-600,Random,corner_edge,2,2,0,0,1.0
+external,600,AZ-600,Random,distributed,2,2,0,0,1.0
+external,600,AZ-600,Tactical,quiet_core,2,1,0,1,0.5
+external,600,AZ-600,Tactical,corner_edge,2,0,0,2,0.0
+external,600,AZ-600,Tactical,distributed,2,1,0,1,0.5
+external,600,AZ-600,Pattern Heuristic,quiet_core,2,0,0,2,0.0
+external,600,AZ-600,Pattern Heuristic,corner_edge,2,0,0,2,0.0
+external,600,AZ-600,Pattern Heuristic,distributed,2,0,0,2,0.0
+external,600,AZ-600,C2 Tactical-filtered MCTS,quiet_core,2,0,0,2,0.0
+external,600,AZ-600,C2 Tactical-filtered MCTS,corner_edge,2,1,0,1,0.5
+external,600,AZ-600,C2 Tactical-filtered MCTS,distributed,2,0,0,2,0.0
+external,1000,AZ-1000,Random,quiet_core,2,2,0,0,1.0
+external,1000,AZ-1000,Random,corner_edge,2,2,0,0,1.0
+external,1000,AZ-1000,Random,distributed,2,2,0,0,1.0
+external,1000,AZ-1000,Tactical,quiet_core,2,1,0,1,0.5
+external,1000,AZ-1000,Tactical,corner_edge,2,0,0,2,0.0
+external,1000,AZ-1000,Tactical,distributed,2,0,0,2,0.0
+external,1000,AZ-1000,Pattern Heuristic,quiet_core,2,0,0,2,0.0
+external,1000,AZ-1000,Pattern Heuristic,corner_edge,2,0,0,2,0.0
+external,1000,AZ-1000,Pattern Heuristic,distributed,2,0,0,2,0.0
+external,1000,AZ-1000,C2 Tactical-filtered MCTS,quiet_core,2,0,0,2,0.0
+external,1000,AZ-1000,C2 Tactical-filtered MCTS,corner_edge,2,0,0,2,0.0
+external,1000,AZ-1000,C2 Tactical-filtered MCTS,distributed,2,1,0,1,0.5
+direct,1000,AZ-1000,AZ-0,quiet_core,2,1,0,1,0.5
+direct,1000,AZ-1000,AZ-0,corner_edge,2,1,0,1,0.5
+direct,1000,AZ-1000,AZ-0,distributed,2,2,0,0,1.0
+direct,1000,AZ-1000,AZ-100,quiet_core,2,2,0,0,1.0
+direct,1000,AZ-1000,AZ-100,corner_edge,2,2,0,0,1.0
+direct,1000,AZ-1000,AZ-100,distributed,2,1,0,1,0.5
+direct,1000,AZ-1000,AZ-300,quiet_core,2,1,0,1,0.5
+direct,1000,AZ-1000,AZ-300,corner_edge,2,1,0,1,0.5
+direct,1000,AZ-1000,AZ-300,distributed,2,1,0,1,0.5
+direct,1000,AZ-1000,AZ-600,quiet_core,2,1,0,1,0.5
+direct,1000,AZ-1000,AZ-600,corner_edge,2,2,0,0,1.0
+direct,1000,AZ-1000,AZ-600,distributed,2,1,0,1,0.5
+raw,1000,Raw-1000,Random,quiet_core,2,2,0,0,1.0
+raw,1000,Raw-1000,Random,corner_edge,2,2,0,0,1.0
+raw,1000,Raw-1000,Random,distributed,2,1,0,1,0.5
+raw,1000,Raw-1000,Pattern Heuristic,quiet_core,2,0,0,2,0.0
+raw,1000,Raw-1000,Pattern Heuristic,corner_edge,2,0,0,2,0.0
+raw,1000,Raw-1000,Pattern Heuristic,distributed,2,0,0,2,0.0

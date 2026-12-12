@@ -1,0 +1,10 @@
+{
+  "python": "3.12.16",
+  "torch": "2.13.0+cu130",
+  "numpy": "2.5.5",
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "cpu_threads": 1,
+  "cuda": "13.0",
+  "cudnn_tf32": true,
+  "default_float": "torch.float32"
+}

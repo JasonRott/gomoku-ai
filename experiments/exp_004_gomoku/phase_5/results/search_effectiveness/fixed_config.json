@@ -1,0 +1,187 @@
+{
+  "models": {
+    "pretrained": {
+      "file": "pretrained.model.pt",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "init_seed": 7861,
+          "teacher_sha": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27"
+        },
+        "stats": {
+          "games": 0,
+          "transitions": 0,
+          "updates": 500
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "pretrained.model.pt": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c",
+        "pretrained.resume.pt": "7306b627a27e997dbdbd9db8e2a89a65866dd2e27f74e3beee7e3b77ed350000"
+      }
+    },
+    "2400": {
+      "file": "transition_26256.model.pt",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 2400,
+          "transitions": 26256,
+          "updates": 756,
+          "version": 109,
+          "update_credit": 128,
+          "eligible": 24208,
+          "evictions": 16256,
+          "selfplay_seconds": 1025.389425395988,
+          "update_seconds": 16.14844680018723,
+          "active_seconds": 1074.233215102926,
+          "simulations": 2449280
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_26256.model.pt": "e2f2982d905a1a2d8b244705f0a416c7c0aee377061142dfb3c5920daf306732",
+        "transition_26256.resume.pt": "39ce138284e5fcecf9254a68ab5012d3122e903b43fc6d5a4595be8db15a50c5"
+      }
+    },
+    "4000": {
+      "file": "transition_46581.model.pt",
+      "metadata": {
+        "schema": 1,
+        "rules": "freestyle-15-current-player-v1",
+        "kind": "az",
+        "config": {
+          "width": 64,
+          "blocks": 4,
+          "lr": 0.0001,
+          "l2": 0.0001,
+          "capacity": 10000,
+          "warmup": 2048,
+          "batch": 256,
+          "replay_ratio": 8,
+          "round_games": 20,
+          "formal_budget": 4000,
+          "seed": 7864,
+          "simulations": 128,
+          "inference_batch": 20,
+          "pilot": false,
+          "enhanced": true,
+          "pretrained_sha": "6485c883ebd8dc082d39cde335338ae4ce9a3388bb4d6f35e995bbea8f152c7c"
+        },
+        "stats": {
+          "games": 4000,
+          "transitions": 46581,
+          "updates": 1391,
+          "version": 189,
+          "update_credit": 168,
+          "eligible": 44533,
+          "evictions": 36581,
+          "selfplay_seconds": 1718.2002912946045,
+          "update_seconds": 29.540030201897025,
+          "active_seconds": 1786.9914130019024,
+          "simulations": 4488320
+        },
+        "torch": "2.13.0+cu130",
+        "cuda": "13.0",
+        "architecture": "az_global_context_v1",
+        "training_mode": "enhanced_az_v1"
+      },
+      "sha256": {
+        "transition_46581.model.pt": "74ec04c9d4a5c68c7266d0d1032f48069712384d9383d35d2b1da9b57f59c54d",
+        "transition_46581.resume.pt": "48a71608e932007bdfa8b95253885a31efcc54e6ff3e510fed09a3c54de3bdd4"
+      }
+    }
+  },
+  "case_sha256": "be7198c54048ad0fbba7791bbd99ca266d6cbe4fdda832fe9c5f3f7bba0dfdfc",
+  "budgets": [
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "ablation_budgets": [
+    128,
+    512,
+    2048,
+    4096
+  ],
+  "seed": 527202,
+  "ablation_cases": [
+    "quiet",
+    "middle",
+    "direct_win",
+    "white_diagonal_gap_win",
+    "unique_block",
+    "white_boundary_vertical_block",
+    "black_multiple_threats",
+    "white_two_opponent_wins",
+    "forced3_01",
+    "forced3_02",
+    "forced5_01",
+    "forced5_02",
+    "defense_01",
+    "defense_02",
+    "double_three_01",
+    "double_three_02",
+    "four_three_01",
+    "four_three_02",
+    "composite_01",
+    "composite_02",
+    "quiet_01",
+    "quiet_02"
+  ],
+  "classical_cases": [
+    "quiet",
+    "direct_win",
+    "unique_block",
+    "black_multiple_threats",
+    "forced3_01",
+    "forced5_01",
+    "defense_01",
+    "double_three_01",
+    "four_three_01",
+    "composite_01",
+    "quiet_01"
+  ],
+  "noise": false,
+  "temperature": false,
+  "guidance": false,
+  "timing": "Batched fixed-case latency. Raw inference amortized within each group.",
+  "torch": "2.13.0+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER"
+}

@@ -1,0 +1,12 @@
+{
+  "games": 78,
+  "unique_games": 20,
+  "decisions": 844,
+  "selfplay_games": 96,
+  "unique_selfplay": 70,
+  "selfplay_decisions": 1669,
+  "proof_sha256": {
+    "cases.json": "be7198c54048ad0fbba7791bbd99ca266d6cbe4fdda832fe9c5f3f7bba0dfdfc",
+    "proof_audit.json": "0f601caba2ef61ba330b889d82b41b89cad0522f9a91ab390394e2aeed18a883"
+  }
+}

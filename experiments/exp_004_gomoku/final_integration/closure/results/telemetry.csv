@@ -1,0 +1,5 @@
+cohort,policy,moves,vcf_attempts,vcf_wins,vcf_rate,unknown,unknown_median_seconds,unknown_p95_seconds,unknown_max_seconds,median_simulations,median_neural_evals,max_wall_seconds,max_overrun,fallback,certificates,outcomes
+Native,S2/latest,182,0,0,,0,,0.0,,3551.0,3325.0,3.0162493996322155,0.0162493996322155,0,5,"{""deadline"":151,""unique_defense"":23,""solved"":5,""immediate_win"":2,""multiple_threats"":1}"
+Native,S3/latest,181,157,4,0.025477707006369428,153,0.00016900058835744858,0.02169437985867262,0.02915080077946186,3537,3312,3.011804999783635,0.01180499978363514,0,7,"{""deadline"":150,""unique_defense"":21,""solved"":3,""multiple_threats"":2,""vcf"":4,""immediate_win"":1}"
+Stochastic,S2/latest,1198,0,0,,0,,0.0,,4299.5,3750.0,3.0824824003502727,0.08248240035027266,0,52,"{""deadline"":916,""unique_defense"":192,""solved"":52,""immediate_win"":18,""multiple_threats"":20}"
+Stochastic,S3/latest,1198,997,63,0.06318956870611836,934,0.00011709984391927719,0.015880454424768684,0.03801560029387474,4317.5,3746.5,3.0578684005886316,0.05786840058863163,0,74,"{""deadline"":923,""unique_defense"":163,""multiple_threats"":18,""vcf"":63,""immediate_win"":20,""solved"":11}"

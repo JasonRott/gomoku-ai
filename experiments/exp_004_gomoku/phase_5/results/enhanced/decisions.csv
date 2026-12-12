@@ -1,0 +1,2154 @@
+game,lane,ply,side,policy,action,seconds,simulations,exact,root_tactic,fallback,requested_simulations,opportunity,tactical_hit
+1,sim,6,1,E-0,126,2.61580209992826,128,False,,False,128,quiet,False
+1,sim,7,-1,Random,38,5.939975380897522e-05,0,False,,False,0,quiet,False
+1,sim,8,1,E-0,129,0.22374779917299747,128,False,,False,128,quiet,False
+1,sim,9,-1,Random,5,5.559995770454407e-05,0,False,,False,0,multiple,False
+1,sim,10,1,E-0,130,8.529983460903168e-05,0,True,immediate_win,False,128,win,True
+2,sim,6,1,Random,144,8.760020136833191e-05,0,False,,False,0,quiet,False
+2,sim,7,-1,E-0,126,2.5538090001791716,128,False,,False,128,quiet,False
+2,sim,8,1,Random,104,5.750078707933426e-05,0,False,,False,0,quiet,False
+2,sim,9,-1,E-0,81,0.018461599946022034,128,False,,False,128,quiet,False
+2,sim,10,1,Random,146,5.5400654673576355e-05,0,False,,False,0,multiple,False
+2,sim,11,-1,E-0,66,8.369982242584229e-05,0,True,immediate_win,False,128,win,True
+3,sim,2,1,E-0,15,3.100465099327266,128,False,,False,128,quiet,False
+3,sim,3,-1,Random,147,5.920045077800751e-05,0,False,,False,0,quiet,False
+3,sim,4,1,E-0,30,2.1223703995347023,128,False,,False,128,quiet,False
+3,sim,5,-1,Random,197,5.6799501180648804e-05,0,False,,False,0,quiet,False
+3,sim,6,1,E-0,45,2.0756227001547813,128,False,,False,128,quiet,False
+3,sim,7,-1,Random,113,5.929917097091675e-05,0,False,,False,0,block,False
+3,sim,8,1,E-0,60,8.509960025548935e-05,0,True,immediate_win,False,128,win,True
+4,sim,2,1,Random,206,5.79003244638443e-05,0,False,,False,0,quiet,False
+4,sim,3,-1,E-0,2,3.1007916005328298,128,False,,False,128,quiet,False
+4,sim,4,1,Random,170,5.4599717259407043e-05,0,False,,False,0,quiet,False
+4,sim,5,-1,E-0,30,2.122382700443268,128,False,,False,128,quiet,False
+4,sim,6,1,Random,152,5.3999945521354675e-05,0,False,,False,0,quiet,False
+4,sim,7,-1,E-0,3,2.0829229997470975,128,False,,False,128,quiet,False
+4,sim,8,1,Random,6,6.0900114476680756e-05,0,False,,False,0,quiet,False
+4,sim,9,-1,E-0,4,1.5808912999927998,128,False,,False,128,quiet,False
+4,sim,10,1,Random,216,5.730055272579193e-05,0,False,,False,0,quiet,False
+4,sim,11,-1,E-0,1,1.6195476008579135,128,False,,False,128,quiet,False
+4,sim,12,1,Random,8,5.770009011030197e-05,0,False,,False,0,block,False
+4,sim,13,-1,E-0,5,8.590053766965866e-05,0,True,immediate_win,False,128,win,True
+5,sim,26,1,E-0,108,0.6705208998173475,128,False,,False,128,quiet,False
+5,sim,27,-1,Random,132,5.660019814968109e-05,0,False,,False,0,multiple,False
+5,sim,28,1,E-0,138,9.110011160373688e-05,0,True,immediate_win,False,128,win,True
+6,sim,26,1,Random,81,5.3899362683296204e-05,0,False,,False,0,quiet,False
+6,sim,27,-1,E-0,108,2.1152262995019555,128,False,,False,128,quiet,False
+6,sim,28,1,Random,128,5.530007183551788e-05,0,False,,False,0,quiet,False
+6,sim,29,-1,E-0,109,2.029136799275875,128,False,,False,128,quiet,False
+6,sim,30,1,Random,212,5.649961531162262e-05,0,False,,False,0,quiet,False
+6,sim,31,-1,E-0,110,0.04020509961992502,128,False,,False,128,quiet,False
+6,sim,32,1,Random,111,5.4200179874897e-05,0,False,,False,0,multiple,True
+6,sim,33,-1,E-0,106,9.449943900108337e-05,0,True,immediate_win,False,128,win,True
+7,sim,6,1,E-0,126,2.615510200150311,128,False,,False,128,quiet,False
+7,sim,7,-1,Tactical,97,0.0002953996881842613,0,False,,False,0,quiet,False
+7,sim,8,1,E-0,129,0.19797750003635883,128,False,,False,128,quiet,False
+7,sim,9,-1,Tactical,125,0.0002930993214249611,0,False,,False,0,multiple,True
+7,sim,10,1,E-0,130,7.869955152273178e-05,0,True,immediate_win,False,128,win,True
+8,sim,6,1,Tactical,97,0.0007090996950864792,0,False,,False,0,quiet,False
+8,sim,7,-1,E-0,82,2.0650317994877696,128,False,,False,128,quiet,False
+8,sim,8,1,Tactical,98,0.00033139996230602264,0,False,,False,0,quiet,False
+8,sim,9,-1,E-0,110,1.8995233001187444,128,False,,False,128,quiet,False
+8,sim,10,1,Tactical,114,0.0003391997888684273,0,False,,False,0,quiet,False
+8,sim,11,-1,E-0,124,0.06408549938350916,128,False,,False,128,quiet,False
+8,sim,12,1,Tactical,68,0.00030519999563694,0,False,,False,0,multiple,True
+8,sim,13,-1,E-0,138,8.459948003292084e-05,0,True,immediate_win,False,128,win,True
+9,sim,2,1,E-0,15,3.099896499887109,128,False,,False,128,quiet,False
+9,sim,3,-1,Tactical,48,0.00025540031492710114,0,False,,False,0,quiet,False
+9,sim,4,1,E-0,30,2.1219366006553173,128,False,,False,128,quiet,False
+9,sim,5,-1,Tactical,80,0.00027040019631385803,0,False,,False,0,quiet,False
+9,sim,6,1,E-0,45,2.082883200608194,128,False,,False,128,quiet,False
+9,sim,7,-1,Tactical,60,0.00026590004563331604,0,False,,False,0,block,True
+9,sim,8,1,E-0,75,1.5806486001238227,128,False,,False,128,quiet,False
+9,sim,9,-1,Tactical,112,0.00028899963945150375,0,False,,False,0,quiet,False
+9,sim,10,1,E-0,96,0.7511168997734785,128,False,,False,128,quiet,False
+9,sim,11,-1,Tactical,97,0.0003325995057821274,0,False,,False,0,quiet,False
+9,sim,12,1,E-0,82,1.6564098000526428,128,False,,False,128,quiet,False
+9,sim,13,-1,Tactical,111,0.0003408007323741913,0,False,,False,0,quiet,False
+9,sim,14,1,E-0,110,1.1286161001771688,128,False,,False,128,quiet,False
+9,sim,15,-1,Tactical,113,0.00036880001425743103,0,False,,False,0,quiet,False
+9,sim,16,1,E-0,68,0.012129899114370346,128,False,,False,128,quiet,False
+9,sim,17,-1,Tactical,124,0.00026590004563331604,0,False,,False,0,multiple,True
+9,sim,18,1,E-0,54,8.5500068962574e-05,0,True,immediate_win,False,128,win,True
+10,sim,2,1,Tactical,48,0.00028659962117671967,0,False,,False,0,quiet,False
+10,sim,3,-1,E-0,2,3.100139900110662,128,False,,False,128,quiet,False
+10,sim,4,1,Tactical,80,0.0002469997853040695,0,False,,False,0,quiet,False
+10,sim,5,-1,E-0,30,2.083173600025475,128,False,,False,128,quiet,False
+10,sim,6,1,Tactical,112,0.0002658003941178322,0,False,,False,0,quiet,False
+10,sim,7,-1,E-0,50,1.8995444998145103,128,False,,False,128,quiet,False
+10,sim,8,1,Tactical,97,0.0003492003306746483,0,False,,False,0,quiet,False
+10,sim,9,-1,E-0,82,1.5630423007532954,128,False,,False,128,quiet,False
+10,sim,10,1,Tactical,111,0.00032810028642416,0,False,,False,0,quiet,False
+10,sim,11,-1,E-0,66,1.7230481998994946,128,False,,False,128,quiet,False
+10,sim,12,1,Tactical,113,0.0003773001953959465,0,False,,False,0,quiet,False
+10,sim,13,-1,E-0,34,0.02823959942907095,128,False,,False,128,quiet,False
+10,sim,14,1,Tactical,98,0.00028220005333423615,0,False,,False,0,multiple,True
+10,sim,15,-1,E-0,18,8.51992517709732e-05,0,True,immediate_win,False,128,win,True
+11,sim,26,1,E-0,108,0.6848432999104261,128,False,,False,128,quiet,False
+11,sim,27,-1,Tactical,138,0.0002789003774523735,0,False,,False,0,multiple,True
+11,sim,28,1,E-0,63,9.050033986568451e-05,0,True,immediate_win,False,128,win,True
+12,sim,26,1,Tactical,97,0.0011792005971074104,0,False,,False,0,quiet,False
+12,sim,27,-1,E-0,108,2.1132453996688128,128,False,,False,128,quiet,False
+12,sim,28,1,Tactical,112,0.0004594000056385994,0,False,,False,0,quiet,False
+12,sim,29,-1,E-0,67,2.0969805996865034,128,False,,False,128,quiet,False
+12,sim,30,1,Tactical,111,0.0005276994779706001,0,False,,False,0,quiet,False
+12,sim,31,-1,E-0,83,0.0175624992698431,128,False,,False,128,quiet,False
+12,sim,32,1,Tactical,99,0.0003736000508069992,0,False,,False,0,multiple,True
+12,sim,33,-1,E-0,19,9.17995348572731e-05,0,True,immediate_win,False,128,win,True
+13,sim,6,1,E-0,126,2.6135932002216578,128,False,,False,128,quiet,False
+13,sim,7,-1,Pattern Heuristic,125,0.008341500535607338,0,False,,False,0,quiet,False
+13,sim,8,1,E-0,129,2.1980382995679975,128,False,,False,128,quiet,False
+13,sim,9,-1,Pattern Heuristic,130,0.0004718005657196045,0,False,,False,0,block,True
+13,sim,10,1,E-0,98,1.576150099746883,128,False,,False,128,quiet,False
+13,sim,11,-1,Pattern Heuristic,140,0.010872799903154373,0,False,,False,0,quiet,False
+13,sim,12,1,E-0,84,1.2058824002742767,128,False,,False,128,quiet,False
+13,sim,13,-1,Pattern Heuristic,70,0.0005121994763612747,0,False,,False,0,block,True
+13,sim,14,1,E-0,142,1.2437018007040024,128,False,,False,128,quiet,False
+13,sim,15,-1,Pattern Heuristic,97,0.014932599849998951,0,False,,False,0,quiet,False
+13,sim,16,1,E-0,157,1.1347829001024365,128,False,,False,128,quiet,False
+13,sim,17,-1,Pattern Heuristic,172,0.00047079939395189285,0,False,,False,0,block,True
+13,sim,18,1,E-0,83,1.0795911001041532,128,False,,False,128,quiet,False
+13,sim,19,-1,Pattern Heuristic,139,0.01575849950313568,0,False,,False,0,quiet,False
+13,sim,20,1,E-0,153,9.380001574754715e-05,0,True,unique_defense,False,128,block,True
+13,sim,21,-1,Pattern Heuristic,110,0.01771480031311512,0,False,,False,0,quiet,False
+13,sim,22,1,E-0,155,0.8863002993166447,128,False,,False,128,quiet,False
+13,sim,23,-1,Pattern Heuristic,95,0.017489200457930565,0,False,,False,0,quiet,False
+13,sim,24,1,E-0,80,0.00010110065340995789,0,True,unique_defense,False,128,block,True
+13,sim,25,-1,Pattern Heuristic,94,0.01746159978210926,0,False,,False,0,quiet,False
+13,sim,26,1,E-0,93,8.929986506700516e-05,0,True,unique_defense,False,128,block,True
+13,sim,27,-1,Pattern Heuristic,124,0.018534299917519093,0,False,,False,0,quiet,False
+13,sim,28,1,E-0,82,0.6179765993729234,128,False,,False,128,quiet,False
+13,sim,29,-1,Pattern Heuristic,81,0.0005783997476100922,0,False,,False,0,block,True
+13,sim,30,1,E-0,156,0.866864399984479,128,False,,False,128,quiet,False
+13,sim,31,-1,Pattern Heuristic,154,0.0005919001996517181,0,False,,False,0,block,True
+13,sim,32,1,E-0,109,9.560026228427887e-05,0,True,unique_defense,False,128,block,True
+13,sim,33,-1,Pattern Heuristic,138,0.017959400080144405,0,False,,False,0,quiet,False
+13,sim,34,1,E-0,152,9.62996855378151e-05,0,True,unique_defense,False,128,block,True
+13,sim,35,-1,Pattern Heuristic,137,0.018178800120949745,0,False,,False,0,quiet,False
+13,sim,36,1,E-0,136,9.979959577322006e-05,0,True,multiple_threats,False,128,multiple,True
+13,sim,37,-1,Pattern Heuristic,141,0.00028009992092847824,0,False,,False,0,win,True
+14,sim,6,1,Pattern Heuristic,126,0.008522599935531616,0,False,,False,0,quiet,False
+14,sim,7,-1,E-0,125,2.272287399508059,128,False,,False,128,quiet,False
+14,sim,8,1,Pattern Heuristic,129,0.00906519964337349,0,False,,False,0,quiet,False
+14,sim,9,-1,E-0,130,9.209942072629929e-05,0,True,unique_defense,False,128,block,True
+14,sim,10,1,Pattern Heuristic,142,0.010128400288522243,0,False,,False,0,quiet,False
+14,sim,11,-1,E-0,97,2.1471106000244617,128,False,,False,128,quiet,False
+14,sim,12,1,Pattern Heuristic,157,0.011414900422096252,0,False,,False,0,quiet,False
+14,sim,13,-1,E-0,172,8.899997919797897e-05,0,True,unique_defense,False,128,block,True
+14,sim,14,1,Pattern Heuristic,143,0.012726900167763233,0,False,,False,0,quiet,False
+14,sim,15,-1,E-0,139,0.024168100208044052,128,False,,False,128,quiet,False
+14,sim,16,1,Pattern Heuristic,83,0.000726800411939621,0,False,,False,0,multiple,True
+14,sim,17,-1,E-0,153,8.1600621342659e-05,0,True,immediate_win,False,128,win,True
+15,sim,2,1,E-0,15,3.0907273003831506,128,False,,False,128,quiet,False
+15,sim,3,-1,Pattern Heuristic,31,0.00282950047403574,0,False,,False,0,quiet,False
+15,sim,4,1,E-0,1,2.1184510001912713,128,False,,False,128,quiet,False
+15,sim,5,-1,Pattern Heuristic,32,0.002884400077164173,0,False,,False,0,quiet,False
+15,sim,6,1,E-0,33,2.080336899496615,128,False,,False,128,quiet,False
+15,sim,7,-1,Pattern Heuristic,47,0.004610899835824966,0,False,,False,0,quiet,False
+15,sim,8,1,E-0,17,1.5764696998521686,128,False,,False,128,quiet,False
+15,sim,9,-1,Pattern Heuristic,46,0.0049496004357934,0,False,,False,0,quiet,False
+15,sim,10,1,E-0,49,1.6206836998462677,128,False,,False,128,quiet,False
+15,sim,11,-1,Pattern Heuristic,65,0.0004965998232364655,0,False,,False,0,block,True
+15,sim,12,1,E-0,3,1.4712173994630575,128,False,,False,128,quiet,False
+15,sim,13,-1,Pattern Heuristic,76,0.007729100063443184,0,False,,False,0,quiet,False
+15,sim,14,1,E-0,61,9.669922292232513e-05,0,True,unique_defense,False,128,block,True
+15,sim,15,-1,Pattern Heuristic,62,0.008207499980926514,0,False,,False,0,quiet,False
+15,sim,16,1,E-0,2,1.3094830000773072,128,False,,False,128,quiet,False
+15,sim,17,-1,Pattern Heuristic,4,0.00051099993288517,0,False,,False,0,block,True
+15,sim,18,1,E-0,19,1.057129799388349,128,False,,False,128,quiet,False
+15,sim,19,-1,Pattern Heuristic,92,0.008017200045287609,0,False,,False,0,quiet,False
+15,sim,20,1,E-0,77,9.160023182630539e-05,0,True,unique_defense,False,128,block,True
+15,sim,21,-1,Pattern Heuristic,18,0.008797099813818932,0,False,,False,0,quiet,False
+15,sim,22,1,E-0,60,8.470006287097931e-05,0,True,unique_defense,False,128,block,True
+15,sim,23,-1,Pattern Heuristic,78,0.008218499831855297,0,False,,False,0,quiet,False
+15,sim,24,1,E-0,45,0.7075735004618764,128,False,,False,128,quiet,False
+15,sim,25,-1,Pattern Heuristic,30,0.0005448004230856895,0,False,,False,0,block,True
+15,sim,26,1,E-0,94,9.199976921081543e-05,0,True,unique_defense,False,128,block,True
+15,sim,27,-1,Pattern Heuristic,64,0.008293000049889088,0,False,,False,0,quiet,False
+15,sim,28,1,E-0,50,0.7210785998031497,128,False,,False,128,quiet,False
+15,sim,29,-1,Pattern Heuristic,48,0.008314300328493118,0,False,,False,0,quiet,False
+15,sim,30,1,E-0,80,9.879935532808304e-05,0,True,unique_defense,False,128,block,True
+15,sim,31,-1,Pattern Heuristic,34,0.007773799821734428,0,False,,False,0,quiet,False
+15,sim,32,1,E-0,20,8.639972656965256e-05,0,True,multiple_threats,False,128,multiple,True
+15,sim,33,-1,Pattern Heuristic,90,0.0002797003835439682,0,False,,False,0,win,True
+16,sim,2,1,Pattern Heuristic,48,0.0028248997405171394,0,False,,False,0,quiet,False
+16,sim,3,-1,E-0,2,3.0909975999966264,128,False,,False,128,quiet,False
+16,sim,4,1,Pattern Heuristic,64,0.005535600706934929,0,False,,False,0,quiet,False
+16,sim,5,-1,E-0,30,2.0567105002701283,128,False,,False,128,quiet,False
+16,sim,6,1,Pattern Heuristic,80,0.007064600475132465,0,False,,False,0,quiet,False
+16,sim,7,-1,E-0,96,1.5240319995209575,128,False,,False,128,quiet,False
+16,sim,8,1,Pattern Heuristic,65,0.009866700507700443,0,False,,False,0,quiet,False
+16,sim,9,-1,E-0,66,1.4064800003543496,128,False,,False,128,quiet,False
+16,sim,10,1,Pattern Heuristic,50,0.010811599902808666,0,False,,False,0,quiet,False
+16,sim,11,-1,E-0,35,1.281560800038278,128,False,,False,128,quiet,False
+16,sim,12,1,Pattern Heuristic,110,0.0111347995698452,0,False,,False,0,quiet,False
+16,sim,13,-1,E-0,95,8.849985897541046e-05,0,True,unique_defense,False,128,block,True
+16,sim,14,1,Pattern Heuristic,49,0.011674799956381321,0,False,,False,0,quiet,False
+16,sim,15,-1,E-0,51,1.1773950001224875,128,False,,False,128,quiet,False
+16,sim,16,1,Pattern Heuristic,47,0.01260829996317625,0,False,,False,0,quiet,False
+16,sim,17,-1,E-0,46,9.199976921081543e-05,0,True,unique_defense,False,128,block,True
+16,sim,18,1,Pattern Heuristic,81,0.011995799839496613,0,False,,False,0,quiet,False
+16,sim,19,-1,E-0,97,0.8429506998509169,128,False,,False,128,quiet,False
+16,sim,20,1,Pattern Heuristic,33,0.012653999961912632,0,False,,False,0,quiet,False
+16,sim,21,-1,E-0,17,9.200070053339005e-05,0,True,unique_defense,False,128,block,True
+16,sim,22,1,Pattern Heuristic,78,0.01248410064727068,0,False,,False,0,quiet,False
+16,sim,23,-1,E-0,94,0.022717200219631195,128,False,,False,128,quiet,False
+16,sim,24,1,Pattern Heuristic,93,0.0008100997656583786,0,False,,False,0,multiple,True
+16,sim,25,-1,E-0,98,9.009987115859985e-05,0,True,immediate_win,False,128,win,True
+17,sim,26,1,E-0,108,0.6882116999477148,128,False,,False,128,quiet,False
+17,sim,27,-1,Pattern Heuristic,138,0.0007358994334936142,0,False,,False,0,multiple,True
+17,sim,28,1,E-0,63,9.220000356435776e-05,0,True,immediate_win,False,128,win,True
+18,sim,26,1,Pattern Heuristic,108,0.04296849947422743,0,False,,False,0,quiet,False
+18,sim,27,-1,E-0,138,0.0001012999564409256,0,True,multiple_threats,False,128,multiple,True
+18,sim,28,1,Pattern Heuristic,63,0.00025700032711029053,0,False,,False,0,win,True
+19,sim,6,1,E-0,126,2.5596863999962807,128,False,,False,128,quiet,False
+19,sim,7,-1,C2 Tactical-filtered MCTS,82,0.13739369995892048,128,False,,False,128,quiet,False
+19,sim,8,1,E-0,129,0.09629909973591566,128,False,,False,128,quiet,False
+19,sim,9,-1,C2 Tactical-filtered MCTS,125,0.0001121005043387413,0,True,multiple_threats,False,128,multiple,True
+19,sim,10,1,E-0,130,7.750000804662704e-05,0,True,immediate_win,False,128,win,True
+20,sim,6,1,C2 Tactical-filtered MCTS,141,0.16980689950287342,128,False,,False,128,quiet,False
+20,sim,7,-1,E-0,81,2.1348307002335787,128,False,,False,128,quiet,False
+20,sim,8,1,C2 Tactical-filtered MCTS,130,0.15555919986218214,128,False,,False,128,quiet,False
+20,sim,9,-1,E-0,66,0.23780770041048527,128,False,,False,128,quiet,False
+20,sim,10,1,C2 Tactical-filtered MCTS,126,0.00010999944061040878,0,True,multiple_threats,False,128,multiple,True
+20,sim,11,-1,E-0,51,7.499940693378448e-05,0,True,immediate_win,False,128,win,True
+21,sim,2,1,E-0,15,2.875430000014603,128,False,,False,128,quiet,False
+21,sim,3,-1,C2 Tactical-filtered MCTS,3,0.1875580996274948,128,False,,False,128,quiet,False
+21,sim,4,1,E-0,30,1.9280158001929522,128,False,,False,128,quiet,False
+21,sim,5,-1,C2 Tactical-filtered MCTS,61,0.18569530081003904,128,False,,False,128,quiet,False
+21,sim,6,1,E-0,45,1.8674352001398802,128,False,,False,128,quiet,False
+21,sim,7,-1,C2 Tactical-filtered MCTS,60,0.00010899920016527176,0,True,unique_defense,False,128,block,True
+21,sim,8,1,E-0,75,1.3687830995768309,128,False,,False,128,quiet,False
+21,sim,9,-1,C2 Tactical-filtered MCTS,46,0.18359800055623055,128,False,,False,128,quiet,False
+21,sim,10,1,E-0,31,1.2362488005310297,128,False,,False,128,quiet,False
+21,sim,11,-1,C2 Tactical-filtered MCTS,78,0.18945129960775375,128,False,,False,128,quiet,False
+21,sim,12,1,E-0,90,1.310343699529767,128,False,,False,128,quiet,False
+21,sim,13,-1,C2 Tactical-filtered MCTS,106,0.22705719992518425,128,False,,False,128,quiet,False
+21,sim,14,1,E-0,92,1.103761799633503,128,False,,False,128,quiet,False
+21,sim,15,-1,C2 Tactical-filtered MCTS,93,0.19375759921967983,128,False,,False,128,quiet,False
+21,sim,16,1,E-0,1,0.9219150999560952,128,False,,False,128,quiet,False
+21,sim,17,-1,C2 Tactical-filtered MCTS,65,0.175802499987185,128,False,,False,128,quiet,False
+21,sim,18,1,E-0,2,0.9196110004559159,128,False,,False,128,quiet,False
+21,sim,19,-1,C2 Tactical-filtered MCTS,35,0.17676169984042645,128,False,,False,128,quiet,False
+21,sim,20,1,E-0,63,0.8516795001924038,128,False,,False,128,quiet,False
+21,sim,21,-1,C2 Tactical-filtered MCTS,21,0.17808860074728727,128,False,,False,128,quiet,False
+21,sim,22,1,E-0,47,0.5294896000996232,128,False,,False,128,quiet,False
+21,sim,23,-1,C2 Tactical-filtered MCTS,79,0.0001308005303144455,0,True,unique_defense,False,128,block,True
+21,sim,24,1,E-0,107,0.4063755990937352,128,False,,False,128,quiet,False
+21,sim,25,-1,C2 Tactical-filtered MCTS,22,0.16157840006053448,128,False,,False,128,quiet,False
+21,sim,26,1,E-0,77,0.8246052004396915,128,False,,False,128,quiet,False
+21,sim,27,-1,C2 Tactical-filtered MCTS,62,0.00013149995356798172,0,True,unique_defense,False,128,block,True
+21,sim,28,1,E-0,122,0.25959440041333437,128,False,,False,128,quiet,False
+21,sim,29,-1,C2 Tactical-filtered MCTS,137,0.00013010017573833466,0,True,unique_defense,False,128,block,True
+21,sim,30,1,E-0,33,0.2877273000776768,128,False,,False,128,quiet,False
+21,sim,31,-1,C2 Tactical-filtered MCTS,34,0.17401000019162893,128,False,,False,128,quiet,False
+21,sim,32,1,E-0,19,0.2697662999853492,128,False,,False,128,quiet,False
+21,sim,33,-1,C2 Tactical-filtered MCTS,6,0.17572209984064102,128,False,,False,128,quiet,False
+21,sim,34,1,E-0,5,0.28518429957330227,128,False,,False,128,quiet,False
+21,sim,35,-1,C2 Tactical-filtered MCTS,66,0.17906180024147034,128,False,,False,128,quiet,False
+21,sim,36,1,E-0,51,0.22910180035978556,128,False,,False,128,quiet,False
+21,sim,37,-1,C2 Tactical-filtered MCTS,7,0.16386799979954958,128,False,,False,128,quiet,False
+21,sim,38,1,E-0,105,0.22493379935622215,128,False,,False,128,quiet,False
+21,sim,39,-1,C2 Tactical-filtered MCTS,120,0.16919360030442476,128,False,,False,128,quiet,False
+21,sim,40,1,E-0,17,0.2274345001205802,128,False,,False,128,quiet,False
+21,sim,41,-1,C2 Tactical-filtered MCTS,37,0.15967500023543835,128,False,,False,128,quiet,False
+21,sim,42,1,E-0,32,0.20420629996806383,128,False,,False,128,quiet,False
+21,sim,43,-1,C2 Tactical-filtered MCTS,95,0.15223699994385242,128,False,,False,128,quiet,False
+21,sim,44,1,E-0,123,0.21975020039826632,128,False,,False,128,quiet,False
+21,sim,45,-1,C2 Tactical-filtered MCTS,111,0.13209469988942146,128,False,,False,128,quiet,False
+21,sim,46,1,E-0,91,0.030689500272274017,128,False,,False,128,quiet,False
+21,sim,47,-1,C2 Tactical-filtered MCTS,139,0.00013579986989498138,0,True,multiple_threats,False,128,multiple,True
+21,sim,48,1,E-0,49,8.870009332895279e-05,0,True,immediate_win,False,128,win,True
+22,sim,2,1,C2 Tactical-filtered MCTS,48,0.18800929933786392,128,False,,False,128,quiet,False
+22,sim,3,-1,E-0,2,2.8752742996439338,128,False,,False,128,quiet,False
+22,sim,4,1,C2 Tactical-filtered MCTS,35,0.19122779928147793,128,False,,False,128,quiet,False
+22,sim,5,-1,E-0,30,1.9225671999156475,128,False,,False,128,quiet,False
+22,sim,6,1,C2 Tactical-filtered MCTS,34,0.18389299977570772,128,False,,False,128,quiet,False
+22,sim,7,-1,E-0,36,1.48880759999156,128,False,,False,128,quiet,False
+22,sim,8,1,C2 Tactical-filtered MCTS,80,0.1755654001608491,128,False,,False,128,quiet,False
+22,sim,9,-1,E-0,64,1.1866605998948216,128,False,,False,128,quiet,False
+22,sim,10,1,C2 Tactical-filtered MCTS,15,0.16150800045579672,128,False,,False,128,quiet,False
+22,sim,11,-1,E-0,50,1.0910943998023868,128,False,,False,128,quiet,False
+22,sim,12,1,C2 Tactical-filtered MCTS,79,0.15205310005694628,128,False,,False,128,quiet,False
+22,sim,13,-1,E-0,78,0.01629950013011694,128,False,,False,128,quiet,False
+22,sim,14,1,C2 Tactical-filtered MCTS,22,0.00011270027607679367,0,True,multiple_threats,False,128,multiple,True
+22,sim,15,-1,E-0,92,7.939990609884262e-05,0,True,immediate_win,False,128,win,True
+23,sim,26,1,E-0,108,0.29766720067709684,128,False,,False,128,quiet,False
+23,sim,27,-1,C2 Tactical-filtered MCTS,138,0.00015510059893131256,0,True,multiple_threats,False,128,multiple,True
+23,sim,28,1,E-0,63,8.470006287097931e-05,0,True,immediate_win,False,128,win,True
+24,sim,26,1,C2 Tactical-filtered MCTS,33,0.18033539969474077,128,False,,False,128,quiet,False
+24,sim,27,-1,E-0,108,1.171353100799024,128,False,,False,128,quiet,False
+24,sim,28,1,C2 Tactical-filtered MCTS,205,0.24527289997786283,128,False,,False,128,quiet,False
+24,sim,29,-1,E-0,141,2.218928599730134,128,False,,False,128,quiet,False
+24,sim,30,1,C2 Tactical-filtered MCTS,177,0.19945439975708723,128,False,,False,128,quiet,False
+24,sim,31,-1,E-0,81,1.5296118995174766,128,False,,False,128,quiet,False
+24,sim,32,1,C2 Tactical-filtered MCTS,21,0.210262400098145,128,False,,False,128,quiet,False
+24,sim,33,-1,E-0,96,0.05534480046480894,128,False,,False,128,quiet,False
+24,sim,34,1,C2 Tactical-filtered MCTS,36,0.00017150025814771652,0,True,multiple_threats,False,128,multiple,True
+24,sim,35,-1,E-0,111,8.79000872373581e-05,0,True,immediate_win,False,128,win,True
+25,sim,6,1,E-0,126,2.1859581004828215,128,False,,False,128,quiet,False
+25,sim,7,-1,O-1000,43,2.182142499834299,128,False,,False,128,quiet,False
+25,sim,8,1,E-0,129,0.02532800007611513,128,False,,False,128,quiet,False
+25,sim,9,-1,O-1000,9,1.87912239972502,128,False,,False,128,multiple,False
+25,sim,10,1,E-0,130,9.29003581404686e-05,0,True,immediate_win,False,128,win,True
+26,sim,6,1,O-1000,126,2.894271000288427,128,False,,False,128,quiet,False
+26,sim,7,-1,E-0,125,1.384038900025189,128,False,,False,128,quiet,False
+26,sim,8,1,O-1000,142,1.894850400276482,128,False,,False,128,quiet,False
+26,sim,9,-1,E-0,97,1.0704447999596596,128,False,,False,128,quiet,False
+26,sim,10,1,O-1000,141,1.6255040997639298,128,False,,False,128,quiet,False
+26,sim,11,-1,E-0,83,0.06211919989436865,128,False,,False,128,quiet,False
+26,sim,12,1,O-1000,143,1.2846080996096134,128,False,,False,128,multiple,False
+26,sim,13,-1,E-0,139,8.819997310638428e-05,0,True,immediate_win,False,128,win,True
+27,sim,2,1,E-0,15,2.886010500602424,128,False,,False,128,quiet,False
+27,sim,3,-1,O-1000,31,2.115098999813199,128,False,,False,128,quiet,False
+27,sim,4,1,E-0,1,1.7102878000587225,128,False,,False,128,quiet,False
+27,sim,5,-1,O-1000,32,1.582650700584054,128,False,,False,128,quiet,False
+27,sim,6,1,E-0,33,1.6184181002900004,128,False,,False,128,quiet,False
+27,sim,7,-1,O-1000,17,1.4902903996407986,128,False,,False,128,quiet,False
+27,sim,8,1,E-0,49,1.3092841999605298,128,False,,False,128,quiet,False
+27,sim,9,-1,O-1000,47,1.0885806996375322,128,False,,False,128,quiet,False
+27,sim,10,1,E-0,77,0.689495399594307,128,False,,False,128,quiet,False
+27,sim,11,-1,O-1000,46,1.03991930000484,128,False,,False,128,quiet,False
+27,sim,12,1,E-0,63,0.6230616001412272,128,False,,False,128,quiet,False
+27,sim,13,-1,O-1000,48,0.9349466003477573,128,False,,False,128,quiet,False
+27,sim,14,1,E-0,91,0.023464499972760677,128,False,,False,128,quiet,False
+27,sim,15,-1,O-1000,34,0.5298714004456997,128,False,,False,128,multiple,False
+27,sim,16,1,E-0,35,9.180046617984772e-05,0,True,immediate_win,False,128,win,True
+28,sim,2,1,O-1000,32,2.894516199827194,128,False,,False,128,quiet,False
+28,sim,3,-1,E-0,2,2.1031853007152677,128,False,,False,128,quiet,False
+28,sim,4,1,O-1000,17,1.7168836006894708,128,False,,False,128,quiet,False
+28,sim,5,-1,E-0,30,1.5762217994779348,128,False,,False,128,quiet,False
+28,sim,6,1,O-1000,31,1.624770199880004,128,False,,False,128,quiet,False
+28,sim,7,-1,E-0,3,1.4818485006690025,128,False,,False,128,quiet,False
+28,sim,8,1,O-1000,33,1.3168409997597337,128,False,,False,128,quiet,False
+28,sim,9,-1,E-0,4,0.8921063002198935,128,False,,False,128,quiet,False
+28,sim,10,1,O-1000,18,1.1005881996825337,128,False,,False,128,quiet,False
+28,sim,11,-1,E-0,5,0.019932899624109268,128,False,,False,128,quiet,False
+28,sim,12,1,O-1000,6,0.4500500997528434,128,False,,False,128,multiple,True
+28,sim,13,-1,E-0,1,9.0000219643116e-05,0,True,immediate_win,False,128,win,True
+29,sim,26,1,E-0,108,0.1325048003345728,128,False,,False,128,quiet,False
+29,sim,27,-1,O-1000,132,2.7865985995158553,128,False,,False,128,multiple,False
+29,sim,28,1,E-0,138,9.750016033649445e-05,0,True,immediate_win,False,128,win,True
+30,sim,26,1,O-1000,77,2.8945709001272917,128,False,,False,128,quiet,False
+30,sim,27,-1,E-0,79,8.5500068962574e-05,0,True,unique_defense,False,128,block,True
+30,sim,28,1,O-1000,92,2.1063982993364334,128,False,,False,128,quiet,False
+30,sim,29,-1,E-0,108,1.0079708993434906,128,False,,False,128,quiet,False
+30,sim,30,1,O-1000,62,1.411931300535798,128,False,,False,128,quiet,False
+30,sim,31,-1,E-0,94,1.1010560998693109,128,False,,False,128,quiet,False
+30,sim,32,1,O-1000,63,1.63355159945786,128,False,,False,128,quiet,False
+30,sim,33,-1,E-0,80,0.041312700137495995,128,False,,False,128,quiet,False
+30,sim,34,1,O-1000,61,1.4216531002894044,128,False,,False,128,multiple,False
+30,sim,35,-1,E-0,122,0.00010189972817897797,0,True,immediate_win,False,128,win,True
+31,sim,6,1,E-0,126,2.1880804002285004,128,False,,False,128,quiet,False
+31,sim,7,-1,O-4000,31,2.182028600014746,128,False,,False,128,quiet,False
+31,sim,8,1,E-0,129,0.024123400449752808,128,False,,False,128,quiet,False
+31,sim,9,-1,O-4000,3,1.9105273000895977,128,False,,False,128,multiple,False
+31,sim,10,1,E-0,130,0.00010220054537057877,0,True,immediate_win,False,128,win,True
+32,sim,6,1,O-4000,142,2.897081599570811,128,False,,False,128,quiet,False
+32,sim,7,-1,E-0,97,1.254224699921906,128,False,,False,128,quiet,False
+32,sim,8,1,O-4000,143,1.891988200135529,128,False,,False,128,quiet,False
+32,sim,9,-1,E-0,81,0.9415765004232526,128,False,,False,128,quiet,False
+32,sim,10,1,O-4000,126,1.5849383007735014,128,False,,False,128,quiet,False
+32,sim,11,-1,E-0,66,0.04765059985220432,128,False,,False,128,quiet,False
+32,sim,12,1,O-4000,141,1.334222599864006,128,False,,False,128,block,False
+32,sim,13,-1,E-0,51,8.719973266124725e-05,0,True,immediate_win,False,128,win,True
+33,sim,2,1,E-0,15,2.885644900612533,128,False,,False,128,quiet,False
+33,sim,3,-1,O-4000,31,2.117819699458778,128,False,,False,128,quiet,False
+33,sim,4,1,E-0,1,1.7075717998668551,128,False,,False,128,quiet,False
+33,sim,5,-1,O-4000,32,1.5846730004996061,128,False,,False,128,quiet,False
+33,sim,6,1,E-0,33,1.6164064006879926,128,False,,False,128,quiet,False
+33,sim,7,-1,O-4000,17,1.4875125996768475,128,False,,False,128,quiet,False
+33,sim,8,1,E-0,49,1.3113626996055245,128,False,,False,128,quiet,False
+33,sim,9,-1,O-4000,47,1.086553799919784,128,False,,False,128,quiet,False
+33,sim,10,1,E-0,77,0.6914710002020001,128,False,,False,128,quiet,False
+33,sim,11,-1,O-4000,46,1.042539999820292,128,False,,False,128,quiet,False
+33,sim,12,1,E-0,63,0.621319399215281,128,False,,False,128,quiet,False
+33,sim,13,-1,O-4000,48,0.9370996998623013,128,False,,False,128,quiet,False
+33,sim,14,1,E-0,91,0.021055099554359913,128,False,,False,128,quiet,False
+33,sim,15,-1,O-4000,62,0.4327523997053504,128,False,,False,128,multiple,False
+33,sim,16,1,E-0,35,9.750016033649445e-05,0,True,immediate_win,False,128,win,True
+34,sim,2,1,O-4000,32,2.8973310003057122,128,False,,False,128,quiet,False
+34,sim,3,-1,E-0,2,2.1000252002850175,128,False,,False,128,quiet,False
+34,sim,4,1,O-4000,17,1.7189007000997663,128,False,,False,128,quiet,False
+34,sim,5,-1,E-0,30,1.5741499001160264,128,False,,False,128,quiet,False
+34,sim,6,1,O-4000,33,1.6273282999172807,128,False,,False,128,quiet,False
+34,sim,7,-1,E-0,1,1.4460698002949357,128,False,,False,128,quiet,False
+34,sim,8,1,O-4000,18,1.3375101992860436,128,False,,False,128,quiet,False
+34,sim,9,-1,E-0,3,1.0549215003848076,128,False,,False,128,quiet,False
+34,sim,10,1,O-4000,31,1.1085724998265505,128,False,,False,128,quiet,False
+34,sim,11,-1,E-0,4,0.9160853000357747,128,False,,False,128,quiet,False
+34,sim,12,1,O-4000,47,0.30174180027097464,128,False,,False,128,block,False
+34,sim,13,-1,E-0,5,9.689945727586746e-05,0,True,immediate_win,False,128,win,True
+35,sim,26,1,E-0,108,0.14040900021791458,128,False,,False,128,quiet,False
+35,sim,27,-1,O-4000,52,2.807452299632132,128,False,,False,128,multiple,False
+35,sim,28,1,E-0,138,9.840074926614761e-05,0,True,immediate_win,False,128,win,True
+36,sim,26,1,O-4000,77,2.8973891008645296,128,False,,False,128,quiet,False
+36,sim,27,-1,E-0,79,8.529983460903168e-05,0,True,unique_defense,False,128,block,True
+36,sim,28,1,O-4000,92,2.1059336001053452,128,False,,False,128,quiet,False
+36,sim,29,-1,E-0,108,1.0056587997823954,128,False,,False,128,quiet,False
+36,sim,30,1,O-4000,62,1.4143542004749179,128,False,,False,128,quiet,False
+36,sim,31,-1,E-0,94,1.0983305992558599,128,False,,False,128,quiet,False
+36,sim,32,1,O-4000,61,1.6356602003797889,128,False,,False,128,quiet,False
+36,sim,33,-1,E-0,80,0.028470899909734726,128,False,,False,128,quiet,False
+36,sim,34,1,O-4000,63,1.502577199600637,128,False,,False,128,multiple,False
+36,sim,35,-1,E-0,122,0.00010110065340995789,0,True,immediate_win,False,128,win,True
+37,sim,6,1,E-0,126,2.187903200276196,128,False,,False,128,quiet,False
+37,sim,7,-1,DDQN,125,0.0017031999304890633,0,False,,False,0,quiet,False
+37,sim,8,1,E-0,129,2.0282968999817967,128,False,,False,128,quiet,False
+37,sim,9,-1,DDQN,130,0.0017240000888705254,0,False,,False,0,block,True
+37,sim,10,1,E-0,98,1.58536840043962,128,False,,False,128,quiet,False
+37,sim,11,-1,DDQN,140,0.0019846996292471886,0,False,,False,0,quiet,False
+37,sim,12,1,E-0,84,1.2044809991493821,128,False,,False,128,quiet,False
+37,sim,13,-1,DDQN,70,0.0017152000218629837,0,False,,False,0,block,True
+37,sim,14,1,E-0,142,1.256594500504434,128,False,,False,128,quiet,False
+37,sim,15,-1,DDQN,97,0.0017640991136431694,0,False,,False,0,quiet,False
+37,sim,16,1,E-0,157,1.1336107002571225,128,False,,False,128,quiet,False
+37,sim,17,-1,DDQN,172,0.0016719000414013863,0,False,,False,0,block,True
+37,sim,18,1,E-0,83,1.1112377997487783,128,False,,False,128,quiet,False
+37,sim,19,-1,DDQN,139,0.002077300101518631,0,False,,False,0,quiet,False
+37,sim,20,1,E-0,153,9.190011769533157e-05,0,True,unique_defense,False,128,block,True
+37,sim,21,-1,DDQN,110,0.0018945997580885887,0,False,,False,0,quiet,False
+37,sim,22,1,E-0,155,0.935912599787116,128,False,,False,128,quiet,False
+37,sim,23,-1,DDQN,124,0.002032400108873844,0,False,,False,0,quiet,False
+37,sim,24,1,E-0,156,0.07979770004749298,128,False,,False,128,quiet,False
+37,sim,25,-1,DDQN,154,0.0016189999878406525,0,False,,False,0,block,True
+37,sim,26,1,E-0,114,0.039289199747145176,128,False,,False,128,quiet,False
+37,sim,27,-1,DDQN,123,0.0015994999557733536,0,False,,False,0,multiple,False
+37,sim,28,1,E-0,170,9.560026228427887e-05,0,True,immediate_win,False,128,win,True
+38,sim,6,1,DDQN,142,0.002162800170481205,0,False,,False,0,quiet,False
+38,sim,7,-1,E-0,97,1.4779195999726653,128,False,,False,128,quiet,False
+38,sim,8,1,DDQN,156,0.001969299279153347,0,False,,False,0,quiet,False
+38,sim,9,-1,E-0,114,1.805032200179994,128,False,,False,128,quiet,False
+38,sim,10,1,DDQN,157,0.0016812002286314964,0,False,,False,0,quiet,False
+38,sim,11,-1,E-0,172,9.050033986568451e-05,0,True,unique_defense,False,128,block,True
+38,sim,12,1,DDQN,125,0.0015749000012874603,0,False,,False,0,quiet,False
+38,sim,13,-1,E-0,129,1.0307269003242254,128,False,,False,128,quiet,False
+38,sim,14,1,DDQN,126,0.0017218999564647675,0,False,,False,0,quiet,False
+38,sim,15,-1,E-0,124,9.059999138116837e-05,0,True,unique_defense,False,128,block,True
+38,sim,16,1,DDQN,170,0.001610100269317627,0,False,,False,0,quiet,False
+38,sim,17,-1,E-0,184,8.719973266124725e-05,0,True,unique_defense,False,128,block,True
+38,sim,18,1,DDQN,81,0.0015668002888560295,0,False,,False,0,quiet,False
+38,sim,19,-1,E-0,99,1.3300974005833268,128,False,,False,128,quiet,False
+38,sim,20,1,DDQN,98,0.001710999757051468,0,False,,False,0,quiet,False
+38,sim,21,-1,E-0,84,0.014871000312268734,128,False,,False,128,quiet,False
+38,sim,22,1,DDQN,155,0.001789400354027748,0,False,,False,0,multiple,False
+38,sim,23,-1,E-0,144,9.959936141967773e-05,0,True,immediate_win,False,128,win,True
+39,sim,2,1,E-0,15,2.88333179987967,128,False,,False,128,quiet,False
+39,sim,3,-1,DDQN,48,0.0022554993629455566,0,False,,False,0,quiet,False
+39,sim,4,1,E-0,30,2.1034702993929386,128,False,,False,128,quiet,False
+39,sim,5,-1,DDQN,60,0.0022815996780991554,0,False,,False,0,quiet,False
+39,sim,6,1,E-0,45,1.7118151998147368,128,False,,False,128,quiet,False
+39,sim,7,-1,DDQN,62,0.001824299804866314,0,False,,False,0,quiet,False
+39,sim,8,1,E-0,75,1.306590300053358,128,False,,False,128,quiet,False
+39,sim,9,-1,DDQN,64,0.0018787998706102371,0,False,,False,0,quiet,False
+39,sim,10,1,E-0,90,1.7602557996287942,128,False,,False,128,quiet,False
+39,sim,11,-1,DDQN,63,0.0016756001859903336,0,False,,False,0,quiet,False
+39,sim,12,1,E-0,61,8.819997310638428e-05,0,True,unique_defense,False,128,block,True
+39,sim,13,-1,DDQN,32,0.001572299748659134,0,False,,False,0,quiet,False
+39,sim,14,1,E-0,80,8.51992517709732e-05,0,True,unique_defense,False,128,block,True
+39,sim,15,-1,DDQN,33,0.0015588002279400826,0,False,,False,0,quiet,False
+39,sim,16,1,E-0,78,0.8733008997514844,128,False,,False,128,quiet,False
+39,sim,17,-1,DDQN,18,0.001952500082552433,0,False,,False,0,quiet,False
+39,sim,18,1,E-0,3,9.270012378692627e-05,0,True,unique_defense,False,128,block,True
+39,sim,19,-1,DDQN,65,0.0018787998706102371,0,False,,False,0,quiet,False
+39,sim,20,1,E-0,66,8.719973266124725e-05,0,True,unique_defense,False,128,block,True
+39,sim,21,-1,DDQN,49,0.0019805002957582474,0,False,,False,0,quiet,False
+39,sim,22,1,E-0,81,0.9712454993277788,128,False,,False,128,quiet,False
+39,sim,23,-1,DDQN,17,0.0018067993223667145,0,False,,False,0,quiet,False
+39,sim,24,1,E-0,1,9.470060467720032e-05,0,True,unique_defense,False,128,block,True
+39,sim,25,-1,DDQN,47,0.00157180055975914,0,False,,False,0,quiet,False
+39,sim,26,1,E-0,2,8.950009942054749e-05,0,True,multiple_threats,False,128,multiple,True
+39,sim,27,-1,DDQN,77,0.001658800058066845,0,False,,False,0,win,True
+40,sim,2,1,DDQN,83,0.0017186002805829048,0,False,,False,0,quiet,False
+40,sim,3,-1,E-0,32,2.88418519962579,128,False,,False,128,quiet,False
+40,sim,4,1,DDQN,84,0.0017007002606987953,0,False,,False,0,quiet,False
+40,sim,5,-1,E-0,48,2.104090799577534,128,False,,False,128,quiet,False
+40,sim,6,1,DDQN,99,0.0017009004950523376,0,False,,False,0,quiet,False
+40,sim,7,-1,E-0,64,1.7119413008913398,128,False,,False,128,quiet,False
+40,sim,8,1,DDQN,80,0.001617499627172947,0,False,,False,0,block,True
+40,sim,9,-1,E-0,82,1.5777779007330537,128,False,,False,128,quiet,False
+40,sim,10,1,DDQN,98,0.0016906000673770905,0,False,,False,0,quiet,False
+40,sim,11,-1,E-0,34,1.619493399746716,128,False,,False,128,quiet,False
+40,sim,12,1,DDQN,69,0.0019720997661352158,0,False,,False,0,quiet,False
+40,sim,13,-1,E-0,54,0.812075899913907,128,False,,False,128,quiet,False
+40,sim,14,1,DDQN,97,0.0016387002542614937,0,False,,False,0,quiet,False
+40,sim,15,-1,E-0,96,0.9564028000459075,128,False,,False,128,quiet,False
+40,sim,16,1,DDQN,68,0.001975500024855137,0,False,,False,0,quiet,False
+40,sim,17,-1,E-0,53,0.8337540002539754,128,False,,False,128,quiet,False
+40,sim,18,1,DDQN,128,0.001639300025999546,0,False,,False,0,quiet,False
+40,sim,19,-1,E-0,113,9.050033986568451e-05,0,True,unique_defense,False,128,block,True
+40,sim,20,1,DDQN,41,0.0015527000650763512,0,False,,False,0,quiet,False
+40,sim,21,-1,E-0,55,8.579995483160019e-05,0,True,unique_defense,False,128,block,True
+40,sim,22,1,DDQN,114,0.0015460001304745674,0,False,,False,0,quiet,False
+40,sim,23,-1,E-0,129,8.970033377408981e-05,0,True,unique_defense,False,128,block,True
+40,sim,24,1,DDQN,100,0.0017049992457032204,0,False,,False,0,quiet,False
+40,sim,25,-1,E-0,101,8.830055594444275e-05,0,True,unique_defense,False,128,block,True
+40,sim,26,1,DDQN,72,0.0015452997758984566,0,False,,False,0,quiet,False
+40,sim,27,-1,E-0,86,8.770078420639038e-05,0,True,unique_defense,False,128,block,True
+40,sim,28,1,DDQN,52,0.0015357006341218948,0,False,,False,0,quiet,False
+40,sim,29,-1,E-0,36,8.639972656965256e-05,0,True,multiple_threats,False,128,multiple,True
+40,sim,30,1,DDQN,116,0.0015352005138993263,0,False,,False,0,win,True
+41,sim,26,1,E-0,108,0.14452339988201857,128,False,,False,128,quiet,False
+41,sim,27,-1,DDQN,79,0.0018812008202075958,0,False,,False,0,multiple,False
+41,sim,28,1,E-0,138,9.66005027294159e-05,0,True,immediate_win,False,128,win,True
+42,sim,26,1,DDQN,77,0.0016230996698141098,0,False,,False,0,quiet,False
+42,sim,27,-1,E-0,79,8.989963680505753e-05,0,True,unique_defense,False,128,block,True
+42,sim,28,1,DDQN,108,0.0015703998506069183,0,False,,False,0,quiet,False
+42,sim,29,-1,E-0,63,8.92002135515213e-05,0,True,multiple_threats,False,128,multiple,True
+42,sim,30,1,DDQN,138,0.0015588998794555664,0,False,,False,0,win,True
+43,sim,6,1,E-1000,126,2.628162399865687,128,False,,False,128,quiet,False
+43,sim,7,-1,Random,38,5.8200210332870483e-05,0,False,,False,0,quiet,False
+43,sim,8,1,E-1000,125,0.16859089955687523,128,False,,False,128,quiet,False
+43,sim,9,-1,Random,5,5.630031228065491e-05,0,False,,False,0,multiple,False
+43,sim,10,1,E-1000,129,8.089933544397354e-05,0,True,immediate_win,False,128,win,True
+44,sim,6,1,Random,144,6.979983299970627e-05,0,False,,False,0,quiet,False
+44,sim,7,-1,E-1000,126,2.8596729999408126,128,False,,False,128,quiet,False
+44,sim,8,1,Random,104,5.829986184835434e-05,0,False,,False,0,quiet,False
+44,sim,9,-1,E-1000,81,0.017091100104153156,128,False,,False,128,quiet,False
+44,sim,10,1,Random,146,5.4200179874897e-05,0,False,,False,0,multiple,False
+44,sim,11,-1,E-1000,66,8.170027285814285e-05,0,True,immediate_win,False,128,win,True
+45,sim,2,1,E-1000,31,2.89606780000031,128,False,,False,128,quiet,False
+45,sim,3,-1,Random,147,5.71003183722496e-05,0,False,,False,0,quiet,False
+45,sim,4,1,E-1000,47,2.561504799872637,128,False,,False,128,quiet,False
+45,sim,5,-1,Random,197,5.959998816251755e-05,0,False,,False,0,quiet,False
+45,sim,6,1,E-1000,63,1.7684834999963641,128,False,,False,128,quiet,False
+45,sim,7,-1,Random,113,5.719996988773346e-05,0,False,,False,0,quiet,False
+45,sim,8,1,E-1000,79,0.2677707998082042,128,False,,False,128,quiet,False
+45,sim,9,-1,Random,13,5.550030618906021e-05,0,False,,False,0,multiple,False
+45,sim,10,1,E-1000,95,8.819997310638428e-05,0,True,immediate_win,False,128,win,True
+46,sim,2,1,Random,206,5.450006574392319e-05,0,False,,False,0,quiet,False
+46,sim,3,-1,E-1000,31,2.896403799764812,128,False,,False,128,quiet,False
+46,sim,4,1,Random,170,5.3999945521354675e-05,0,False,,False,0,quiet,False
+46,sim,5,-1,E-1000,46,2.528112900443375,128,False,,False,128,quiet,False
+46,sim,6,1,Random,152,5.840044468641281e-05,0,False,,False,0,quiet,False
+46,sim,7,-1,E-1000,61,0.4615122005343437,128,False,,False,128,quiet,False
+46,sim,8,1,Random,4,5.680043250322342e-05,0,False,,False,0,multiple,False
+46,sim,9,-1,E-1000,1,8.609984070062637e-05,0,True,immediate_win,False,128,win,True
+47,sim,26,1,E-1000,108,0.719085699878633,128,False,,False,128,quiet,False
+47,sim,27,-1,Random,132,5.6399963796138763e-05,0,False,,False,0,multiple,False
+47,sim,28,1,E-1000,138,9.439978748559952e-05,0,True,immediate_win,False,128,win,True
+48,sim,26,1,Random,81,5.2900053560733795e-05,0,False,,False,0,quiet,False
+48,sim,27,-1,E-1000,108,2.564178199507296,128,False,,False,128,quiet,False
+48,sim,28,1,Random,128,5.4700300097465515e-05,0,False,,False,0,quiet,False
+48,sim,29,-1,E-1000,67,2.608055899851024,128,False,,False,128,quiet,False
+48,sim,30,1,Random,212,5.5400654673576355e-05,0,False,,False,0,quiet,False
+48,sim,31,-1,E-1000,19,0.017317499965429306,128,False,,False,128,quiet,False
+48,sim,32,1,Random,111,5.2900053560733795e-05,0,False,,False,0,multiple,False
+48,sim,33,-1,E-1000,83,9.329989552497864e-05,0,True,immediate_win,False,128,win,True
+49,sim,6,1,E-1000,126,2.6282673999667168,128,False,,False,128,quiet,False
+49,sim,7,-1,Tactical,97,0.0002902001142501831,0,False,,False,0,quiet,False
+49,sim,8,1,E-1000,125,0.19986480008810759,128,False,,False,128,quiet,False
+49,sim,9,-1,Tactical,129,0.00028929952532052994,0,False,,False,0,multiple,True
+49,sim,10,1,E-1000,124,8.070003241300583e-05,0,True,immediate_win,False,128,win,True
+50,sim,6,1,Tactical,97,0.00029410049319267273,0,False,,False,0,quiet,False
+50,sim,7,-1,E-1000,142,2.5501455003395677,128,False,,False,128,quiet,False
+50,sim,8,1,Tactical,82,0.0003043999895453453,0,False,,False,0,quiet,False
+50,sim,9,-1,E-1000,67,8.360017091035843e-05,0,True,unique_defense,False,128,block,True
+50,sim,10,1,Tactical,98,0.00027250032871961594,0,False,,False,0,quiet,False
+50,sim,11,-1,E-1000,126,2.703019100241363,128,False,,False,128,quiet,False
+50,sim,12,1,Tactical,110,0.00031529925763607025,0,False,,False,0,quiet,False
+50,sim,13,-1,E-1000,81,0.05261640064418316,128,False,,False,128,quiet,False
+50,sim,14,1,Tactical,141,0.00024690013378858566,0,False,,False,0,multiple,True
+50,sim,15,-1,E-1000,66,8.520018309354782e-05,0,True,immediate_win,False,128,win,True
+51,sim,2,1,E-1000,31,2.8960194000974298,128,False,,False,128,quiet,False
+51,sim,3,-1,Tactical,63,0.0002586003392934799,0,False,,False,0,quiet,False
+51,sim,4,1,E-1000,32,2.560938000679016,128,False,,False,128,quiet,False
+51,sim,5,-1,Tactical,95,0.00028800033032894135,0,False,,False,0,quiet,False
+51,sim,6,1,E-1000,33,1.7562130996957421,128,False,,False,128,quiet,False
+51,sim,7,-1,Tactical,112,0.0003148997202515602,0,False,,False,0,quiet,False
+51,sim,8,1,E-1000,34,0.3596027996391058,128,False,,False,128,quiet,False
+51,sim,9,-1,Tactical,35,0.00025319959968328476,0,False,,False,0,multiple,True
+51,sim,10,1,E-1000,30,8.650030940771103e-05,0,True,immediate_win,False,128,win,True
+52,sim,2,1,Tactical,48,0.00023430027067661285,0,False,,False,0,quiet,False
+52,sim,3,-1,E-1000,31,2.8963533993810415,128,False,,False,128,quiet,False
+52,sim,4,1,Tactical,80,0.00025620032101869583,0,False,,False,0,quiet,False
+52,sim,5,-1,E-1000,46,2.4947920003905892,128,False,,False,128,quiet,False
+52,sim,6,1,Tactical,112,0.00030010007321834564,0,False,,False,0,quiet,False
+52,sim,7,-1,E-1000,61,0.464113200083375,128,False,,False,128,quiet,False
+52,sim,8,1,Tactical,76,0.00028750021010637283,0,False,,False,0,multiple,True
+52,sim,9,-1,E-1000,1,8.070003241300583e-05,0,True,immediate_win,False,128,win,True
+53,sim,26,1,E-1000,108,0.7503682002425194,128,False,,False,128,quiet,False
+53,sim,27,-1,Tactical,138,0.00028799939900636673,0,False,,False,0,multiple,True
+53,sim,28,1,E-1000,63,9.350012987852097e-05,0,True,immediate_win,False,128,win,True
+54,sim,26,1,Tactical,97,0.00040189921855926514,0,False,,False,0,quiet,False
+54,sim,27,-1,E-1000,108,2.1036623008549213,128,False,,False,128,quiet,False
+54,sim,28,1,Tactical,112,0.00044740084558725357,0,False,,False,0,quiet,False
+54,sim,29,-1,E-1000,36,2.9003758002072573,128,False,,False,128,quiet,False
+54,sim,30,1,Tactical,111,0.0004949001595377922,0,False,,False,0,quiet,False
+54,sim,31,-1,E-1000,21,0.27498200070112944,128,False,,False,128,quiet,False
+54,sim,32,1,Tactical,81,0.0003616996109485626,0,False,,False,0,multiple,True
+54,sim,33,-1,E-1000,6,9.37003642320633e-05,0,True,immediate_win,False,128,win,True
+55,sim,6,1,E-1000,126,2.627775000408292,128,False,,False,128,quiet,False
+55,sim,7,-1,Pattern Heuristic,125,0.007722499780356884,0,False,,False,0,quiet,False
+55,sim,8,1,E-1000,144,2.732725399546325,128,False,,False,128,quiet,False
+55,sim,9,-1,Pattern Heuristic,97,0.01039199996739626,0,False,,False,0,quiet,False
+55,sim,10,1,E-1000,129,1.7037226995453238,128,False,,False,128,quiet,False
+55,sim,11,-1,Pattern Heuristic,130,0.0004721991717815399,0,False,,False,0,block,True
+55,sim,12,1,E-1000,139,1.2885285001248121,128,False,,False,128,quiet,False
+55,sim,13,-1,Pattern Heuristic,83,0.01246500015258789,0,False,,False,0,quiet,False
+55,sim,14,1,E-1000,69,9.110011160373688e-05,0,True,unique_defense,False,128,block,True
+55,sim,15,-1,Pattern Heuristic,98,0.014551499858498573,0,False,,False,0,quiet,False
+55,sim,16,1,E-1000,160,1.266270199790597,128,False,,False,128,quiet,False
+55,sim,17,-1,Pattern Heuristic,176,0.0004626000300049782,0,False,,False,0,block,True
+55,sim,18,1,E-1000,95,1.2952189007773995,128,False,,False,128,quiet,False
+55,sim,19,-1,Pattern Heuristic,99,0.017258500680327415,0,False,,False,0,quiet,False
+55,sim,20,1,E-1000,100,0.00010189972817897797,0,True,unique_defense,False,128,block,True
+55,sim,21,-1,Pattern Heuristic,68,0.016792300157248974,0,False,,False,0,quiet,False
+55,sim,22,1,E-1000,53,9.479932487010956e-05,0,True,unique_defense,False,128,block,True
+55,sim,23,-1,Pattern Heuristic,82,0.01769229955971241,0,False,,False,0,quiet,False
+55,sim,24,1,E-1000,81,0.9917158000171185,128,False,,False,128,quiet,False
+55,sim,25,-1,Pattern Heuristic,114,0.019616900011897087,0,False,,False,0,quiet,False
+55,sim,26,1,E-1000,66,0.00010169949382543564,0,True,multiple_threats,False,128,multiple,True
+55,sim,27,-1,Pattern Heuristic,146,0.0002749999985098839,0,False,,False,0,win,True
+56,sim,6,1,Pattern Heuristic,126,0.007515899837017059,0,False,,False,0,quiet,False
+56,sim,7,-1,E-1000,129,2.304009700194001,128,False,,False,128,quiet,False
+56,sim,8,1,Pattern Heuristic,125,0.008717100135982037,0,False,,False,0,quiet,False
+56,sim,9,-1,E-1000,124,9.17995348572731e-05,0,True,unique_defense,False,128,block,True
+56,sim,10,1,Pattern Heuristic,142,0.010041000321507454,0,False,,False,0,quiet,False
+56,sim,11,-1,E-1000,97,2.689658200368285,128,False,,False,128,quiet,False
+56,sim,12,1,Pattern Heuristic,157,0.05183809995651245,0,False,,False,0,quiet,False
+56,sim,13,-1,E-1000,172,0.0001343991607427597,0,True,unique_defense,False,128,block,True
+56,sim,14,1,Pattern Heuristic,141,0.012360800057649612,0,False,,False,0,quiet,False
+56,sim,15,-1,E-1000,81,0.020367499440908432,128,False,,False,128,quiet,False
+56,sim,16,1,Pattern Heuristic,65,0.0008135996758937836,0,False,,False,0,multiple,True
+56,sim,17,-1,E-1000,145,9.33995470404625e-05,0,True,immediate_win,False,128,win,True
+57,sim,2,1,E-1000,31,2.8890130007639527,128,False,,False,128,quiet,False
+57,sim,3,-1,Pattern Heuristic,17,0.00335719995200634,0,False,,False,0,quiet,False
+57,sim,4,1,E-1000,18,2.5580556001514196,128,False,,False,128,quiet,False
+57,sim,5,-1,Pattern Heuristic,33,0.0044735996052622795,0,False,,False,0,quiet,False
+57,sim,6,1,E-1000,49,1.9977730000391603,128,False,,False,128,quiet,False
+57,sim,7,-1,Pattern Heuristic,34,0.006072700023651123,0,False,,False,0,quiet,False
+57,sim,8,1,E-1000,35,1.129679499194026,128,False,,False,128,quiet,False
+57,sim,9,-1,Pattern Heuristic,21,0.006827300414443016,0,False,,False,0,quiet,False
+57,sim,10,1,E-1000,63,1.2935526994988322,128,False,,False,128,quiet,False
+57,sim,11,-1,Pattern Heuristic,20,0.008504499681293964,0,False,,False,0,quiet,False
+57,sim,12,1,E-1000,77,1.2819103999063373,128,False,,False,128,quiet,False
+57,sim,13,-1,Pattern Heuristic,91,0.000494600273668766,0,False,,False,0,block,True
+57,sim,14,1,E-1000,47,0.9973777001723647,128,False,,False,128,quiet,False
+57,sim,15,-1,Pattern Heuristic,95,0.010213200002908707,0,False,,False,0,quiet,False
+57,sim,16,1,E-1000,79,1.0760129997506738,128,False,,False,128,quiet,False
+57,sim,17,-1,Pattern Heuristic,15,0.0005243001505732536,0,False,,False,0,block,True
+57,sim,18,1,E-1000,48,0.8347394000738859,128,False,,False,128,quiet,False
+57,sim,19,-1,Pattern Heuristic,50,0.0113040991127491,0,False,,False,0,quiet,False
+57,sim,20,1,E-1000,78,0.2885750001296401,128,False,,False,128,quiet,False
+57,sim,21,-1,Pattern Heuristic,80,0.010720199905335903,0,False,,False,0,quiet,False
+57,sim,22,1,E-1000,93,0.2596359997987747,128,False,,False,128,quiet,False
+57,sim,23,-1,Pattern Heuristic,108,0.0005334997549653053,0,False,,False,0,block,True
+57,sim,24,1,E-1000,65,0.2510435003787279,128,False,,False,128,quiet,False
+57,sim,25,-1,Pattern Heuristic,107,0.011145600117743015,0,False,,False,0,quiet,False
+57,sim,26,1,E-1000,81,0.2501385994255543,128,False,,False,128,quiet,False
+57,sim,27,-1,Pattern Heuristic,122,0.012066599912941456,0,False,,False,0,quiet,False
+57,sim,28,1,E-1000,76,0.27371850050985813,128,False,,False,128,quiet,False
+57,sim,29,-1,Pattern Heuristic,75,0.0005537997931241989,0,False,,False,0,block,True
+57,sim,30,1,E-1000,45,0.27045479975640774,128,False,,False,128,quiet,False
+57,sim,31,-1,Pattern Heuristic,46,0.0005492996424436569,0,False,,False,0,block,True
+57,sim,32,1,E-1000,109,0.2408475996926427,128,False,,False,128,quiet,False
+57,sim,33,-1,Pattern Heuristic,61,0.0005455994978547096,0,False,,False,0,block,True
+57,sim,34,1,E-1000,125,0.2139474991708994,128,False,,False,128,quiet,False
+57,sim,35,-1,Pattern Heuristic,141,0.0005309991538524628,0,False,,False,0,block,True
+57,sim,36,1,E-1000,136,0.2239052001386881,128,False,,False,128,quiet,False
+57,sim,37,-1,Pattern Heuristic,66,0.014642300084233284,0,False,,False,0,quiet,False
+57,sim,38,1,E-1000,94,9.830016642808914e-05,0,True,unique_defense,False,128,block,True
+57,sim,39,-1,Pattern Heuristic,64,0.0004872996360063553,0,False,,False,0,block,True
+57,sim,40,1,E-1000,97,0.056368100456893444,128,False,,False,128,quiet,False
+57,sim,41,-1,Pattern Heuristic,113,0.0005312003195285797,0,False,,False,0,block,True
+57,sim,42,1,E-1000,139,0.03533049952238798,128,False,,False,128,quiet,False
+57,sim,43,-1,Pattern Heuristic,124,0.0005409996956586838,0,False,,False,0,block,True
+57,sim,44,1,E-1000,111,0.016654799692332745,128,False,,False,128,quiet,False
+57,sim,45,-1,Pattern Heuristic,83,0.0006927000358700752,0,False,,False,0,multiple,True
+57,sim,46,1,E-1000,153,9.58004966378212e-05,0,True,immediate_win,False,128,win,True
+58,sim,2,1,Pattern Heuristic,48,0.0025905007496476173,0,False,,False,0,quiet,False
+58,sim,3,-1,E-1000,31,2.8900737008079886,128,False,,False,128,quiet,False
+58,sim,4,1,Pattern Heuristic,64,0.005382699891924858,0,False,,False,0,quiet,False
+58,sim,5,-1,E-1000,46,2.517785499803722,128,False,,False,128,quiet,False
+58,sim,6,1,Pattern Heuristic,76,0.007422399707138538,0,False,,False,0,quiet,False
+58,sim,7,-1,E-1000,1,2.03581690043211,128,False,,False,128,quiet,False
+58,sim,8,1,Pattern Heuristic,61,0.00043010059744119644,0,False,,False,0,block,True
+58,sim,9,-1,E-1000,32,1.1021493999287486,128,False,,False,128,quiet,False
+58,sim,10,1,Pattern Heuristic,62,0.007901900447905064,0,False,,False,0,quiet,False
+58,sim,11,-1,E-1000,60,0.518346500582993,128,False,,False,128,quiet,False
+58,sim,12,1,Pattern Heuristic,34,0.007380499504506588,0,False,,False,0,quiet,False
+58,sim,13,-1,E-1000,20,8.869916200637817e-05,0,True,multiple_threats,False,128,multiple,True
+58,sim,14,1,Pattern Heuristic,90,0.0002267993986606598,0,False,,False,0,win,True
+59,sim,26,1,E-1000,108,0.748123100027442,128,False,,False,128,quiet,False
+59,sim,27,-1,Pattern Heuristic,138,0.0006442004814743996,0,False,,False,0,multiple,True
+59,sim,28,1,E-1000,63,9.059999138116837e-05,0,True,immediate_win,False,128,win,True
+60,sim,26,1,Pattern Heuristic,108,0.03584649972617626,0,False,,False,0,quiet,False
+60,sim,27,-1,E-1000,138,0.00010609999299049377,0,True,multiple_threats,False,128,multiple,True
+60,sim,28,1,Pattern Heuristic,63,0.00023220013827085495,0,False,,False,0,win,True
+61,sim,6,1,E-1000,126,2.581938600167632,128,False,,False,128,quiet,False
+61,sim,7,-1,C2 Tactical-filtered MCTS,82,0.1376556996256113,128,False,,False,128,quiet,False
+61,sim,8,1,E-1000,125,0.0651967003941536,128,False,,False,128,quiet,False
+61,sim,9,-1,C2 Tactical-filtered MCTS,124,0.00011579971760511398,0,True,multiple_threats,False,128,multiple,True
+61,sim,10,1,E-1000,129,7.660035043954849e-05,0,True,immediate_win,False,128,win,True
+62,sim,6,1,C2 Tactical-filtered MCTS,141,0.17094710003584623,128,False,,False,128,quiet,False
+62,sim,7,-1,E-1000,81,2.6806458001956344,128,False,,False,128,quiet,False
+62,sim,8,1,C2 Tactical-filtered MCTS,130,0.1556895999237895,128,False,,False,128,quiet,False
+62,sim,9,-1,E-1000,66,0.5312513001263142,128,False,,False,128,quiet,False
+62,sim,10,1,C2 Tactical-filtered MCTS,126,0.00011819973587989807,0,True,multiple_threats,False,128,multiple,True
+62,sim,11,-1,E-1000,51,7.899943739175797e-05,0,True,immediate_win,False,128,win,True
+63,sim,2,1,E-1000,31,2.8367546005174518,128,False,,False,128,quiet,False
+63,sim,3,-1,C2 Tactical-filtered MCTS,45,0.1815816992893815,128,False,,False,128,quiet,False
+63,sim,4,1,E-1000,63,2.2190531007945538,128,False,,False,128,quiet,False
+63,sim,5,-1,C2 Tactical-filtered MCTS,17,0.19499379955232143,128,False,,False,128,quiet,False
+63,sim,6,1,E-1000,47,1.5664580995216966,128,False,,False,128,quiet,False
+63,sim,7,-1,C2 Tactical-filtered MCTS,34,0.16566019970923662,128,False,,False,128,quiet,False
+63,sim,8,1,E-1000,79,0.15877330023795366,128,False,,False,128,quiet,False
+63,sim,9,-1,C2 Tactical-filtered MCTS,15,0.0001162998378276825,0,True,multiple_threats,False,128,multiple,True
+63,sim,10,1,E-1000,95,7.859990000724792e-05,0,True,immediate_win,False,128,win,True
+64,sim,2,1,C2 Tactical-filtered MCTS,48,0.18762579932808876,128,False,,False,128,quiet,False
+64,sim,3,-1,E-1000,31,2.8310542004182935,128,False,,False,128,quiet,False
+64,sim,4,1,C2 Tactical-filtered MCTS,77,0.18611459992825985,128,False,,False,128,quiet,False
+64,sim,5,-1,E-1000,46,2.228002700023353,128,False,,False,128,quiet,False
+64,sim,6,1,C2 Tactical-filtered MCTS,20,0.18043600022792816,128,False,,False,128,quiet,False
+64,sim,7,-1,E-1000,61,0.08452810067683458,128,False,,False,128,quiet,False
+64,sim,8,1,C2 Tactical-filtered MCTS,1,0.00011849962174892426,0,True,multiple_threats,False,128,multiple,True
+64,sim,9,-1,E-1000,76,8.010026067495346e-05,0,True,immediate_win,False,128,win,True
+65,sim,26,1,E-1000,108,0.3564825002104044,128,False,,False,128,quiet,False
+65,sim,27,-1,C2 Tactical-filtered MCTS,138,0.00015429966151714325,0,True,multiple_threats,False,128,multiple,True
+65,sim,28,1,E-1000,63,8.330028504133224e-05,0,True,immediate_win,False,128,win,True
+66,sim,26,1,C2 Tactical-filtered MCTS,33,0.1798478001728654,128,False,,False,128,quiet,False
+66,sim,27,-1,E-1000,108,1.7380124004557729,128,False,,False,128,quiet,False
+66,sim,28,1,C2 Tactical-filtered MCTS,205,0.20427200011909008,128,False,,False,128,quiet,False
+66,sim,29,-1,E-1000,189,1.8002792997285724,128,False,,False,128,quiet,False
+66,sim,30,1,C2 Tactical-filtered MCTS,168,0.1856164000928402,128,False,,False,128,quiet,False
+66,sim,31,-1,E-1000,36,1.972154799848795,128,False,,False,128,quiet,False
+66,sim,32,1,C2 Tactical-filtered MCTS,21,0.18065410014241934,128,False,,False,128,quiet,False
+66,sim,33,-1,E-1000,81,1.3933572005480528,128,False,,False,128,quiet,False
+66,sim,34,1,C2 Tactical-filtered MCTS,96,0.00016459915786981583,0,True,unique_defense,False,128,block,True
+66,sim,35,-1,E-1000,77,1.1071701999753714,128,False,,False,128,quiet,False
+66,sim,36,1,C2 Tactical-filtered MCTS,3,0.23366860020905733,128,False,,False,128,quiet,False
+66,sim,37,-1,E-1000,67,1.0885848002508283,128,False,,False,128,quiet,False
+66,sim,38,1,C2 Tactical-filtered MCTS,121,0.1727887000888586,128,False,,False,128,quiet,False
+66,sim,39,-1,E-1000,83,0.024210800416767597,128,False,,False,128,quiet,False
+66,sim,40,1,C2 Tactical-filtered MCTS,99,0.00015319976955652237,0,True,multiple_threats,False,128,multiple,True
+66,sim,41,-1,E-1000,19,8.959975093603134e-05,0,True,immediate_win,False,128,win,True
+67,sim,6,1,E-1000,126,2.1813460998237133,128,False,,False,128,quiet,False
+67,sim,7,-1,O-1000,43,2.620053700171411,128,False,,False,128,quiet,False
+67,sim,8,1,E-1000,125,0.013832800090312958,128,False,,False,128,quiet,False
+67,sim,9,-1,O-1000,3,2.0104980999603868,128,False,,False,128,multiple,False
+67,sim,10,1,E-1000,129,8.639972656965256e-05,0,True,immediate_win,False,128,win,True
+68,sim,6,1,O-1000,126,2.8474417999386787,128,False,,False,128,quiet,False
+68,sim,7,-1,E-1000,129,1.8557431995868683,128,False,,False,128,quiet,False
+68,sim,8,1,O-1000,142,1.8670024992898107,128,False,,False,128,quiet,False
+68,sim,9,-1,E-1000,97,1.2866409001871943,128,False,,False,128,quiet,False
+68,sim,10,1,O-1000,141,1.3048419002443552,128,False,,False,128,quiet,False
+68,sim,11,-1,E-1000,81,0.01908699981868267,128,False,,False,128,quiet,False
+68,sim,12,1,O-1000,144,1.0721776001155376,128,False,,False,128,multiple,False
+68,sim,13,-1,E-1000,145,9.180046617984772e-05,0,True,immediate_win,False,128,win,True
+69,sim,2,1,E-1000,31,2.8371059000492096,128,False,,False,128,quiet,False
+69,sim,3,-1,O-1000,32,2.414940199814737,128,False,,False,128,quiet,False
+69,sim,4,1,E-1000,48,1.6545932004228234,128,False,,False,128,quiet,False
+69,sim,5,-1,O-1000,17,1.1241903007030487,128,False,,False,128,quiet,False
+69,sim,6,1,E-1000,47,1.2983181001618505,128,False,,False,128,quiet,False
+69,sim,7,-1,O-1000,33,1.4228467997163534,128,False,,False,128,quiet,False
+69,sim,8,1,E-1000,49,0.9332887995988131,128,False,,False,128,quiet,False
+69,sim,9,-1,O-1000,18,1.0637393994256854,128,False,,False,128,quiet,False
+69,sim,10,1,E-1000,50,0.0209884000942111,128,False,,False,128,quiet,False
+69,sim,11,-1,O-1000,34,0.6653098994866014,128,False,,False,128,multiple,False
+69,sim,12,1,E-1000,46,9.309966117143631e-05,0,True,immediate_win,False,128,win,True
+70,sim,2,1,O-1000,32,2.847704700194299,128,False,,False,128,quiet,False
+70,sim,3,-1,E-1000,48,2.4010854000225663,128,False,,False,128,quiet,False
+70,sim,4,1,O-1000,17,1.6608857000246644,128,False,,False,128,quiet,False
+70,sim,5,-1,E-1000,47,1.1181009002029896,128,False,,False,128,quiet,False
+70,sim,6,1,O-1000,33,1.304297000169754,128,False,,False,128,quiet,False
+70,sim,7,-1,E-1000,49,1.1516052996739745,128,False,,False,128,quiet,False
+70,sim,8,1,O-1000,18,1.149941399693489,128,False,,False,128,quiet,False
+70,sim,9,-1,E-1000,46,0.009012199938297272,128,False,,False,128,quiet,False
+70,sim,10,1,O-1000,31,0.9324882999062538,128,False,,False,128,multiple,False
+70,sim,11,-1,E-1000,45,8.989963680505753e-05,0,True,immediate_win,False,128,win,True
+71,sim,26,1,E-1000,108,0.18431950081139803,128,False,,False,128,quiet,False
+71,sim,27,-1,O-1000,132,2.7477266993373632,128,False,,False,128,multiple,False
+71,sim,28,1,E-1000,138,9.680073708295822e-05,0,True,immediate_win,False,128,win,True
+72,sim,26,1,O-1000,77,2.847772999666631,128,False,,False,128,quiet,False
+72,sim,27,-1,E-1000,79,9.62996855378151e-05,0,True,unique_defense,False,128,block,True
+72,sim,28,1,O-1000,92,2.4041459001600742,128,False,,False,128,quiet,False
+72,sim,29,-1,E-1000,108,1.5693653002381325,128,False,,False,128,quiet,False
+72,sim,30,1,O-1000,62,1.1747802998870611,128,False,,False,128,quiet,False
+72,sim,31,-1,E-1000,94,1.29084109980613,128,False,,False,128,quiet,False
+72,sim,32,1,O-1000,63,1.4156648991629481,128,False,,False,128,quiet,False
+72,sim,33,-1,E-1000,80,0.011809599585831165,128,False,,False,128,quiet,False
+72,sim,34,1,O-1000,61,1.0178246004506946,128,False,,False,128,multiple,False
+72,sim,35,-1,E-1000,122,0.00010639987885951996,0,True,immediate_win,False,128,win,True
+73,sim,6,1,E-1000,126,2.1838071001693606,128,False,,False,128,quiet,False
+73,sim,7,-1,O-4000,31,2.619910200126469,128,False,,False,128,quiet,False
+73,sim,8,1,E-1000,125,0.016116700135171413,128,False,,False,128,quiet,False
+73,sim,9,-1,O-4000,3,2.03531329985708,128,False,,False,128,multiple,False
+73,sim,10,1,E-1000,129,9.149964898824692e-05,0,True,immediate_win,False,128,win,True
+74,sim,6,1,O-4000,142,2.850326799787581,128,False,,False,128,quiet,False
+74,sim,7,-1,E-1000,157,1.7998066004365683,128,False,,False,128,quiet,False
+74,sim,8,1,O-4000,143,1.8880914999172091,128,False,,False,128,quiet,False
+74,sim,9,-1,E-1000,141,1.293517000041902,128,False,,False,128,quiet,False
+74,sim,10,1,O-4000,126,1.3070513997226954,128,False,,False,128,quiet,False
+74,sim,11,-1,E-1000,125,1.2987965997308493,128,False,,False,128,quiet,False
+74,sim,12,1,O-4000,129,1.1360125001519918,128,False,,False,128,quiet,False
+74,sim,13,-1,E-1000,130,8.92002135515213e-05,0,True,unique_defense,False,128,block,True
+74,sim,14,1,O-4000,144,1.0929621998220682,128,False,,False,128,quiet,False
+74,sim,15,-1,E-1000,109,0.014581199735403061,128,False,,False,128,quiet,False
+74,sim,16,1,O-4000,158,0.4141361992806196,128,False,,False,128,multiple,False
+74,sim,17,-1,E-1000,173,0.000100000761449337,0,True,immediate_win,False,128,win,True
+75,sim,2,1,E-1000,31,2.836759600788355,128,False,,False,128,quiet,False
+75,sim,3,-1,O-4000,32,2.417705100029707,128,False,,False,128,quiet,False
+75,sim,4,1,E-1000,48,1.6518267001956701,128,False,,False,128,quiet,False
+75,sim,5,-1,O-4000,17,1.126206999644637,128,False,,False,128,quiet,False
+75,sim,6,1,E-1000,47,1.2962825996801257,128,False,,False,128,quiet,False
+75,sim,7,-1,O-4000,33,1.3927689995616674,128,False,,False,128,quiet,False
+75,sim,8,1,E-1000,49,0.9375529000535607,128,False,,False,128,quiet,False
+75,sim,9,-1,O-4000,18,1.051214700564742,128,False,,False,128,quiet,False
+75,sim,10,1,E-1000,50,0.02757399994879961,128,False,,False,128,quiet,False
+75,sim,11,-1,O-4000,19,0.7582989996299148,128,False,,False,128,multiple,False
+75,sim,12,1,E-1000,46,9.020045399665833e-05,0,True,immediate_win,False,128,win,True
+76,sim,2,1,O-4000,32,2.850589099340141,128,False,,False,128,quiet,False
+76,sim,3,-1,E-1000,48,2.3978885002434254,128,False,,False,128,quiet,False
+76,sim,4,1,O-4000,47,1.6629154002293944,128,False,,False,128,quiet,False
+76,sim,5,-1,E-1000,62,1.1160245994105935,128,False,,False,128,quiet,False
+76,sim,6,1,O-4000,33,1.3063263995572925,128,False,,False,128,quiet,False
+76,sim,7,-1,E-1000,34,0.9960842002183199,128,False,,False,128,quiet,False
+76,sim,8,1,O-4000,17,1.184727699495852,128,False,,False,128,quiet,False
+76,sim,9,-1,E-1000,20,0.020348599180579185,128,False,,False,128,quiet,False
+76,sim,10,1,O-4000,31,0.621310199610889,128,False,,False,128,multiple,False
+76,sim,11,-1,E-1000,6,9.240023791790009e-05,0,True,immediate_win,False,128,win,True
+77,sim,26,1,E-1000,108,0.18555139936506748,128,False,,False,128,quiet,False
+77,sim,27,-1,O-4000,52,2.789114199578762,128,False,,False,128,multiple,False
+77,sim,28,1,E-1000,138,0.0001012999564409256,0,True,immediate_win,False,128,win,True
+78,sim,26,1,O-4000,77,2.850655300542712,128,False,,False,128,quiet,False
+78,sim,27,-1,E-1000,79,8.570030331611633e-05,0,True,unique_defense,False,128,block,True
+78,sim,28,1,O-4000,92,2.403711499646306,128,False,,False,128,quiet,False
+78,sim,29,-1,E-1000,108,1.5668366001918912,128,False,,False,128,quiet,False
+78,sim,30,1,O-4000,62,1.1768020996823907,128,False,,False,128,quiet,False
+78,sim,31,-1,E-1000,94,1.2886199997738004,128,False,,False,128,quiet,False
+78,sim,32,1,O-4000,61,1.4184683999046683,128,False,,False,128,quiet,False
+78,sim,33,-1,E-1000,80,0.02296070009469986,128,False,,False,128,quiet,False
+78,sim,34,1,O-4000,63,1.0853287000209093,128,False,,False,128,multiple,False
+78,sim,35,-1,E-1000,122,0.00010639987885951996,0,True,immediate_win,False,128,win,True
+79,sim,6,1,E-1000,126,2.1836991999298334,128,False,,False,128,quiet,False
+79,sim,7,-1,DDQN,125,0.0017115995287895203,0,False,,False,0,quiet,False
+79,sim,8,1,E-1000,144,2.598758900538087,128,False,,False,128,quiet,False
+79,sim,9,-1,DDQN,97,0.0017864005640149117,0,False,,False,0,quiet,False
+79,sim,10,1,E-1000,129,1.7026771008968353,128,False,,False,128,quiet,False
+79,sim,11,-1,DDQN,130,0.0017454000189900398,0,False,,False,0,block,True
+79,sim,12,1,E-1000,139,1.3135802000761032,128,False,,False,128,quiet,False
+79,sim,13,-1,DDQN,98,0.0018258998170495033,0,False,,False,0,quiet,False
+79,sim,14,1,E-1000,99,1.2146077994257212,128,False,,False,128,quiet,False
+79,sim,15,-1,DDQN,114,0.0016529001295566559,0,False,,False,0,quiet,False
+79,sim,16,1,E-1000,160,1.2151941005140543,128,False,,False,128,quiet,False
+79,sim,17,-1,DDQN,176,0.0016736993566155434,0,False,,False,0,block,True
+79,sim,18,1,E-1000,82,1.0390742998570204,128,False,,False,128,quiet,False
+79,sim,19,-1,DDQN,83,0.0016755005344748497,0,False,,False,0,quiet,False
+79,sim,20,1,E-1000,69,9.719934314489365e-05,0,True,unique_defense,False,128,block,True
+79,sim,21,-1,DDQN,81,0.0015662005171179771,0,False,,False,0,quiet,False
+79,sim,22,1,E-1000,66,1.1342414999380708,128,False,,False,128,quiet,False
+79,sim,23,-1,DDQN,95,0.0016401996836066246,0,False,,False,0,quiet,False
+79,sim,24,1,E-1000,94,9.910017251968384e-05,0,True,unique_defense,False,128,block,True
+79,sim,25,-1,DDQN,53,0.0015551000833511353,0,False,,False,0,quiet,False
+79,sim,26,1,E-1000,68,8.929986506700516e-05,0,True,unique_defense,False,128,block,True
+79,sim,27,-1,DDQN,67,0.001581300050020218,0,False,,False,0,quiet,False
+79,sim,28,1,E-1000,109,9.199976921081543e-05,0,True,multiple_threats,False,128,multiple,True
+79,sim,29,-1,DDQN,39,0.0015770001336932182,0,False,,False,0,win,True
+80,sim,6,1,DDQN,142,0.0022951997816562653,0,False,,False,0,quiet,False
+80,sim,7,-1,E-1000,157,1.6718581998720765,128,False,,False,128,quiet,False
+80,sim,8,1,DDQN,126,0.001990899443626404,0,False,,False,0,quiet,False
+80,sim,9,-1,E-1000,125,2.5970452995970845,128,False,,False,128,quiet,False
+80,sim,10,1,DDQN,114,0.0017270995303988457,0,False,,False,0,quiet,False
+80,sim,11,-1,E-1000,100,1.3386893002316356,128,False,,False,128,quiet,False
+80,sim,12,1,DDQN,98,0.0016756998375058174,0,False,,False,0,quiet,False
+80,sim,13,-1,E-1000,81,1.368392899632454,128,False,,False,128,quiet,False
+80,sim,14,1,DDQN,82,0.0017211996018886566,0,False,,False,0,quiet,False
+80,sim,15,-1,E-1000,97,8.92002135515213e-05,0,True,unique_defense,False,128,block,True
+80,sim,16,1,DDQN,140,0.001571199856698513,0,False,,False,0,quiet,False
+80,sim,17,-1,E-1000,154,8.559972047805786e-05,0,True,multiple_threats,False,128,multiple,True
+80,sim,18,1,DDQN,129,0.001556900329887867,0,False,,False,0,win,False
+80,sim,19,-1,E-1000,130,8.619949221611023e-05,0,True,multiple_threats,False,128,multiple,True
+80,sim,20,1,DDQN,84,0.001639699563384056,0,False,,False,0,win,True
+81,sim,2,1,E-1000,31,2.834383299574256,128,False,,False,128,quiet,False
+81,sim,3,-1,DDQN,49,0.002271699719130993,0,False,,False,0,quiet,False
+81,sim,4,1,E-1000,63,2.4055578000843525,128,False,,False,128,quiet,False
+81,sim,5,-1,DDQN,79,0.0021178005263209343,0,False,,False,0,quiet,False
+81,sim,6,1,E-1000,64,1.6264153998345137,128,False,,False,128,quiet,False
+81,sim,7,-1,DDQN,65,0.0017451001331210136,0,False,,False,0,quiet,False
+81,sim,8,1,E-1000,62,1.1076187994331121,128,False,,False,128,quiet,False
+81,sim,9,-1,DDQN,51,0.0017246995121240616,0,False,,False,0,quiet,False
+81,sim,10,1,E-1000,61,1.2992933001369238,128,False,,False,128,quiet,False
+81,sim,11,-1,DDQN,60,0.0016398001462221146,0,False,,False,0,block,True
+81,sim,12,1,E-1000,37,1.3938029995188117,128,False,,False,128,quiet,False
+81,sim,13,-1,DDQN,81,0.0019721994176506996,0,False,,False,0,quiet,False
+81,sim,14,1,E-1000,33,0.8974553998559713,128,False,,False,128,quiet,False
+81,sim,15,-1,DDQN,80,0.0019498998299241066,0,False,,False,0,quiet,False
+81,sim,16,1,E-1000,78,1.0482254000380635,128,False,,False,128,quiet,False
+81,sim,17,-1,DDQN,93,0.001599099487066269,0,False,,False,0,quiet,False
+81,sim,18,1,E-1000,107,9.199976921081543e-05,0,True,unique_defense,False,128,block,True
+81,sim,19,-1,DDQN,97,0.001551000401377678,0,False,,False,0,quiet,False
+81,sim,20,1,E-1000,113,8.569937199354172e-05,0,True,unique_defense,False,128,block,True
+81,sim,21,-1,DDQN,83,0.0015390999615192413,0,False,,False,0,quiet,False
+81,sim,22,1,E-1000,82,8.520018309354782e-05,0,True,unique_defense,False,128,block,True
+81,sim,23,-1,DDQN,50,0.001551300287246704,0,False,,False,0,quiet,False
+81,sim,24,1,E-1000,48,0.8211515005677938,128,False,,False,128,quiet,False
+81,sim,25,-1,DDQN,18,0.0015959003940224648,0,False,,False,0,block,True
+81,sim,26,1,E-1000,35,0.2667353004217148,128,False,,False,128,quiet,False
+81,sim,27,-1,DDQN,95,0.0016628997400403023,0,False,,False,0,quiet,False
+81,sim,28,1,E-1000,110,9.320024400949478e-05,0,True,unique_defense,False,128,block,True
+81,sim,29,-1,DDQN,53,0.001546899788081646,0,False,,False,0,quiet,False
+81,sim,30,1,E-1000,52,8.750054985284805e-05,0,True,unique_defense,False,128,block,True
+81,sim,31,-1,DDQN,67,0.00153339933604002,0,False,,False,0,quiet,False
+81,sim,32,1,E-1000,39,8.800067007541656e-05,0,True,multiple_threats,False,128,multiple,True
+81,sim,33,-1,DDQN,109,0.0015345998108386993,0,False,,False,0,win,True
+82,sim,2,1,DDQN,83,0.0016692997887730598,0,False,,False,0,quiet,False
+82,sim,3,-1,E-1000,17,2.8373488998040557,128,False,,False,128,quiet,False
+82,sim,4,1,DDQN,84,0.0016029998660087585,0,False,,False,0,quiet,False
+82,sim,5,-1,E-1000,18,1.9936843998730183,128,False,,False,128,quiet,False
+82,sim,6,1,DDQN,19,0.0017618006095290184,0,False,,False,0,quiet,False
+82,sim,7,-1,E-1000,15,2.036733099259436,128,False,,False,128,quiet,False
+82,sim,8,1,DDQN,98,0.0015980005264282227,0,False,,False,0,quiet,False
+82,sim,9,-1,E-1000,70,1.1313306000083685,128,False,,False,128,quiet,False
+82,sim,10,1,DDQN,99,0.0017122002318501472,0,False,,False,0,quiet,False
+82,sim,11,-1,E-1000,113,1.3001244999468327,128,False,,False,128,quiet,False
+82,sim,12,1,DDQN,114,0.0016780002042651176,0,False,,False,0,quiet,False
+82,sim,13,-1,E-1000,129,1.2681674994528294,128,False,,False,128,quiet,False
+82,sim,14,1,DDQN,145,0.00209719967097044,0,False,,False,0,quiet,False
+82,sim,15,-1,E-1000,97,1.1180422995239496,128,False,,False,128,quiet,False
+82,sim,16,1,DDQN,82,0.0019447999075055122,0,False,,False,0,quiet,False
+82,sim,17,-1,E-1000,81,0.9843035005033016,128,False,,False,128,quiet,False
+82,sim,18,1,DDQN,65,0.001605500467121601,0,False,,False,0,block,True
+82,sim,19,-1,E-1000,66,0.6194468000903726,128,False,,False,128,quiet,False
+82,sim,20,1,DDQN,130,0.0016318000853061676,0,False,,False,0,quiet,False
+82,sim,21,-1,E-1000,146,9.449943900108337e-05,0,True,unique_defense,False,128,block,True
+82,sim,22,1,DDQN,85,0.0015511000528931618,0,False,,False,0,quiet,False
+82,sim,23,-1,E-1000,86,8.589960634708405e-05,0,True,unique_defense,False,128,block,True
+82,sim,24,1,DDQN,115,0.001567699946463108,0,False,,False,0,quiet,False
+82,sim,25,-1,E-1000,100,8.899997919797897e-05,0,True,unique_defense,False,128,block,True
+82,sim,26,1,DDQN,131,0.0015938002616167068,0,False,,False,0,quiet,False
+82,sim,27,-1,E-1000,147,8.750054985284805e-05,0,True,multiple_threats,False,128,multiple,True
+82,sim,28,1,DDQN,67,0.001550300046801567,0,False,,False,0,win,True
+83,sim,26,1,E-1000,108,0.18277639988809824,128,False,,False,128,quiet,False
+83,sim,27,-1,DDQN,79,0.0017878003418445587,0,False,,False,0,multiple,False
+83,sim,28,1,E-1000,138,9.67998057603836e-05,0,True,immediate_win,False,128,win,True
+84,sim,26,1,DDQN,77,0.001562800258398056,0,False,,False,0,quiet,False
+84,sim,27,-1,E-1000,79,8.779950439929962e-05,0,True,unique_defense,False,128,block,True
+84,sim,28,1,DDQN,108,0.0015509994700551033,0,False,,False,0,quiet,False
+84,sim,29,-1,E-1000,63,8.879974484443665e-05,0,True,multiple_threats,False,128,multiple,True
+84,sim,30,1,DDQN,138,0.0015718992799520493,0,False,,False,0,win,True
+85,sim,6,1,E-2400,126,2.255054399371147,128,False,,False,128,quiet,False
+85,sim,7,-1,Random,38,5.660019814968109e-05,0,False,,False,0,quiet,False
+85,sim,8,1,E-2400,125,0.5693345004692674,128,False,,False,128,quiet,False
+85,sim,9,-1,Random,5,5.6900084018707275e-05,0,False,,False,0,multiple,False
+85,sim,10,1,E-2400,129,8.41999426484108e-05,0,True,immediate_win,False,128,win,True
+86,sim,6,1,Random,144,7.370021194219589e-05,0,False,,False,0,quiet,False
+86,sim,7,-1,E-2400,126,3.1178659992292523,128,False,,False,128,quiet,False
+86,sim,8,1,Random,104,6.12996518611908e-05,0,False,,False,0,quiet,False
+86,sim,9,-1,E-2400,81,0.029638400301337242,128,False,,False,128,quiet,False
+86,sim,10,1,Random,146,5.50001859664917e-05,0,False,,False,0,multiple,False
+86,sim,11,-1,E-2400,66,8.529983460903168e-05,0,True,immediate_win,False,128,win,True
+87,sim,2,1,E-2400,48,3.1743352003395557,128,False,,False,128,quiet,False
+87,sim,3,-1,Random,147,6.08004629611969e-05,0,False,,False,0,quiet,False
+87,sim,4,1,E-2400,63,2.725192000158131,128,False,,False,128,quiet,False
+87,sim,5,-1,Random,197,5.8200210332870483e-05,0,False,,False,0,quiet,False
+87,sim,6,1,E-2400,78,1.9427787996828556,128,False,,False,128,quiet,False
+87,sim,7,-1,Random,113,5.850009620189667e-05,0,False,,False,0,quiet,False
+87,sim,8,1,E-2400,93,0.02070039976388216,128,False,,False,128,quiet,False
+87,sim,9,-1,Random,13,5.550030618906021e-05,0,False,,False,0,multiple,False
+87,sim,10,1,E-2400,108,8.350051939487457e-05,0,True,immediate_win,False,128,win,True
+88,sim,2,1,Random,206,5.479995161294937e-05,0,False,,False,0,quiet,False
+88,sim,3,-1,E-2400,48,3.1746841995045543,128,False,,False,128,quiet,False
+88,sim,4,1,Random,170,5.409959703683853e-05,0,False,,False,0,quiet,False
+88,sim,5,-1,E-2400,64,2.7252035001292825,128,False,,False,128,quiet,False
+88,sim,6,1,Random,152,5.310028791427612e-05,0,False,,False,0,quiet,False
+88,sim,7,-1,E-2400,32,1.9428095007315278,128,False,,False,128,quiet,False
+88,sim,8,1,Random,4,5.3899362683296204e-05,0,False,,False,0,block,False
+88,sim,9,-1,E-2400,80,7.950048893690109e-05,0,True,immediate_win,False,128,win,True
+89,sim,26,1,E-2400,108,0.7607018994167447,128,False,,False,128,quiet,False
+89,sim,27,-1,Random,132,5.630031228065491e-05,0,False,,False,0,multiple,False
+89,sim,28,1,E-2400,138,9.589921683073044e-05,0,True,immediate_win,False,128,win,True
+90,sim,26,1,Random,81,5.2500516176223755e-05,0,False,,False,0,quiet,False
+90,sim,27,-1,E-2400,108,3.053035999648273,128,False,,False,128,quiet,False
+90,sim,28,1,Random,128,5.6199729442596436e-05,0,False,,False,0,quiet,False
+90,sim,29,-1,E-2400,36,2.4106172993779182,128,False,,False,128,quiet,False
+90,sim,30,1,Random,212,5.709938704967499e-05,0,False,,False,0,quiet,False
+90,sim,31,-1,E-2400,21,2.302728400565684,128,False,,False,128,quiet,False
+90,sim,32,1,Random,111,5.7499855756759644e-05,0,False,,False,0,block,False
+90,sim,33,-1,E-2400,6,9.560026228427887e-05,0,True,immediate_win,False,128,win,True
+91,sim,6,1,E-2400,126,2.255293999798596,128,False,,False,128,quiet,False
+91,sim,7,-1,Tactical,97,0.0002760002389550209,0,False,,False,0,quiet,False
+91,sim,8,1,E-2400,125,0.16998349968343973,128,False,,False,128,quiet,False
+91,sim,9,-1,Tactical,129,0.0002557002007961273,0,False,,False,0,multiple,True
+91,sim,10,1,E-2400,124,7.919967174530029e-05,0,True,immediate_win,False,128,win,True
+92,sim,6,1,Tactical,97,0.00028249993920326233,0,False,,False,0,quiet,False
+92,sim,7,-1,E-2400,142,2.135344199836254,128,False,,False,128,quiet,False
+92,sim,8,1,Tactical,82,0.00030579976737499237,0,False,,False,0,quiet,False
+92,sim,9,-1,E-2400,67,8.379947394132614e-05,0,True,unique_defense,False,128,block,True
+92,sim,10,1,Tactical,98,0.0002699000760912895,0,False,,False,0,quiet,False
+92,sim,11,-1,E-2400,126,3.053256000392139,128,False,,False,128,quiet,False
+92,sim,12,1,Tactical,110,0.0002986006438732147,0,False,,False,0,quiet,False
+92,sim,13,-1,E-2400,141,0.030149499885737896,128,False,,False,128,quiet,False
+92,sim,14,1,Tactical,81,0.00024480000138282776,0,False,,False,0,multiple,True
+92,sim,15,-1,E-2400,156,8.559972047805786e-05,0,True,immediate_win,False,128,win,True
+93,sim,2,1,E-2400,48,3.1743177995085716,128,False,,False,128,quiet,False
+93,sim,3,-1,Tactical,80,0.00026690028607845306,0,False,,False,0,quiet,False
+93,sim,4,1,E-2400,63,2.537965400144458,128,False,,False,128,quiet,False
+93,sim,5,-1,Tactical,112,0.0002891998738050461,0,False,,False,0,quiet,False
+93,sim,6,1,E-2400,78,1.7075871992856264,128,False,,False,128,quiet,False
+93,sim,7,-1,Tactical,97,0.00029010046273469925,0,False,,False,0,quiet,False
+93,sim,8,1,E-2400,93,0.030140199698507786,128,False,,False,128,quiet,False
+93,sim,9,-1,Tactical,108,0.00026869960129261017,0,False,,False,0,multiple,True
+93,sim,10,1,E-2400,33,8.300039917230606e-05,0,True,immediate_win,False,128,win,True
+94,sim,2,1,Tactical,48,0.00023160036653280258,0,False,,False,0,quiet,False
+94,sim,3,-1,E-2400,64,3.174657200463116,128,False,,False,128,quiet,False
+94,sim,4,1,Tactical,96,0.0002487003803253174,0,False,,False,0,quiet,False
+94,sim,5,-1,E-2400,65,2.538023999892175,128,False,,False,128,quiet,False
+94,sim,6,1,Tactical,112,0.0002741999924182892,0,False,,False,0,quiet,False
+94,sim,7,-1,E-2400,66,1.693987300619483,128,False,,False,128,quiet,False
+94,sim,8,1,Tactical,97,0.0003191996365785599,0,False,,False,0,quiet,False
+94,sim,9,-1,E-2400,67,0.018123600631952286,128,False,,False,128,quiet,False
+94,sim,10,1,Tactical,68,0.00023419968783855438,0,False,,False,0,multiple,True
+94,sim,11,-1,E-2400,63,7.859990000724792e-05,0,True,immediate_win,False,128,win,True
+95,sim,26,1,E-2400,108,0.7774755004793406,128,False,,False,128,quiet,False
+95,sim,27,-1,Tactical,138,0.0002779001370072365,0,False,,False,0,multiple,True
+95,sim,28,1,E-2400,63,8.909963071346283e-05,0,True,immediate_win,False,128,win,True
+96,sim,26,1,Tactical,97,0.0004023006185889244,0,False,,False,0,quiet,False
+96,sim,27,-1,E-2400,108,2.1357732992619276,128,False,,False,128,quiet,False
+96,sim,28,1,Tactical,112,0.0004038996994495392,0,False,,False,0,quiet,False
+96,sim,29,-1,E-2400,36,3.089929400011897,128,False,,False,128,quiet,False
+96,sim,30,1,Tactical,111,0.00042960047721862793,0,False,,False,0,quiet,False
+96,sim,31,-1,E-2400,21,0.20807250030338764,128,False,,False,128,quiet,False
+96,sim,32,1,Tactical,81,0.00030900072306394577,0,False,,False,0,multiple,True
+96,sim,33,-1,E-2400,6,9.319931268692017e-05,0,True,immediate_win,False,128,win,True
+97,sim,6,1,E-2400,126,2.254766399972141,128,False,,False,128,quiet,False
+97,sim,7,-1,Pattern Heuristic,125,0.007466600276529789,0,False,,False,0,quiet,False
+97,sim,8,1,E-2400,129,3.0460295006632805,128,False,,False,128,quiet,False
+97,sim,9,-1,Pattern Heuristic,130,0.00043800007551908493,0,False,,False,0,block,True
+97,sim,10,1,E-2400,144,2.047988999634981,128,False,,False,128,quiet,False
+97,sim,11,-1,Pattern Heuristic,97,0.01098910067230463,0,False,,False,0,quiet,False
+97,sim,12,1,E-2400,83,1.2720502000302076,128,False,,False,128,quiet,False
+97,sim,13,-1,Pattern Heuristic,139,0.012215700000524521,0,False,,False,0,quiet,False
+97,sim,14,1,E-2400,153,9.689945727586746e-05,0,True,unique_defense,False,128,block,True
+97,sim,15,-1,Pattern Heuristic,98,0.014652200043201447,0,False,,False,0,quiet,False
+97,sim,16,1,E-2400,160,1.0851410003378987,128,False,,False,128,quiet,False
+97,sim,17,-1,Pattern Heuristic,176,0.0004650996997952461,0,False,,False,0,block,True
+97,sim,18,1,E-2400,95,1.8023244999349117,128,False,,False,128,quiet,False
+97,sim,19,-1,Pattern Heuristic,99,0.017041499726474285,0,False,,False,0,quiet,False
+97,sim,20,1,E-2400,100,9.850040078163147e-05,0,True,unique_defense,False,128,block,True
+97,sim,21,-1,Pattern Heuristic,114,0.016757500357925892,0,False,,False,0,quiet,False
+97,sim,22,1,E-2400,146,1.2770339995622635,128,False,,False,128,quiet,False
+97,sim,23,-1,Pattern Heuristic,82,0.01732099987566471,0,False,,False,0,quiet,False
+97,sim,24,1,E-2400,66,9.440071880817413e-05,0,True,unique_defense,False,128,block,True
+97,sim,25,-1,Pattern Heuristic,124,0.01827950030565262,0,False,,False,0,quiet,False
+97,sim,26,1,E-2400,159,0.9801088003441691,128,False,,False,128,quiet,False
+97,sim,27,-1,Pattern Heuristic,110,0.019236800260841846,0,False,,False,0,quiet,False
+97,sim,28,1,E-2400,138,0.00010060053318738937,0,True,multiple_threats,False,128,multiple,True
+97,sim,29,-1,Pattern Heuristic,68,0.00025949999690055847,0,False,,False,0,win,True
+98,sim,6,1,Pattern Heuristic,126,0.0074417004361748695,0,False,,False,0,quiet,False
+98,sim,7,-1,E-2400,129,2.1981767993420362,128,False,,False,128,quiet,False
+98,sim,8,1,Pattern Heuristic,125,0.008251800201833248,0,False,,False,0,quiet,False
+98,sim,9,-1,E-2400,124,8.460041135549545e-05,0,True,unique_defense,False,128,block,True
+98,sim,10,1,Pattern Heuristic,142,0.009685199707746506,0,False,,False,0,quiet,False
+98,sim,11,-1,E-2400,97,2.88984930049628,128,False,,False,128,quiet,False
+98,sim,12,1,Pattern Heuristic,157,0.011278700083494186,0,False,,False,0,quiet,False
+98,sim,13,-1,E-2400,172,9.220000356435776e-05,0,True,unique_defense,False,128,block,True
+98,sim,14,1,Pattern Heuristic,141,0.012430599890649319,0,False,,False,0,quiet,False
+98,sim,15,-1,E-2400,81,0.017835400067269802,128,False,,False,128,quiet,False
+98,sim,16,1,Pattern Heuristic,65,0.0006572995334863663,0,False,,False,0,multiple,True
+98,sim,17,-1,E-2400,145,8.330028504133224e-05,0,True,immediate_win,False,128,win,True
+99,sim,2,1,E-2400,48,3.1670196000486612,128,False,,False,128,quiet,False
+99,sim,3,-1,Pattern Heuristic,17,0.005633199587464333,0,False,,False,0,quiet,False
+99,sim,4,1,E-2400,49,2.291737699881196,128,False,,False,128,quiet,False
+99,sim,5,-1,Pattern Heuristic,18,0.006646700203418732,0,False,,False,0,quiet,False
+99,sim,6,1,E-2400,19,1.9975276002660394,128,False,,False,128,quiet,False
+99,sim,7,-1,Pattern Heuristic,32,0.006377800367772579,0,False,,False,0,quiet,False
+99,sim,8,1,E-2400,64,1.2824955005198717,128,False,,False,128,quiet,False
+99,sim,9,-1,Pattern Heuristic,34,0.007374599575996399,0,False,,False,0,quiet,False
+99,sim,10,1,E-2400,50,1.013528199866414,128,False,,False,128,quiet,False
+99,sim,11,-1,Pattern Heuristic,47,0.007960599847137928,0,False,,False,0,quiet,False
+99,sim,12,1,E-2400,51,1.8305641999468207,128,False,,False,128,quiet,False
+99,sim,13,-1,Pattern Heuristic,52,0.0004624994471669197,0,False,,False,0,block,True
+99,sim,14,1,E-2400,2,1.389579899609089,128,False,,False,128,quiet,False
+99,sim,15,-1,Pattern Heuristic,77,0.009146600030362606,0,False,,False,0,quiet,False
+99,sim,16,1,E-2400,62,8.890032768249512e-05,0,True,unique_defense,False,128,block,True
+99,sim,17,-1,Pattern Heuristic,31,0.00980290025472641,0,False,,False,0,quiet,False
+99,sim,18,1,E-2400,35,1.0439168000593781,128,False,,False,128,quiet,False
+99,sim,19,-1,Pattern Heuristic,33,0.010618799366056919,0,False,,False,0,quiet,False
+99,sim,20,1,E-2400,30,9.8399817943573e-05,0,True,unique_defense,False,128,block,True
+99,sim,21,-1,Pattern Heuristic,67,0.009891600348055363,0,False,,False,0,quiet,False
+99,sim,22,1,E-2400,3,0.44915719982236624,128,False,,False,128,quiet,False
+99,sim,23,-1,Pattern Heuristic,63,0.010537900030612946,0,False,,False,0,quiet,False
+99,sim,24,1,E-2400,79,0.35310540068894625,128,False,,False,128,quiet,False
+99,sim,25,-1,Pattern Heuristic,61,0.01025440078228712,0,False,,False,0,quiet,False
+99,sim,26,1,E-2400,46,0.26073799934238195,128,False,,False,128,quiet,False
+99,sim,27,-1,Pattern Heuristic,82,0.009624499827623367,0,False,,False,0,quiet,False
+99,sim,28,1,E-2400,94,0.04589150007814169,128,False,,False,128,quiet,False
+99,sim,29,-1,Pattern Heuristic,109,0.0007087001577019691,0,False,,False,0,multiple,True
+99,sim,30,1,E-2400,78,9.040068835020065e-05,0,True,immediate_win,False,128,win,True
+100,sim,2,1,Pattern Heuristic,48,0.002592800185084343,0,False,,False,0,quiet,False
+100,sim,3,-1,E-2400,64,3.1703922003507614,128,False,,False,128,quiet,False
+100,sim,4,1,Pattern Heuristic,49,0.006838600151240826,0,False,,False,0,quiet,False
+100,sim,5,-1,E-2400,50,2.7109407000243664,128,False,,False,128,quiet,False
+100,sim,6,1,Pattern Heuristic,63,0.007802099920809269,0,False,,False,0,quiet,False
+100,sim,7,-1,E-2400,78,1.0739577999338508,128,False,,False,128,quiet,False
+100,sim,8,1,Pattern Heuristic,36,0.008871099911630154,0,False,,False,0,quiet,False
+100,sim,9,-1,E-2400,92,1.6781997000798583,128,False,,False,128,quiet,False
+100,sim,10,1,Pattern Heuristic,106,0.00043510086834430695,0,False,,False,0,block,True
+100,sim,11,-1,E-2400,77,1.3862326992675662,128,False,,False,128,quiet,False
+100,sim,12,1,Pattern Heuristic,79,0.011979400180280209,0,False,,False,0,quiet,False
+100,sim,13,-1,E-2400,93,1.6153958002105355,128,False,,False,128,quiet,False
+100,sim,14,1,Pattern Heuristic,95,0.012471500784158707,0,False,,False,0,quiet,False
+100,sim,15,-1,E-2400,111,1.390740199945867,128,False,,False,128,quiet,False
+100,sim,16,1,Pattern Heuristic,47,0.014213699847459793,0,False,,False,0,quiet,False
+100,sim,17,-1,E-2400,31,9.04994085431099e-05,0,True,unique_defense,False,128,block,True
+100,sim,18,1,Pattern Heuristic,46,0.013798699714243412,0,False,,False,0,quiet,False
+100,sim,19,-1,E-2400,45,8.490029722452164e-05,0,True,unique_defense,False,128,block,True
+100,sim,20,1,Pattern Heuristic,109,0.013146200217306614,0,False,,False,0,quiet,False
+100,sim,21,-1,E-2400,94,1.047145800665021,128,False,,False,128,quiet,False
+100,sim,22,1,Pattern Heuristic,107,0.013192100450396538,0,False,,False,0,quiet,False
+100,sim,23,-1,E-2400,91,0.3895169999450445,128,False,,False,128,quiet,False
+100,sim,24,1,Pattern Heuristic,90,0.0004943003877997398,0,False,,False,0,block,True
+100,sim,25,-1,E-2400,105,0.3624605992808938,128,False,,False,128,quiet,False
+100,sim,26,1,Pattern Heuristic,110,0.01253579929471016,0,False,,False,0,quiet,False
+100,sim,27,-1,E-2400,108,8.979998528957367e-05,0,True,unique_defense,False,128,block,True
+100,sim,28,1,Pattern Heuristic,80,0.012237699702382088,0,False,,False,0,quiet,False
+100,sim,29,-1,E-2400,123,0.30627419985830784,128,False,,False,128,quiet,False
+100,sim,30,1,Pattern Heuristic,138,0.0004918007180094719,0,False,,False,0,block,True
+100,sim,31,-1,E-2400,125,0.2778193997219205,128,False,,False,128,quiet,False
+100,sim,32,1,Pattern Heuristic,154,0.013859099708497524,0,False,,False,0,quiet,False
+100,sim,33,-1,E-2400,122,9.949970990419388e-05,0,True,unique_defense,False,128,block,True
+100,sim,34,1,Pattern Heuristic,124,0.014823799952864647,0,False,,False,0,quiet,False
+100,sim,35,-1,E-2400,152,0.30552570056170225,128,False,,False,128,quiet,False
+100,sim,36,1,Pattern Heuristic,139,0.014461500570178032,0,False,,False,0,quiet,False
+100,sim,37,-1,E-2400,169,0.00010399986058473587,0,True,unique_defense,False,128,block,True
+100,sim,38,1,Pattern Heuristic,82,0.01466749981045723,0,False,,False,0,quiet,False
+100,sim,39,-1,E-2400,96,9.209942072629929e-05,0,True,unique_defense,False,128,block,True
+100,sim,40,1,Pattern Heuristic,81,0.015563400462269783,0,False,,False,0,quiet,False
+100,sim,41,-1,E-2400,83,9.069964289665222e-05,0,True,unique_defense,False,128,block,True
+100,sim,42,1,Pattern Heuristic,67,0.015958900563418865,0,False,,False,0,quiet,False
+100,sim,43,-1,E-2400,53,9.189918637275696e-05,0,True,unique_defense,False,128,block,True
+100,sim,44,1,Pattern Heuristic,97,0.016390299424529076,0,False,,False,0,quiet,False
+100,sim,45,-1,E-2400,136,0.2325101001188159,128,False,,False,128,quiet,False
+100,sim,46,1,Pattern Heuristic,150,0.0005453992635011673,0,False,,False,0,block,True
+100,sim,47,-1,E-2400,52,0.1892985999584198,128,False,,False,128,quiet,False
+100,sim,48,1,Pattern Heuristic,65,0.017315099947154522,0,False,,False,0,quiet,False
+100,sim,49,-1,E-2400,113,0.00010310020297765732,0,True,multiple_threats,False,128,multiple,True
+100,sim,50,1,Pattern Heuristic,33,0.00028350017964839935,0,False,,False,0,win,True
+101,sim,26,1,E-2400,108,0.7834428995847702,128,False,,False,128,quiet,False
+101,sim,27,-1,Pattern Heuristic,138,0.0006432002410292625,0,False,,False,0,multiple,True
+101,sim,28,1,E-2400,63,9.08002257347107e-05,0,True,immediate_win,False,128,win,True
+102,sim,26,1,Pattern Heuristic,108,0.03567409981042147,0,False,,False,0,quiet,False
+102,sim,27,-1,E-2400,138,9.009987115859985e-05,0,True,multiple_threats,False,128,multiple,True
+102,sim,28,1,Pattern Heuristic,63,0.0002285996451973915,0,False,,False,0,win,True
+103,sim,6,1,E-2400,126,2.2007996002212167,128,False,,False,128,quiet,False
+103,sim,7,-1,C2 Tactical-filtered MCTS,82,0.1378085995092988,128,False,,False,128,quiet,False
+103,sim,8,1,E-2400,125,0.3540572999045253,128,False,,False,128,quiet,False
+103,sim,9,-1,C2 Tactical-filtered MCTS,124,0.00011220015585422516,0,True,multiple_threats,False,128,multiple,True
+103,sim,10,1,E-2400,129,7.750000804662704e-05,0,True,immediate_win,False,128,win,True
+104,sim,6,1,C2 Tactical-filtered MCTS,141,0.17012010049074888,128,False,,False,128,quiet,False
+104,sim,7,-1,E-2400,97,2.5976293003186584,128,False,,False,128,quiet,False
+104,sim,8,1,C2 Tactical-filtered MCTS,156,0.18180220015347004,128,False,,False,128,quiet,False
+104,sim,9,-1,E-2400,81,1.262164399959147,128,False,,False,128,quiet,False
+104,sim,10,1,C2 Tactical-filtered MCTS,145,0.13377759978175163,128,False,,False,128,quiet,False
+104,sim,11,-1,E-2400,66,0.08700000029057264,128,False,,False,128,quiet,False
+104,sim,12,1,C2 Tactical-filtered MCTS,51,0.00011940021067857742,0,True,multiple_threats,False,128,multiple,True
+104,sim,13,-1,E-2400,126,7.930025458335876e-05,0,True,immediate_win,False,128,win,True
+105,sim,2,1,E-2400,48,2.9555973997339606,128,False,,False,128,quiet,False
+105,sim,3,-1,C2 Tactical-filtered MCTS,65,0.19007410015910864,128,False,,False,128,quiet,False
+105,sim,4,1,E-2400,63,2.100992899388075,128,False,,False,128,quiet,False
+105,sim,5,-1,C2 Tactical-filtered MCTS,50,0.1791387004777789,128,False,,False,128,quiet,False
+105,sim,6,1,E-2400,78,1.4894564002752304,128,False,,False,128,quiet,False
+105,sim,7,-1,C2 Tactical-filtered MCTS,33,0.14331050030887127,128,False,,False,128,quiet,False
+105,sim,8,1,E-2400,93,1.5196567000821233,128,False,,False,128,quiet,False
+105,sim,9,-1,C2 Tactical-filtered MCTS,108,0.00011699926108121872,0,True,unique_defense,False,128,block,True
+105,sim,10,1,E-2400,94,1.5377866001799703,128,False,,False,128,quiet,False
+105,sim,11,-1,C2 Tactical-filtered MCTS,97,0.20063530001789331,128,False,,False,128,quiet,False
+105,sim,12,1,E-2400,92,1.4412085004150867,128,False,,False,128,quiet,False
+105,sim,13,-1,C2 Tactical-filtered MCTS,68,0.14357730001211166,128,False,,False,128,quiet,False
+105,sim,14,1,E-2400,91,0.013631099835038185,128,False,,False,128,quiet,False
+105,sim,15,-1,C2 Tactical-filtered MCTS,95,0.00011959951370954514,0,True,multiple_threats,False,128,multiple,True
+105,sim,16,1,E-2400,90,7.899943739175797e-05,0,True,immediate_win,False,128,win,True
+106,sim,2,1,C2 Tactical-filtered MCTS,48,0.18802629970014095,128,False,,False,128,quiet,False
+106,sim,3,-1,E-2400,64,2.958027600310743,128,False,,False,128,quiet,False
+106,sim,4,1,C2 Tactical-filtered MCTS,50,0.17318359948694706,128,False,,False,128,quiet,False
+106,sim,5,-1,E-2400,49,2.160971200093627,128,False,,False,128,quiet,False
+106,sim,6,1,C2 Tactical-filtered MCTS,34,0.1734013995155692,128,False,,False,128,quiet,False
+106,sim,7,-1,E-2400,79,1.6474285004660487,128,False,,False,128,quiet,False
+106,sim,8,1,C2 Tactical-filtered MCTS,77,0.16835280042141676,128,False,,False,128,quiet,False
+106,sim,9,-1,E-2400,94,1.1701707998290658,128,False,,False,128,quiet,False
+106,sim,10,1,C2 Tactical-filtered MCTS,109,0.000112900510430336,0,True,unique_defense,False,128,block,True
+106,sim,11,-1,E-2400,93,1.2636270998045802,128,False,,False,128,quiet,False
+106,sim,12,1,C2 Tactical-filtered MCTS,52,0.1647582994773984,128,False,,False,128,quiet,False
+106,sim,13,-1,E-2400,95,1.3938838001340628,128,False,,False,128,quiet,False
+106,sim,14,1,C2 Tactical-filtered MCTS,137,0.13926339987665415,128,False,,False,128,quiet,False
+106,sim,15,-1,E-2400,92,0.013462000526487827,128,False,,False,128,quiet,False
+106,sim,16,1,C2 Tactical-filtered MCTS,91,0.00012150034308433533,0,True,multiple_threats,False,128,multiple,True
+106,sim,17,-1,E-2400,96,7.889978587627411e-05,0,True,immediate_win,False,128,win,True
+107,sim,26,1,E-2400,108,0.3910002000629902,128,False,,False,128,quiet,False
+107,sim,27,-1,C2 Tactical-filtered MCTS,138,0.00015489943325519562,0,True,multiple_threats,False,128,multiple,True
+107,sim,28,1,E-2400,63,8.380040526390076e-05,0,True,immediate_win,False,128,win,True
+108,sim,26,1,C2 Tactical-filtered MCTS,33,0.1801032004877925,128,False,,False,128,quiet,False
+108,sim,27,-1,E-2400,108,1.8619841998443007,128,False,,False,128,quiet,False
+108,sim,28,1,C2 Tactical-filtered MCTS,205,0.24791449960321188,128,False,,False,128,quiet,False
+108,sim,29,-1,E-2400,189,2.0292493999004364,128,False,,False,128,quiet,False
+108,sim,30,1,C2 Tactical-filtered MCTS,168,0.18624900002032518,128,False,,False,128,quiet,False
+108,sim,31,-1,E-2400,36,1.7748659998178482,128,False,,False,128,quiet,False
+108,sim,32,1,C2 Tactical-filtered MCTS,21,0.22272100020200014,128,False,,False,128,quiet,False
+108,sim,33,-1,E-2400,81,1.6693848995491862,128,False,,False,128,quiet,False
+108,sim,34,1,C2 Tactical-filtered MCTS,96,0.00017290003597736359,0,True,unique_defense,False,128,block,True
+108,sim,35,-1,E-2400,67,1.211357799358666,128,False,,False,128,quiet,False
+108,sim,36,1,C2 Tactical-filtered MCTS,156,0.17054220009595156,128,False,,False,128,quiet,False
+108,sim,37,-1,E-2400,83,0.015964199788868427,128,False,,False,128,quiet,False
+108,sim,38,1,C2 Tactical-filtered MCTS,19,0.00015329942107200623,0,True,multiple_threats,False,128,multiple,True
+108,sim,39,-1,E-2400,99,8.430052548646927e-05,0,True,immediate_win,False,128,win,True
+109,sim,6,1,E-2400,126,1.8004286997020245,128,False,,False,128,quiet,False
+109,sim,7,-1,O-1000,43,2.922342700883746,128,False,,False,128,quiet,False
+109,sim,8,1,E-2400,125,0.09711119998246431,128,False,,False,128,quiet,False
+109,sim,9,-1,O-1000,3,2.2857998004183173,128,False,,False,128,multiple,False
+109,sim,10,1,E-2400,129,8.839927613735199e-05,0,True,immediate_win,False,128,win,True
+110,sim,6,1,O-1000,126,2.9612571001052856,128,False,,False,128,quiet,False
+110,sim,7,-1,E-2400,129,1.736986399628222,128,False,,False,128,quiet,False
+110,sim,8,1,O-1000,142,2.086374499835074,128,False,,False,128,quiet,False
+110,sim,9,-1,E-2400,97,1.4082858003675938,128,False,,False,128,quiet,False
+110,sim,10,1,O-1000,141,1.5506819002330303,128,False,,False,128,quiet,False
+110,sim,11,-1,E-2400,81,0.21144619956612587,128,False,,False,128,quiet,False
+110,sim,12,1,O-1000,144,0.9545038007199764,128,False,,False,128,multiple,False
+110,sim,13,-1,E-2400,145,9.249988943338394e-05,0,True,immediate_win,False,128,win,True
+111,sim,2,1,E-2400,48,2.9510789001360536,128,False,,False,128,quiet,False
+111,sim,3,-1,O-1000,32,2.3595333993434906,128,False,,False,128,quiet,False
+111,sim,4,1,E-2400,63,1.9358735997229815,128,False,,False,128,quiet,False
+111,sim,5,-1,O-1000,17,1.2138487007468939,128,False,,False,128,quiet,False
+111,sim,6,1,E-2400,78,1.7481514997780323,128,False,,False,128,quiet,False
+111,sim,7,-1,O-1000,31,1.5573861999437213,128,False,,False,128,quiet,False
+111,sim,8,1,E-2400,93,0.009403400123119354,128,False,,False,128,quiet,False
+111,sim,9,-1,O-1000,33,0.839890600182116,128,False,,False,128,multiple,True
+111,sim,10,1,E-2400,108,9.139999747276306e-05,0,True,immediate_win,False,128,win,True
+112,sim,2,1,O-1000,32,2.961523899808526,128,False,,False,128,quiet,False
+112,sim,3,-1,E-2400,64,2.325096799992025,128,False,,False,128,quiet,False
+112,sim,4,1,O-1000,31,1.94641700014472,128,False,,False,128,quiet,False
+112,sim,5,-1,E-2400,79,1.1910438993945718,128,False,,False,128,quiet,False
+112,sim,6,1,O-1000,17,1.7980345003306866,128,False,,False,128,quiet,False
+112,sim,7,-1,E-2400,94,1.5380609994754195,128,False,,False,128,quiet,False
+112,sim,8,1,O-1000,33,1.129326599650085,128,False,,False,128,quiet,False
+112,sim,9,-1,E-2400,49,0.008023600094020367,128,False,,False,128,quiet,False
+112,sim,10,1,O-1000,47,0.6909015001729131,128,False,,False,128,multiple,False
+112,sim,11,-1,E-2400,34,8.929986506700516e-05,0,True,immediate_win,False,128,win,True
+113,sim,26,1,E-2400,108,0.2257489999756217,128,False,,False,128,quiet,False
+113,sim,27,-1,O-1000,132,2.7951058000326157,128,False,,False,128,multiple,False
+113,sim,28,1,E-2400,138,9.610038250684738e-05,0,True,immediate_win,False,128,win,True
+114,sim,26,1,O-1000,77,2.961602699942887,128,False,,False,128,quiet,False
+114,sim,27,-1,E-2400,79,8.870009332895279e-05,0,True,unique_defense,False,128,block,True
+114,sim,28,1,O-1000,92,2.348854700103402,128,False,,False,128,quiet,False
+114,sim,29,-1,E-2400,108,1.871594900265336,128,False,,False,128,quiet,False
+114,sim,30,1,O-1000,62,1.229055699892342,128,False,,False,128,quiet,False
+114,sim,31,-1,E-2400,36,1.7656982000917196,128,False,,False,128,quiet,False
+114,sim,32,1,O-1000,61,1.5561033999547362,128,False,,False,128,quiet,False
+114,sim,33,-1,E-2400,21,0.03658369928598404,128,False,,False,128,quiet,False
+114,sim,34,1,O-1000,63,0.9412159994244576,128,False,,False,128,multiple,False
+114,sim,35,-1,E-2400,81,0.00010329950600862503,0,True,immediate_win,False,128,win,True
+115,sim,6,1,E-2400,126,1.8029572004452348,128,False,,False,128,quiet,False
+115,sim,7,-1,O-4000,31,2.921747600659728,128,False,,False,128,quiet,False
+115,sim,8,1,E-2400,125,0.09518249984830618,128,False,,False,128,quiet,False
+115,sim,9,-1,O-4000,3,2.3136060992255807,128,False,,False,128,multiple,False
+115,sim,10,1,E-2400,129,9.249988943338394e-05,0,True,immediate_win,False,128,win,True
+116,sim,6,1,O-4000,142,2.964157300069928,128,False,,False,128,quiet,False
+116,sim,7,-1,E-2400,97,1.6392976995557547,128,False,,False,128,quiet,False
+116,sim,8,1,O-4000,143,1.937932400032878,128,False,,False,128,quiet,False
+116,sim,9,-1,E-2400,81,1.3089824998751283,128,False,,False,128,quiet,False
+116,sim,10,1,O-4000,126,1.1880962997674942,128,False,,False,128,quiet,False
+116,sim,11,-1,E-2400,129,0.021134300157427788,128,False,,False,128,quiet,False
+116,sim,12,1,O-4000,141,1.36520029976964,128,False,,False,128,multiple,False
+116,sim,13,-1,E-2400,145,9.169988334178925e-05,0,True,immediate_win,False,128,win,True
+117,sim,2,1,E-2400,48,2.950756900012493,128,False,,False,128,quiet,False
+117,sim,3,-1,O-4000,32,2.3622903004288673,128,False,,False,128,quiet,False
+117,sim,4,1,E-2400,63,1.9330771006643772,128,False,,False,128,quiet,False
+117,sim,5,-1,O-4000,31,1.2160171996802092,128,False,,False,128,quiet,False
+117,sim,6,1,E-2400,78,1.8213343005627394,128,False,,False,128,quiet,False
+117,sim,7,-1,O-4000,17,1.5153637006878853,128,False,,False,128,quiet,False
+117,sim,8,1,E-2400,93,0.010471000336110592,128,False,,False,128,quiet,False
+117,sim,9,-1,O-4000,33,1.0899940999224782,128,False,,False,128,multiple,True
+117,sim,10,1,E-2400,108,8.620042353868484e-05,0,True,immediate_win,False,128,win,True
+118,sim,2,1,O-4000,32,2.9644316006451845,128,False,,False,128,quiet,False
+118,sim,3,-1,E-2400,64,2.321840299293399,128,False,,False,128,quiet,False
+118,sim,4,1,O-4000,33,1.948488699272275,128,False,,False,128,quiet,False
+118,sim,5,-1,E-2400,34,1.1627642000094056,128,False,,False,128,quiet,False
+118,sim,6,1,O-4000,48,1.79254059959203,128,False,,False,128,quiet,False
+118,sim,7,-1,E-2400,49,1.4269053991883993,128,False,,False,128,quiet,False
+118,sim,8,1,O-4000,47,1.141418400220573,128,False,,False,128,quiet,False
+118,sim,9,-1,E-2400,79,0.010003600269556046,128,False,,False,128,quiet,False
+118,sim,10,1,O-4000,62,0.8626596005633473,128,False,,False,128,multiple,False
+118,sim,11,-1,E-2400,19,9.209942072629929e-05,0,True,immediate_win,False,128,win,True
+119,sim,26,1,E-2400,108,0.2259579999372363,128,False,,False,128,quiet,False
+119,sim,27,-1,O-4000,52,2.8245814004912972,128,False,,False,128,multiple,False
+119,sim,28,1,E-2400,138,0.00010139960795640945,0,True,immediate_win,False,128,win,True
+120,sim,26,1,O-4000,77,2.964518600143492,128,False,,False,128,quiet,False
+120,sim,27,-1,E-2400,79,8.689984679222107e-05,0,True,unique_defense,False,128,block,True
+120,sim,28,1,O-4000,92,2.348389300517738,128,False,,False,128,quiet,False
+120,sim,29,-1,E-2400,108,1.8690053997561336,128,False,,False,128,quiet,False
+120,sim,30,1,O-4000,62,1.2259183004498482,128,False,,False,128,quiet,False
+120,sim,31,-1,E-2400,36,1.7678031995892525,128,False,,False,128,quiet,False
+120,sim,32,1,O-4000,61,1.5540466997772455,128,False,,False,128,quiet,False
+120,sim,33,-1,E-2400,21,0.03835419937968254,128,False,,False,128,quiet,False
+120,sim,34,1,O-4000,63,0.758508900180459,128,False,,False,128,multiple,False
+120,sim,35,-1,E-2400,81,9.71006229519844e-05,0,True,immediate_win,False,128,win,True
+121,sim,6,1,E-2400,126,1.8028793008998036,128,False,,False,128,quiet,False
+121,sim,7,-1,DDQN,125,0.0017993999645113945,0,False,,False,0,quiet,False
+121,sim,8,1,E-2400,129,2.9020933993160725,128,False,,False,128,quiet,False
+121,sim,9,-1,DDQN,130,0.0016692997887730598,0,False,,False,0,block,True
+121,sim,10,1,E-2400,144,2.0578193003311753,128,False,,False,128,quiet,False
+121,sim,11,-1,DDQN,97,0.0017379000782966614,0,False,,False,0,quiet,False
+121,sim,12,1,E-2400,83,1.2981388000771403,128,False,,False,128,quiet,False
+121,sim,13,-1,DDQN,139,0.0017921999096870422,0,False,,False,0,quiet,False
+121,sim,14,1,E-2400,153,8.67992639541626e-05,0,True,unique_defense,False,128,block,True
+121,sim,15,-1,DDQN,98,0.0016916003078222275,0,False,,False,0,quiet,False
+121,sim,16,1,E-2400,160,1.0808828994631767,128,False,,False,128,quiet,False
+121,sim,17,-1,DDQN,176,0.0020712995901703835,0,False,,False,0,block,True
+121,sim,18,1,E-2400,95,1.834582700394094,128,False,,False,128,quiet,False
+121,sim,19,-1,DDQN,114,0.0019901003688573837,0,False,,False,0,quiet,False
+121,sim,20,1,E-2400,146,1.2112007001414895,128,False,,False,128,quiet,False
+121,sim,21,-1,DDQN,82,0.0017142994329333305,0,False,,False,0,quiet,False
+121,sim,22,1,E-2400,66,9.380001574754715e-05,0,True,unique_defense,False,128,block,True
+121,sim,23,-1,DDQN,124,0.0015724003314971924,0,False,,False,0,quiet,False
+121,sim,24,1,E-2400,110,1.002526099793613,128,False,,False,128,quiet,False
+121,sim,25,-1,DDQN,174,0.0019449004903435707,0,False,,False,0,quiet,False
+121,sim,26,1,E-2400,145,0.6461719004437327,128,False,,False,128,quiet,False
+121,sim,27,-1,DDQN,143,0.0016296999529004097,0,False,,False,0,quiet,False
+121,sim,28,1,E-2400,147,0.3742154994979501,128,False,,False,128,quiet,False
+121,sim,29,-1,DDQN,148,0.0019710995256900787,0,False,,False,0,block,True
+121,sim,30,1,E-2400,132,0.37927040085196495,128,False,,False,128,quiet,False
+121,sim,31,-1,DDQN,162,0.001869899220764637,0,False,,False,0,quiet,False
+121,sim,32,1,E-2400,118,0.3641488002613187,128,False,,False,128,quiet,False
+121,sim,33,-1,DDQN,104,0.002033000811934471,0,False,,False,0,block,True
+121,sim,34,1,E-2400,190,0.3996203001588583,128,False,,False,128,quiet,False
+121,sim,35,-1,DDQN,175,0.0019436003640294075,0,False,,False,0,quiet,False
+121,sim,36,1,E-2400,177,0.2633686996996403,128,False,,False,128,quiet,False
+121,sim,37,-1,DDQN,171,0.001613900065422058,0,False,,False,0,quiet,False
+121,sim,38,1,E-2400,161,0.31732659973204136,128,False,,False,128,quiet,False
+121,sim,39,-1,DDQN,193,0.0015964005142450333,0,False,,False,0,block,True
+121,sim,40,1,E-2400,131,0.2472658008337021,128,False,,False,128,quiet,False
+121,sim,41,-1,DDQN,155,0.0015959003940224648,0,False,,False,0,quiet,False
+121,sim,42,1,E-2400,187,0.2482930002734065,128,False,,False,128,quiet,False
+121,sim,43,-1,DDQN,123,0.001584099605679512,0,False,,False,0,quiet,False
+121,sim,44,1,E-2400,107,0.00010230019688606262,0,True,unique_defense,False,128,block,True
+121,sim,45,-1,DDQN,173,0.0015401998534798622,0,False,,False,0,quiet,False
+121,sim,46,1,E-2400,172,9.520072489976883e-05,0,True,unique_defense,False,128,block,True
+121,sim,47,-1,DDQN,157,0.0015290994197130203,0,False,,False,0,quiet,False
+121,sim,48,1,E-2400,99,0.20099909976124763,128,False,,False,128,quiet,False
+121,sim,49,-1,DDQN,115,0.0015735002234578133,0,False,,False,0,block,True
+121,sim,50,1,E-2400,116,0.20651260018348694,128,False,,False,128,quiet,False
+121,sim,51,-1,DDQN,141,0.0016251998022198677,0,False,,False,0,block,False
+121,sim,52,1,E-2400,101,0.00011129956692457199,0,True,immediate_win,False,128,win,True
+122,sim,6,1,DDQN,142,0.002272999845445156,0,False,,False,0,quiet,False
+122,sim,7,-1,E-2400,97,1.4904944999143481,128,False,,False,128,quiet,False
+122,sim,8,1,DDQN,156,0.001666800118982792,0,False,,False,0,quiet,False
+122,sim,9,-1,E-2400,170,2.325463299639523,128,False,,False,128,quiet,False
+122,sim,10,1,DDQN,157,0.0016871998086571693,0,False,,False,0,quiet,False
+122,sim,11,-1,E-2400,172,8.659996092319489e-05,0,True,unique_defense,False,128,block,True
+122,sim,12,1,DDQN,129,0.0015855003148317337,0,False,,False,0,quiet,False
+122,sim,13,-1,E-2400,130,1.8549263998866081,128,False,,False,128,quiet,False
+122,sim,14,1,DDQN,143,0.0017099995166063309,0,False,,False,0,quiet,False
+122,sim,15,-1,E-2400,171,1.7441135002300143,128,False,,False,128,quiet,False
+122,sim,16,1,DDQN,114,0.0016642995178699493,0,False,,False,0,quiet,False
+122,sim,17,-1,E-2400,100,9.150058031082153e-05,0,True,unique_defense,False,128,block,True
+122,sim,18,1,DDQN,173,0.0015683993697166443,0,False,,False,0,quiet,False
+122,sim,19,-1,E-2400,169,1.1821028999984264,128,False,,False,128,quiet,False
+122,sim,20,1,DDQN,168,0.0016506994143128395,0,False,,False,0,block,True
+122,sim,21,-1,E-2400,144,1.61622320022434,128,False,,False,128,quiet,False
+122,sim,22,1,DDQN,125,0.001997699961066246,0,False,,False,0,quiet,False
+122,sim,23,-1,E-2400,126,9.199976921081543e-05,0,True,unique_defense,False,128,block,True
+122,sim,24,1,DDQN,158,0.0018838997930288315,0,False,,False,0,quiet,False
+122,sim,25,-1,E-2400,188,8.669961243867874e-05,0,True,unique_defense,False,128,block,True
+122,sim,26,1,DDQN,141,0.0018712999299168587,0,False,,False,0,quiet,False
+122,sim,27,-1,E-2400,109,8.899997919797897e-05,0,True,multiple_threats,False,128,multiple,True
+122,sim,28,1,DDQN,189,0.001864500343799591,0,False,,False,0,win,True
+123,sim,2,1,E-2400,48,2.9508880004286766,128,False,,False,128,quiet,False
+123,sim,3,-1,DDQN,79,0.001681700348854065,0,False,,False,0,quiet,False
+123,sim,4,1,E-2400,49,2.1123400991782546,128,False,,False,128,quiet,False
+123,sim,5,-1,DDQN,65,0.0016874996945261955,0,False,,False,0,quiet,False
+123,sim,6,1,E-2400,47,1.7216924000531435,128,False,,False,128,quiet,False
+123,sim,7,-1,DDQN,50,0.0016463994979858398,0,False,,False,0,quiet,False
+123,sim,8,1,E-2400,46,1.4341147998347878,128,False,,False,128,quiet,False
+123,sim,9,-1,DDQN,45,0.001633799634873867,0,False,,False,0,block,True
+123,sim,10,1,E-2400,63,1.4817217998206615,128,False,,False,128,quiet,False
+123,sim,11,-1,DDQN,93,0.0016499003395438194,0,False,,False,0,quiet,False
+123,sim,12,1,E-2400,51,0.934910099953413,128,False,,False,128,quiet,False
+123,sim,13,-1,DDQN,80,0.0016530994325876236,0,False,,False,0,quiet,False
+123,sim,14,1,E-2400,35,1.2786669991910458,128,False,,False,128,quiet,False
+123,sim,15,-1,DDQN,77,0.0016422001644968987,0,False,,False,0,quiet,False
+123,sim,16,1,E-2400,21,0.9881100999191403,128,False,,False,128,quiet,False
+123,sim,17,-1,DDQN,7,0.0016462001949548721,0,False,,False,0,block,True
+123,sim,18,1,E-2400,78,0.7758789006620646,128,False,,False,128,quiet,False
+123,sim,19,-1,DDQN,109,0.001675100065767765,0,False,,False,0,quiet,False
+123,sim,20,1,E-2400,61,9.58004966378212e-05,0,True,unique_defense,False,128,block,True
+123,sim,21,-1,DDQN,125,0.001594599336385727,0,False,,False,0,quiet,False
+123,sim,22,1,E-2400,141,8.689984679222107e-05,0,True,unique_defense,False,128,block,True
+123,sim,23,-1,DDQN,110,0.0015675006434321404,0,False,,False,0,quiet,False
+123,sim,24,1,E-2400,95,8.680019527673721e-05,0,True,unique_defense,False,128,block,True
+123,sim,25,-1,DDQN,107,0.001551300287246704,0,False,,False,0,quiet,False
+123,sim,26,1,E-2400,121,8.619949221611023e-05,0,True,unique_defense,False,128,block,True
+123,sim,27,-1,DDQN,108,0.001622399315237999,0,False,,False,0,quiet,False
+123,sim,28,1,E-2400,106,9.160023182630539e-05,0,True,multiple_threats,False,128,multiple,True
+123,sim,29,-1,DDQN,111,0.0015772003680467606,0,False,,False,0,win,True
+124,sim,2,1,DDQN,83,0.001716800034046173,0,False,,False,0,quiet,False
+124,sim,3,-1,E-2400,97,2.9511943999677896,128,False,,False,128,quiet,False
+124,sim,4,1,DDQN,85,0.001609499566257,0,False,,False,0,quiet,False
+124,sim,5,-1,E-2400,82,2.3475817004218698,128,False,,False,128,quiet,False
+124,sim,6,1,DDQN,99,0.0017416998744010925,0,False,,False,0,quiet,False
+124,sim,7,-1,E-2400,67,1.3945661000907421,128,False,,False,128,quiet,False
+124,sim,8,1,DDQN,112,0.0017010001465678215,0,False,,False,0,quiet,False
+124,sim,9,-1,E-2400,52,1.4864681996405125,128,False,,False,128,quiet,False
+124,sim,10,1,DDQN,37,0.001633799634873867,0,False,,False,0,block,True
+124,sim,11,-1,E-2400,66,1.5080148000270128,128,False,,False,128,quiet,False
+124,sim,12,1,DDQN,113,0.002118399366736412,0,False,,False,0,quiet,False
+124,sim,13,-1,E-2400,71,1.0800377000123262,128,False,,False,128,quiet,False
+124,sim,14,1,DDQN,114,0.002005700021982193,0,False,,False,0,quiet,False
+124,sim,15,-1,E-2400,115,1.3711864007636905,128,False,,False,128,quiet,False
+124,sim,16,1,DDQN,84,0.0016684997826814651,0,False,,False,0,quiet,False
+124,sim,17,-1,E-2400,98,0.9009543992578983,128,False,,False,128,quiet,False
+124,sim,18,1,DDQN,129,0.0016255993396043777,0,False,,False,0,quiet,False
+124,sim,19,-1,E-2400,69,9.320024400949478e-05,0,True,multiple_threats,False,128,multiple,True
+124,sim,20,1,DDQN,144,0.001631299965083599,0,False,,False,0,win,True
+125,sim,26,1,E-2400,108,0.222032499499619,128,False,,False,128,quiet,False
+125,sim,27,-1,DDQN,79,0.0018024006858468056,0,False,,False,0,multiple,False
+125,sim,28,1,E-2400,138,9.620003402233124e-05,0,True,immediate_win,False,128,win,True
+126,sim,26,1,DDQN,77,0.0016130004078149796,0,False,,False,0,quiet,False
+126,sim,27,-1,E-2400,79,8.96994024515152e-05,0,True,unique_defense,False,128,block,True
+126,sim,28,1,DDQN,108,0.0015674000605940819,0,False,,False,0,quiet,False
+126,sim,29,-1,E-2400,63,8.859951049089432e-05,0,True,multiple_threats,False,128,multiple,True
+126,sim,30,1,DDQN,138,0.001551300287246704,0,False,,False,0,win,True
+127,sim,6,1,E-4000,126,2.927444599568844,128,False,,False,128,quiet,False
+127,sim,7,-1,Random,38,5.680043250322342e-05,0,False,,False,0,quiet,False
+127,sim,8,1,E-4000,125,0.7681971006095409,128,False,,False,128,quiet,False
+127,sim,9,-1,Random,5,5.7899393141269684e-05,0,False,,False,0,multiple,False
+127,sim,10,1,E-4000,129,8.380040526390076e-05,0,True,immediate_win,False,128,win,True
+128,sim,6,1,Random,144,7.029995322227478e-05,0,False,,False,0,quiet,False
+128,sim,7,-1,E-4000,126,3.155375299975276,128,False,,False,128,quiet,False
+128,sim,8,1,Random,104,5.6399963796138763e-05,0,False,,False,0,quiet,False
+128,sim,9,-1,E-4000,81,0.017991299740970135,128,False,,False,128,quiet,False
+128,sim,10,1,Random,146,5.4599717259407043e-05,0,False,,False,0,multiple,False
+128,sim,11,-1,E-4000,66,8.250027894973755e-05,0,True,immediate_win,False,128,win,True
+129,sim,2,1,E-4000,48,3.2336856005713344,128,False,,False,128,quiet,False
+129,sim,3,-1,Random,147,5.709938704967499e-05,0,False,,False,0,quiet,False
+129,sim,4,1,E-4000,64,2.3887308994308114,128,False,,False,128,quiet,False
+129,sim,5,-1,Random,197,5.900021642446518e-05,0,False,,False,0,quiet,False
+129,sim,6,1,E-4000,80,1.7050320003181696,128,False,,False,128,quiet,False
+129,sim,7,-1,Random,113,5.8200210332870483e-05,0,False,,False,0,quiet,False
+129,sim,8,1,E-4000,96,0.026773599907755852,128,False,,False,128,quiet,False
+129,sim,9,-1,Random,13,5.6599266827106476e-05,0,False,,False,0,multiple,False
+129,sim,10,1,E-4000,112,8.250027894973755e-05,0,True,immediate_win,False,128,win,True
+130,sim,2,1,Random,206,5.370005965232849e-05,0,False,,False,0,quiet,False
+130,sim,3,-1,E-4000,174,3.2340288003906608,128,False,,False,128,quiet,False
+130,sim,4,1,Random,169,5.340017378330231e-05,0,False,,False,0,quiet,False
+130,sim,5,-1,E-4000,158,1.9981220997869968,128,False,,False,128,quiet,False
+130,sim,6,1,Random,150,5.699973553419113e-05,0,False,,False,0,quiet,False
+130,sim,7,-1,E-4000,142,2.0535473991185427,128,False,,False,128,quiet,False
+130,sim,8,1,Random,4,5.7999975979328156e-05,0,False,,False,0,quiet,False
+130,sim,9,-1,E-4000,126,0.04693089984357357,128,False,,False,128,quiet,False
+130,sim,10,1,Random,216,5.21000474691391e-05,0,False,,False,0,multiple,False
+130,sim,11,-1,E-4000,110,8.099991828203201e-05,0,True,immediate_win,False,128,win,True
+131,sim,26,1,E-4000,108,0.8906131004914641,128,False,,False,128,quiet,False
+131,sim,27,-1,Random,132,5.719996988773346e-05,0,False,,False,0,multiple,False
+131,sim,28,1,E-4000,138,0.00010010041296482086,0,True,immediate_win,False,128,win,True
+132,sim,26,1,Random,81,5.299970507621765e-05,0,False,,False,0,quiet,False
+132,sim,27,-1,E-4000,19,2.852062400430441,128,False,,False,128,quiet,False
+132,sim,28,1,Random,128,5.550030618906021e-05,0,False,,False,0,quiet,False
+132,sim,29,-1,E-4000,67,0.3629359994083643,128,False,,False,128,quiet,False
+132,sim,30,1,Random,212,5.370005965232849e-05,0,False,,False,0,multiple,False
+132,sim,31,-1,E-4000,83,9.42004844546318e-05,0,True,immediate_win,False,128,win,True
+133,sim,6,1,E-4000,126,2.9283827003091574,128,False,,False,128,quiet,False
+133,sim,7,-1,Tactical,97,0.00027669966220855713,0,False,,False,0,quiet,False
+133,sim,8,1,E-4000,129,0.1697967005893588,128,False,,False,128,quiet,False
+133,sim,9,-1,Tactical,125,0.0002506999298930168,0,False,,False,0,multiple,True
+133,sim,10,1,E-4000,130,7.889978587627411e-05,0,True,immediate_win,False,128,win,True
+134,sim,6,1,Tactical,97,0.0002972995862364769,0,False,,False,0,quiet,False
+134,sim,7,-1,E-4000,82,2.2155194003134966,128,False,,False,128,quiet,False
+134,sim,8,1,Tactical,98,0.0002875998616218567,0,False,,False,0,quiet,False
+134,sim,9,-1,E-4000,110,2.3046973003074527,128,False,,False,128,quiet,False
+134,sim,10,1,Tactical,114,0.00032670050859451294,0,False,,False,0,quiet,False
+134,sim,11,-1,E-4000,124,0.04312619939446449,128,False,,False,128,quiet,False
+134,sim,12,1,Tactical,68,0.0002520997077226639,0,False,,False,0,multiple,True
+134,sim,13,-1,E-4000,138,8.409935981035233e-05,0,True,immediate_win,False,128,win,True
+135,sim,2,1,E-4000,48,3.2335149999707937,128,False,,False,128,quiet,False
+135,sim,3,-1,Tactical,80,0.00026690028607845306,0,False,,False,0,quiet,False
+135,sim,4,1,E-4000,112,2.3880033995956182,128,False,,False,128,quiet,False
+135,sim,5,-1,Tactical,97,0.0002878997474908829,0,False,,False,0,quiet,False
+135,sim,6,1,E-4000,98,1.4892917005345225,128,False,,False,128,quiet,False
+135,sim,7,-1,Tactical,111,0.0003086002543568611,0,False,,False,0,quiet,False
+135,sim,8,1,E-4000,84,1.502976299263537,128,False,,False,128,quiet,False
+135,sim,9,-1,Tactical,113,0.00032929982990026474,0,False,,False,0,quiet,False
+135,sim,10,1,E-4000,70,0.013335799798369408,128,False,,False,128,quiet,False
+135,sim,11,-1,Tactical,126,0.00024410057812929153,0,False,,False,0,multiple,True
+135,sim,12,1,E-4000,56,8.190050721168518e-05,0,True,immediate_win,False,128,win,True
+136,sim,2,1,Tactical,48,0.0002330997958779335,0,False,,False,0,quiet,False
+136,sim,3,-1,E-4000,80,3.2338586999103427,128,False,,False,128,quiet,False
+136,sim,4,1,Tactical,112,0.0002570999786257744,0,False,,False,0,quiet,False
+136,sim,5,-1,E-4000,94,1.9683485999703407,128,False,,False,128,quiet,False
+136,sim,6,1,Tactical,97,0.0002929000183939934,0,False,,False,0,quiet,False
+136,sim,7,-1,E-4000,66,1.4552665995433927,128,False,,False,128,quiet,False
+136,sim,8,1,Tactical,111,0.00032369978725910187,0,False,,False,0,quiet,False
+136,sim,9,-1,E-4000,52,0.014586900360882282,128,False,,False,128,quiet,False
+136,sim,10,1,Tactical,108,0.00026739947497844696,0,False,,False,0,multiple,True
+136,sim,11,-1,E-4000,38,8.199922740459442e-05,0,True,immediate_win,False,128,win,True
+137,sim,26,1,E-4000,108,0.9189304001629353,128,False,,False,128,quiet,False
+137,sim,27,-1,Tactical,138,0.00029090046882629395,0,False,,False,0,multiple,True
+137,sim,28,1,E-4000,63,9.279977530241013e-05,0,True,immediate_win,False,128,win,True
+138,sim,26,1,Tactical,97,0.0004016999155282974,0,False,,False,0,quiet,False
+138,sim,27,-1,E-4000,34,2.181545000523329,128,False,,False,128,quiet,False
+138,sim,28,1,Tactical,112,0.0004765000194311142,0,False,,False,0,quiet,False
+138,sim,29,-1,E-4000,33,0.642866300418973,128,False,,False,128,quiet,False
+138,sim,30,1,Tactical,36,0.00037029944360256195,0,False,,False,0,multiple,True
+138,sim,31,-1,E-4000,31,9.530037641525269e-05,0,True,immediate_win,False,128,win,True
+139,sim,6,1,E-4000,126,2.9278340004384518,128,False,,False,128,quiet,False
+139,sim,7,-1,Pattern Heuristic,125,0.007784299552440643,0,False,,False,0,quiet,False
+139,sim,8,1,E-4000,129,2.200594300404191,128,False,,False,128,quiet,False
+139,sim,9,-1,Pattern Heuristic,130,0.0004385998472571373,0,False,,False,0,block,True
+139,sim,10,1,E-4000,97,1.489134700037539,128,False,,False,128,quiet,False
+139,sim,11,-1,Pattern Heuristic,82,0.009798799641430378,0,False,,False,0,quiet,False
+139,sim,12,1,E-4000,142,1.5772147998213768,128,False,,False,128,quiet,False
+139,sim,13,-1,Pattern Heuristic,157,0.00045350007712841034,0,False,,False,0,block,True
+139,sim,14,1,E-4000,110,1.3168412996456027,128,False,,False,128,quiet,False
+139,sim,15,-1,Pattern Heuristic,158,0.012627100571990013,0,False,,False,0,quiet,False
+139,sim,16,1,E-4000,94,1.0661051999777555,128,False,,False,128,quiet,False
+139,sim,17,-1,Pattern Heuristic,78,0.0005097994580864906,0,False,,False,0,block,True
+139,sim,18,1,E-4000,156,1.1750901006162167,128,False,,False,128,quiet,False
+139,sim,19,-1,Pattern Heuristic,114,0.015220900066196918,0,False,,False,0,quiet,False
+139,sim,20,1,E-4000,170,1.132788099348545,128,False,,False,128,quiet,False
+139,sim,21,-1,Pattern Heuristic,184,0.00048239994794130325,0,False,,False,0,block,True
+139,sim,22,1,E-4000,98,0.5858474997803569,128,False,,False,128,quiet,False
+139,sim,23,-1,Pattern Heuristic,173,0.01783600077033043,0,False,,False,0,quiet,False
+139,sim,24,1,E-4000,141,0.35763739980757236,128,False,,False,128,quiet,False
+139,sim,25,-1,Pattern Heuristic,140,0.017958500422537327,0,False,,False,0,quiet,False
+139,sim,26,1,E-4000,171,0.2992732999846339,128,False,,False,128,quiet,False
+139,sim,27,-1,Pattern Heuristic,186,0.0005206000059843063,0,False,,False,0,block,True
+139,sim,28,1,E-4000,84,0.3412540005519986,128,False,,False,128,quiet,False
+139,sim,29,-1,Pattern Heuristic,70,0.0004786001518368721,0,False,,False,0,block,True
+139,sim,30,1,E-4000,68,0.3076844997704029,128,False,,False,128,quiet,False
+139,sim,31,-1,Pattern Heuristic,172,0.020609300583600998,0,False,,False,0,quiet,False
+139,sim,32,1,E-4000,144,9.940005838871002e-05,0,True,unique_defense,False,128,block,True
+139,sim,33,-1,Pattern Heuristic,200,0.01897399965673685,0,False,,False,0,quiet,False
+139,sim,34,1,E-4000,214,8.909963071346283e-05,0,True,unique_defense,False,128,block,True
+139,sim,35,-1,Pattern Heuristic,187,0.018719700165092945,0,False,,False,0,quiet,False
+139,sim,36,1,E-4000,160,0.2705212002620101,128,False,,False,128,quiet,False
+139,sim,37,-1,Pattern Heuristic,176,0.0004995996132493019,0,False,,False,0,block,True
+139,sim,38,1,E-4000,159,0.25692329928278923,128,False,,False,128,quiet,False
+139,sim,39,-1,Pattern Heuristic,185,0.02158389985561371,0,False,,False,0,quiet,False
+139,sim,40,1,E-4000,188,0.00010879989713430405,0,True,multiple_threats,False,128,multiple,True
+139,sim,41,-1,Pattern Heuristic,183,0.00026430003345012665,0,False,,False,0,win,True
+140,sim,6,1,Pattern Heuristic,126,0.007469000294804573,0,False,,False,0,quiet,False
+140,sim,7,-1,E-4000,129,2.8725764006376266,128,False,,False,128,quiet,False
+140,sim,8,1,Pattern Heuristic,125,0.008901199325919151,0,False,,False,0,quiet,False
+140,sim,9,-1,E-4000,124,8.849985897541046e-05,0,True,unique_defense,False,128,block,True
+140,sim,10,1,Pattern Heuristic,142,0.009744199924170971,0,False,,False,0,quiet,False
+140,sim,11,-1,E-4000,97,1.8380215000361204,128,False,,False,128,quiet,False
+140,sim,12,1,Pattern Heuristic,157,0.01106060016900301,0,False,,False,0,quiet,False
+140,sim,13,-1,E-4000,172,9.249988943338394e-05,0,True,unique_defense,False,128,block,True
+140,sim,14,1,Pattern Heuristic,141,0.012202599085867405,0,False,,False,0,quiet,False
+140,sim,15,-1,E-4000,81,0.015344900079071522,128,False,,False,128,quiet,False
+140,sim,16,1,Pattern Heuristic,65,0.0006476994603872299,0,False,,False,0,multiple,True
+140,sim,17,-1,E-4000,145,8.329935371875763e-05,0,True,immediate_win,False,128,win,True
+141,sim,2,1,E-4000,48,3.2262005005031824,128,False,,False,128,quiet,False
+141,sim,3,-1,Pattern Heuristic,17,0.005432699806988239,0,False,,False,0,quiet,False
+141,sim,4,1,E-4000,80,2.3821811005473137,128,False,,False,128,quiet,False
+141,sim,5,-1,Pattern Heuristic,18,0.008085299283266068,0,False,,False,0,quiet,False
+141,sim,6,1,E-4000,19,1.4042854998260736,128,False,,False,128,quiet,False
+141,sim,7,-1,Pattern Heuristic,32,0.00836149975657463,0,False,,False,0,quiet,False
+141,sim,8,1,E-4000,96,1.6131735006347299,128,False,,False,128,quiet,False
+141,sim,9,-1,Pattern Heuristic,47,0.014414899982511997,0,False,,False,0,quiet,False
+141,sim,10,1,E-4000,112,1.061074299737811,128,False,,False,128,quiet,False
+141,sim,11,-1,Pattern Heuristic,64,0.0005101002752780914,0,False,,False,0,block,True
+141,sim,12,1,E-4000,128,1.233330000191927,128,False,,False,128,quiet,False
+141,sim,13,-1,Pattern Heuristic,144,0.00048639997839927673,0,False,,False,0,block,True
+141,sim,14,1,E-4000,62,1.131861099973321,128,False,,False,128,quiet,False
+141,sim,15,-1,Pattern Heuristic,31,0.014970200136303902,0,False,,False,0,quiet,False
+141,sim,16,1,E-4000,111,0.9035370005294681,128,False,,False,128,quiet,False
+141,sim,17,-1,Pattern Heuristic,34,0.015542600303888321,0,False,,False,0,quiet,False
+141,sim,18,1,E-4000,113,0.5823717005550861,128,False,,False,128,quiet,False
+141,sim,19,-1,Pattern Heuristic,33,0.016064800322055817,0,False,,False,0,quiet,False
+141,sim,20,1,E-4000,35,9.13003459572792e-05,0,True,multiple_threats,False,128,multiple,True
+141,sim,21,-1,Pattern Heuristic,30,0.00025040004402399063,0,False,,False,0,win,True
+142,sim,2,1,Pattern Heuristic,48,0.0026106005534529686,0,False,,False,0,quiet,False
+142,sim,3,-1,E-4000,80,3.229336000047624,128,False,,False,128,quiet,False
+142,sim,4,1,Pattern Heuristic,49,0.007904999889433384,0,False,,False,0,quiet,False
+142,sim,5,-1,E-4000,66,1.812118399888277,128,False,,False,128,quiet,False
+142,sim,6,1,Pattern Heuristic,50,0.009333999827504158,0,False,,False,0,quiet,False
+142,sim,7,-1,E-4000,47,1.413820800371468,128,False,,False,128,quiet,False
+142,sim,8,1,Pattern Heuristic,52,0.00953379925340414,0,False,,False,0,quiet,False
+142,sim,9,-1,E-4000,51,8.729938417673111e-05,0,True,unique_defense,False,128,block,True
+142,sim,10,1,Pattern Heuristic,36,0.009990000165998936,0,False,,False,0,quiet,False
+142,sim,11,-1,E-4000,81,1.5764994993805885,128,False,,False,128,quiet,False
+142,sim,12,1,Pattern Heuristic,64,0.011472099460661411,0,False,,False,0,quiet,False
+142,sim,13,-1,E-4000,96,1.1171415001153946,128,False,,False,128,quiet,False
+142,sim,14,1,Pattern Heuristic,111,0.0005080001428723335,0,False,,False,0,block,True
+142,sim,15,-1,E-4000,22,0.7173667000606656,128,False,,False,128,quiet,False
+142,sim,16,1,Pattern Heuristic,78,0.013422700576484203,0,False,,False,0,quiet,False
+142,sim,17,-1,E-4000,92,9.690038859844208e-05,0,True,unique_defense,False,128,block,True
+142,sim,18,1,Pattern Heuristic,63,0.014105699956417084,0,False,,False,0,quiet,False
+142,sim,19,-1,E-4000,33,0.9075266001746058,128,False,,False,128,quiet,False
+142,sim,20,1,Pattern Heuristic,108,0.014451100490987301,0,False,,False,0,quiet,False
+142,sim,21,-1,E-4000,93,8.929986506700516e-05,0,True,unique_defense,False,128,block,True
+142,sim,22,1,Pattern Heuristic,35,0.01469419989734888,0,False,,False,0,quiet,False
+142,sim,23,-1,E-4000,94,1.1405961997807026,128,False,,False,128,quiet,False
+142,sim,24,1,Pattern Heuristic,95,0.0005554994568228722,0,False,,False,0,block,True
+142,sim,25,-1,E-4000,91,0.9351420002058148,128,False,,False,128,quiet,False
+142,sim,26,1,Pattern Heuristic,90,0.0005211001262068748,0,False,,False,0,block,True
+142,sim,27,-1,E-4000,79,0.5790174994617701,128,False,,False,128,quiet,False
+142,sim,28,1,Pattern Heuristic,21,0.014268100261688232,0,False,,False,0,quiet,False
+142,sim,29,-1,E-4000,7,9.430013597011566e-05,0,True,multiple_threats,False,128,multiple,True
+142,sim,30,1,Pattern Heuristic,77,0.00026239920407533646,0,False,,False,0,win,True
+143,sim,26,1,E-4000,108,0.9157121004536748,128,False,,False,128,quiet,False
+143,sim,27,-1,Pattern Heuristic,138,0.0006405003368854523,0,False,,False,0,multiple,True
+143,sim,28,1,E-4000,63,9.230058640241623e-05,0,True,immediate_win,False,128,win,True
+144,sim,26,1,Pattern Heuristic,108,0.03560120053589344,0,False,,False,0,quiet,False
+144,sim,27,-1,E-4000,138,9.159930050373077e-05,0,True,multiple_threats,False,128,multiple,True
+144,sim,28,1,Pattern Heuristic,63,0.00023300014436244965,0,False,,False,0,win,True
+145,sim,6,1,E-4000,126,2.8817126005887985,128,False,,False,128,quiet,False
+145,sim,7,-1,C2 Tactical-filtered MCTS,82,0.13735940027981997,128,False,,False,128,quiet,False
+145,sim,8,1,E-4000,125,0.12020660005509853,128,False,,False,128,quiet,False
+145,sim,9,-1,C2 Tactical-filtered MCTS,124,0.00011620018631219864,0,True,multiple_threats,False,128,multiple,True
+145,sim,10,1,E-4000,129,7.809977978467941e-05,0,True,immediate_win,False,128,win,True
+146,sim,6,1,C2 Tactical-filtered MCTS,141,0.17011409997940063,128,False,,False,128,quiet,False
+146,sim,7,-1,E-4000,97,2.073769399896264,128,False,,False,128,quiet,False
+146,sim,8,1,C2 Tactical-filtered MCTS,156,0.1814954001456499,128,False,,False,128,quiet,False
+146,sim,9,-1,E-4000,81,1.7555752005428076,128,False,,False,128,quiet,False
+146,sim,10,1,C2 Tactical-filtered MCTS,145,0.13363740034401417,128,False,,False,128,quiet,False
+146,sim,11,-1,E-4000,66,0.04332560021430254,128,False,,False,128,quiet,False
+146,sim,12,1,C2 Tactical-filtered MCTS,51,0.00012329965829849243,0,True,multiple_threats,False,128,multiple,True
+146,sim,13,-1,E-4000,126,8.029956370592117e-05,0,True,immediate_win,False,128,win,True
+147,sim,2,1,E-4000,48,3.0231536999344826,128,False,,False,128,quiet,False
+147,sim,3,-1,C2 Tactical-filtered MCTS,65,0.1900282995775342,128,False,,False,128,quiet,False
+147,sim,4,1,E-4000,97,1.7927302001044154,128,False,,False,128,quiet,False
+147,sim,5,-1,C2 Tactical-filtered MCTS,80,0.19120939914137125,128,False,,False,128,quiet,False
+147,sim,6,1,E-4000,111,1.3737743999809027,128,False,,False,128,quiet,False
+147,sim,7,-1,C2 Tactical-filtered MCTS,98,0.18683569971472025,128,False,,False,128,quiet,False
+147,sim,8,1,E-4000,125,1.2833465998992324,128,False,,False,128,quiet,False
+147,sim,9,-1,C2 Tactical-filtered MCTS,139,0.20505880005657673,128,False,,False,128,quiet,False
+147,sim,10,1,E-4000,83,1.1477259993553162,128,False,,False,128,quiet,False
+147,sim,11,-1,C2 Tactical-filtered MCTS,69,0.0001226002350449562,0,True,unique_defense,False,128,block,True
+147,sim,12,1,E-4000,112,1.037202499806881,128,False,,False,128,quiet,False
+147,sim,13,-1,C2 Tactical-filtered MCTS,34,0.18829020019620657,128,False,,False,128,quiet,False
+147,sim,14,1,E-4000,127,1.0114789996296167,128,False,,False,128,quiet,False
+147,sim,15,-1,C2 Tactical-filtered MCTS,39,0.16616949997842312,128,False,,False,128,quiet,False
+147,sim,16,1,E-4000,142,0.014583200216293335,128,False,,False,128,quiet,False
+147,sim,17,-1,C2 Tactical-filtered MCTS,157,0.0001226002350449562,0,True,multiple_threats,False,128,multiple,True
+147,sim,18,1,E-4000,82,7.719919085502625e-05,0,True,immediate_win,False,128,win,True
+148,sim,2,1,C2 Tactical-filtered MCTS,48,0.18789639975875616,128,False,,False,128,quiet,False
+148,sim,3,-1,E-4000,80,3.025623599998653,128,False,,False,128,quiet,False
+148,sim,4,1,C2 Tactical-filtered MCTS,81,0.18143100012093782,128,False,,False,128,quiet,False
+148,sim,5,-1,E-4000,96,1.8024856997653842,128,False,,False,128,quiet,False
+148,sim,6,1,C2 Tactical-filtered MCTS,78,0.18760679941624403,128,False,,False,128,quiet,False
+148,sim,7,-1,E-4000,112,1.5010591996833682,128,False,,False,128,quiet,False
+148,sim,8,1,C2 Tactical-filtered MCTS,47,0.1620557000860572,128,False,,False,128,quiet,False
+148,sim,9,-1,E-4000,128,0.015781299211084843,128,False,,False,128,quiet,False
+148,sim,10,1,C2 Tactical-filtered MCTS,144,0.00011589936912059784,0,True,multiple_threats,False,128,multiple,True
+148,sim,11,-1,E-4000,64,7.649976760149002e-05,0,True,immediate_win,False,128,win,True
+149,sim,26,1,E-4000,108,0.5239608008414507,128,False,,False,128,quiet,False
+149,sim,27,-1,C2 Tactical-filtered MCTS,138,0.00015329942107200623,0,True,multiple_threats,False,128,multiple,True
+149,sim,28,1,E-4000,63,8.45007598400116e-05,0,True,immediate_win,False,128,win,True
+150,sim,26,1,C2 Tactical-filtered MCTS,33,0.18014059960842133,128,False,,False,128,quiet,False
+150,sim,27,-1,E-4000,81,1.9525859002023935,128,False,,False,128,quiet,False
+150,sim,28,1,C2 Tactical-filtered MCTS,159,0.20263919979333878,128,False,,False,128,quiet,False
+150,sim,29,-1,E-4000,96,0.022531400434672832,128,False,,False,128,quiet,False
+150,sim,30,1,C2 Tactical-filtered MCTS,111,0.00014880020171403885,0,True,multiple_threats,False,128,multiple,True
+150,sim,31,-1,E-4000,36,8.289981633424759e-05,0,True,immediate_win,False,128,win,True
+151,sim,6,1,E-4000,126,2.480654900893569,128,False,,False,128,quiet,False
+151,sim,7,-1,O-1000,43,2.096889599226415,128,False,,False,128,quiet,False
+151,sim,8,1,E-4000,125,0.510941999964416,128,False,,False,128,quiet,False
+151,sim,9,-1,O-1000,3,1.7136440994217992,128,False,,False,128,multiple,False
+151,sim,10,1,E-4000,129,9.189918637275696e-05,0,True,immediate_win,False,128,win,True
+152,sim,6,1,O-1000,126,3.035193799994886,128,False,,False,128,quiet,False
+152,sim,7,-1,E-4000,129,1.5204063998535275,128,False,,False,128,quiet,False
+152,sim,8,1,O-1000,142,1.8970034001395106,128,False,,False,128,quiet,False
+152,sim,9,-1,E-4000,97,1.1476344000548124,128,False,,False,128,quiet,False
+152,sim,10,1,O-1000,141,1.3809888996183872,128,False,,False,128,quiet,False
+152,sim,11,-1,E-4000,81,0.009152000769972801,128,False,,False,128,quiet,False
+152,sim,12,1,O-1000,144,0.7860407000407577,128,False,,False,128,multiple,False
+152,sim,13,-1,E-4000,145,9.33995470404625e-05,0,True,immediate_win,False,128,win,True
+153,sim,2,1,E-4000,48,3.0265919994562864,128,False,,False,128,quiet,False
+153,sim,3,-1,O-1000,32,2.016350199468434,128,False,,False,128,quiet,False
+153,sim,4,1,E-4000,80,1.7012843992561102,128,False,,False,128,quiet,False
+153,sim,5,-1,O-1000,31,1.4216149998828769,128,False,,False,128,quiet,False
+153,sim,6,1,E-4000,96,1.0802806001156569,128,False,,False,128,quiet,False
+153,sim,7,-1,O-1000,17,1.2572483997792006,128,False,,False,128,quiet,False
+153,sim,8,1,E-4000,64,1.1509503005072474,128,False,,False,128,quiet,False
+153,sim,9,-1,O-1000,2,0.6281029004603624,128,False,,False,128,block,False
+153,sim,10,1,E-4000,112,9.320024400949478e-05,0,True,immediate_win,False,128,win,True
+154,sim,2,1,O-1000,32,3.0354549000039697,128,False,,False,128,quiet,False
+154,sim,3,-1,E-4000,64,2.003378299996257,128,False,,False,128,quiet,False
+154,sim,4,1,O-1000,31,1.7088751997798681,128,False,,False,128,quiet,False
+154,sim,5,-1,E-4000,80,1.4151251995936036,128,False,,False,128,quiet,False
+154,sim,6,1,O-1000,17,1.085996899753809,128,False,,False,128,quiet,False
+154,sim,7,-1,E-4000,96,1.1968853995203972,128,False,,False,128,quiet,False
+154,sim,8,1,O-1000,33,1.1637156996876001,128,False,,False,128,quiet,False
+154,sim,9,-1,E-4000,112,0.008947599679231644,128,False,,False,128,quiet,False
+154,sim,10,1,O-1000,48,0.501829800195992,128,False,,False,128,multiple,True
+154,sim,11,-1,E-4000,128,9.030010551214218e-05,0,True,immediate_win,False,128,win,True
+155,sim,26,1,E-4000,108,0.3506129002198577,128,False,,False,128,quiet,False
+155,sim,27,-1,O-1000,132,2.89623050019145,128,False,,False,128,multiple,False
+155,sim,28,1,E-4000,138,0.0001029008999466896,0,True,immediate_win,False,128,win,True
+156,sim,26,1,O-1000,77,3.035533900372684,128,False,,False,128,quiet,False
+156,sim,27,-1,E-4000,79,8.769985288381577e-05,0,True,unique_defense,False,128,block,True
+156,sim,28,1,O-1000,92,2.0072555001825094,128,False,,False,128,quiet,False
+156,sim,29,-1,E-4000,19,1.3783440999686718,128,False,,False,128,quiet,False
+156,sim,30,1,O-1000,62,1.5922229997813702,128,False,,False,128,quiet,False
+156,sim,31,-1,E-4000,67,0.09944429993629456,128,False,,False,128,quiet,False
+156,sim,32,1,O-1000,61,0.8107912996783853,128,False,,False,128,multiple,False
+156,sim,33,-1,E-4000,83,0.0001034000888466835,0,True,immediate_win,False,128,win,True
+157,sim,6,1,E-4000,126,2.48043920006603,128,False,,False,128,quiet,False
+157,sim,7,-1,O-4000,31,2.0990725997835398,128,False,,False,128,quiet,False
+157,sim,8,1,E-4000,125,0.5086296005174518,128,False,,False,128,quiet,False
+157,sim,9,-1,O-4000,3,1.7215464999899268,128,False,,False,128,multiple,False
+157,sim,10,1,E-4000,129,8.989963680505753e-05,0,True,immediate_win,False,128,win,True
+158,sim,6,1,O-4000,142,3.0380873000249267,128,False,,False,128,quiet,False
+158,sim,7,-1,E-4000,97,1.4955219998955727,128,False,,False,128,quiet,False
+158,sim,8,1,O-4000,143,1.8927927995100617,128,False,,False,128,quiet,False
+158,sim,9,-1,E-4000,81,0.970668500289321,128,False,,False,128,quiet,False
+158,sim,10,1,O-4000,126,1.3749678004533052,128,False,,False,128,quiet,False
+158,sim,11,-1,E-4000,129,0.03534729965031147,128,False,,False,128,quiet,False
+158,sim,12,1,O-4000,141,0.6846356000751257,128,False,,False,128,multiple,False
+158,sim,13,-1,E-4000,145,9.229965507984161e-05,0,True,immediate_win,False,128,win,True
+159,sim,2,1,E-4000,48,3.0262585002928972,128,False,,False,128,quiet,False
+159,sim,3,-1,O-4000,32,2.0188456000760198,128,False,,False,128,quiet,False
+159,sim,4,1,E-4000,80,1.6988214002922177,128,False,,False,128,quiet,False
+159,sim,5,-1,O-4000,31,1.4238355001434684,128,False,,False,128,quiet,False
+159,sim,6,1,E-4000,96,1.0780584998428822,128,False,,False,128,quiet,False
+159,sim,7,-1,O-4000,17,1.2592807998880744,128,False,,False,128,quiet,False
+159,sim,8,1,E-4000,64,1.1489161998033524,128,False,,False,128,quiet,False
+159,sim,9,-1,O-4000,47,0.7859768001362681,128,False,,False,128,block,False
+159,sim,10,1,E-4000,112,8.669961243867874e-05,0,True,immediate_win,False,128,win,True
+160,sim,2,1,O-4000,32,3.038354500196874,128,False,,False,128,quiet,False
+160,sim,3,-1,E-4000,64,2.0001215999946,128,False,,False,128,quiet,False
+160,sim,4,1,O-4000,33,1.7110785003751516,128,False,,False,128,quiet,False
+160,sim,5,-1,E-4000,80,1.4129401994869113,128,False,,False,128,quiet,False
+160,sim,6,1,O-4000,47,1.0880681006237864,128,False,,False,128,quiet,False
+160,sim,7,-1,E-4000,96,1.1291926000267267,128,False,,False,128,quiet,False
+160,sim,8,1,O-4000,48,1.1797194993123412,128,False,,False,128,quiet,False
+160,sim,9,-1,E-4000,112,0.893804999999702,128,False,,False,128,quiet,False
+160,sim,10,1,O-4000,17,0.6258955001831055,128,False,,False,128,block,False
+160,sim,11,-1,E-4000,128,9.199976921081543e-05,0,True,immediate_win,False,128,win,True
+161,sim,26,1,E-4000,108,0.35080229956656694,128,False,,False,128,quiet,False
+161,sim,27,-1,O-4000,52,2.926118499599397,128,False,,False,128,multiple,False
+161,sim,28,1,E-4000,138,0.00011570006608963013,0,True,immediate_win,False,128,win,True
+162,sim,26,1,O-4000,77,3.038425600156188,128,False,,False,128,quiet,False
+162,sim,27,-1,E-4000,79,8.649937808513641e-05,0,True,unique_defense,False,128,block,True
+162,sim,28,1,O-4000,92,2.0065363999456167,128,False,,False,128,quiet,False
+162,sim,29,-1,E-4000,19,1.376094900071621,128,False,,False,128,quiet,False
+162,sim,30,1,O-4000,62,1.5942460000514984,128,False,,False,128,quiet,False
+162,sim,31,-1,E-4000,67,0.09823819994926453,128,False,,False,128,quiet,False
+162,sim,32,1,O-4000,61,0.8407285995781422,128,False,,False,128,multiple,False
+162,sim,33,-1,E-4000,83,9.54996794462204e-05,0,True,immediate_win,False,128,win,True
+163,sim,6,1,E-4000,126,2.4827663004398346,128,False,,False,128,quiet,False
+163,sim,7,-1,DDQN,125,0.0017847996205091476,0,False,,False,0,quiet,False
+163,sim,8,1,E-4000,129,2.057798800058663,128,False,,False,128,quiet,False
+163,sim,9,-1,DDQN,130,0.001684100367128849,0,False,,False,0,block,True
+163,sim,10,1,E-4000,97,1.497741799801588,128,False,,False,128,quiet,False
+163,sim,11,-1,DDQN,142,0.0017221998423337936,0,False,,False,0,quiet,False
+163,sim,12,1,E-4000,82,1.596029999665916,128,False,,False,128,quiet,False
+163,sim,13,-1,DDQN,67,0.0020284000784158707,0,False,,False,0,block,True
+163,sim,14,1,E-4000,98,1.3546738997101784,128,False,,False,128,quiet,False
+163,sim,15,-1,DDQN,140,0.0017904005944728851,0,False,,False,0,quiet,False
+163,sim,16,1,E-4000,84,1.0517977997660637,128,False,,False,128,quiet,False
+163,sim,17,-1,DDQN,70,0.0016120001673698425,0,False,,False,0,block,True
+163,sim,18,1,E-4000,114,1.199880300089717,128,False,,False,128,quiet,False
+163,sim,19,-1,DDQN,99,0.0016525005921721458,0,False,,False,0,quiet,False
+163,sim,20,1,E-4000,66,1.1239610994234681,128,False,,False,128,quiet,False
+163,sim,21,-1,DDQN,50,0.0016228994354605675,0,False,,False,0,block,True
+163,sim,22,1,E-4000,83,0.6254512006416917,128,False,,False,128,quiet,False
+163,sim,23,-1,DDQN,85,0.001616799272596836,0,False,,False,0,quiet,False
+163,sim,24,1,E-4000,100,0.3471198994666338,128,False,,False,128,quiet,False
+163,sim,25,-1,DDQN,139,0.001653800718486309,0,False,,False,0,quiet,False
+163,sim,26,1,E-4000,138,0.2925781002268195,128,False,,False,128,quiet,False
+163,sim,27,-1,DDQN,141,0.0019572991877794266,0,False,,False,0,quiet,False
+163,sim,28,1,E-4000,143,9.450037032365799e-05,0,True,unique_defense,False,128,block,True
+163,sim,29,-1,DDQN,71,0.001879500225186348,0,False,,False,0,quiet,False
+163,sim,30,1,E-4000,57,8.849985897541046e-05,0,True,unique_defense,False,128,block,True
+163,sim,31,-1,DDQN,155,0.0019571995362639427,0,False,,False,0,quiet,False
+163,sim,32,1,E-4000,170,0.3254543002694845,128,False,,False,128,quiet,False
+163,sim,33,-1,DDQN,153,0.0016550999134778976,0,False,,False,0,quiet,False
+163,sim,34,1,E-4000,167,9.700004011392593e-05,0,True,unique_defense,False,128,block,True
+163,sim,35,-1,DDQN,110,0.0015588998794555664,0,False,,False,0,quiet,False
+163,sim,36,1,E-4000,95,8.939951658248901e-05,0,True,unique_defense,False,128,block,True
+163,sim,37,-1,DDQN,154,0.0015396997332572937,0,False,,False,0,quiet,False
+163,sim,38,1,E-4000,156,0.24368370044976473,128,False,,False,128,quiet,False
+163,sim,39,-1,DDQN,152,0.0019834004342556,0,False,,False,0,quiet,False
+163,sim,40,1,E-4000,151,0.00010200031101703644,0,True,unique_defense,False,128,block,True
+163,sim,41,-1,DDQN,124,0.001922300085425377,0,False,,False,0,quiet,False
+163,sim,42,1,E-4000,109,0.3774525001645088,128,False,,False,128,quiet,False
+163,sim,43,-1,DDQN,169,0.0019356999546289444,0,False,,False,0,quiet,False
+163,sim,44,1,E-4000,184,9.780004620552063e-05,0,True,unique_defense,False,128,block,True
+163,sim,45,-1,DDQN,183,0.0018552998080849648,0,False,,False,0,quiet,False
+163,sim,46,1,E-4000,197,9.309966117143631e-05,0,True,unique_defense,False,128,block,True
+163,sim,47,-1,DDQN,123,0.0018522990867495537,0,False,,False,0,quiet,False
+163,sim,48,1,E-4000,68,0.3490181006491184,128,False,,False,128,quiet,False
+163,sim,49,-1,DDQN,107,0.0015983004122972488,0,False,,False,0,quiet,False
+163,sim,50,1,E-4000,91,0.00010299962013959885,0,True,multiple_threats,False,128,multiple,True
+163,sim,51,-1,DDQN,171,0.0015467004850506783,0,False,,False,0,win,True
+164,sim,6,1,DDQN,142,0.0022673998028039932,0,False,,False,0,quiet,False
+164,sim,7,-1,E-4000,97,2.257799000479281,128,False,,False,128,quiet,False
+164,sim,8,1,DDQN,156,0.0016556000337004662,0,False,,False,0,quiet,False
+164,sim,9,-1,E-4000,81,1.6424798993393779,128,False,,False,128,quiet,False
+164,sim,10,1,DDQN,170,0.0016873003914952278,0,False,,False,0,quiet,False
+164,sim,11,-1,E-4000,114,9.309966117143631e-05,0,True,multiple_threats,False,128,multiple,True
+164,sim,12,1,DDQN,184,0.0016638003289699554,0,False,,False,0,win,True
+165,sim,2,1,E-4000,48,3.0238801008090377,128,False,,False,128,quiet,False
+165,sim,3,-1,DDQN,79,0.0022168001160025597,0,False,,False,0,quiet,False
+165,sim,4,1,E-4000,111,2.0066084004938602,128,False,,False,128,quiet,False
+165,sim,5,-1,DDQN,65,0.001791500486433506,0,False,,False,0,quiet,False
+165,sim,6,1,E-4000,97,1.3621864998713136,128,False,,False,128,quiet,False
+165,sim,7,-1,DDQN,64,0.001729799434542656,0,False,,False,0,quiet,False
+165,sim,8,1,E-4000,125,1.1748458007350564,128,False,,False,128,quiet,False
+165,sim,9,-1,DDQN,83,0.001987600699067116,0,False,,False,0,quiet,False
+165,sim,10,1,E-4000,139,1.37125960085541,128,False,,False,128,quiet,False
+165,sim,11,-1,DDQN,153,0.001804899424314499,0,False,,False,0,block,True
+165,sim,12,1,E-4000,126,1.064805000089109,128,False,,False,128,quiet,False
+165,sim,13,-1,DDQN,51,0.001894199289381504,0,False,,False,0,quiet,False
+165,sim,14,1,E-4000,93,0.9174723997712135,128,False,,False,128,quiet,False
+165,sim,15,-1,DDQN,67,0.0016596997156739235,0,False,,False,0,quiet,False
+165,sim,16,1,E-4000,37,0.7916672993451357,128,False,,False,128,quiet,False
+165,sim,17,-1,DDQN,95,0.001629900187253952,0,False,,False,0,quiet,False
+165,sim,18,1,E-4000,141,0.47655340004712343,128,False,,False,128,quiet,False
+165,sim,19,-1,DDQN,66,0.0016343994066119194,0,False,,False,0,quiet,False
+165,sim,20,1,E-4000,68,9.609945118427277e-05,0,True,multiple_threats,False,128,multiple,True
+165,sim,21,-1,DDQN,63,0.0015710005536675453,0,False,,False,0,win,True
+166,sim,2,1,DDQN,83,0.0016714995726943016,0,False,,False,0,quiet,False
+166,sim,3,-1,E-4000,97,3.024753900244832,128,False,,False,128,quiet,False
+166,sim,4,1,DDQN,85,0.0017080996185541153,0,False,,False,0,quiet,False
+166,sim,5,-1,E-4000,81,1.5524645997211337,128,False,,False,128,quiet,False
+166,sim,6,1,DDQN,113,0.0016322992742061615,0,False,,False,0,quiet,False
+166,sim,7,-1,E-4000,65,1.8727195002138615,128,False,,False,128,quiet,False
+166,sim,8,1,DDQN,99,0.0016182996332645416,0,False,,False,0,quiet,False
+166,sim,9,-1,E-4000,49,1.6278329994529486,128,False,,False,128,quiet,False
+166,sim,10,1,DDQN,33,0.001666700467467308,0,False,,False,0,block,True
+166,sim,11,-1,E-4000,71,0.975755600258708,128,False,,False,128,quiet,False
+166,sim,12,1,DDQN,115,0.0016216998919844627,0,False,,False,0,quiet,False
+166,sim,13,-1,E-4000,131,0.9858721997588873,128,False,,False,128,quiet,False
+166,sim,14,1,DDQN,114,0.0015802998095750809,0,False,,False,0,quiet,False
+166,sim,15,-1,E-4000,117,1.0519207995384932,128,False,,False,128,quiet,False
+166,sim,16,1,DDQN,84,0.0016361000016331673,0,False,,False,0,quiet,False
+166,sim,17,-1,E-4000,145,0.9331486998125911,128,False,,False,128,quiet,False
+166,sim,18,1,DDQN,82,0.001651800237596035,0,False,,False,0,quiet,False
+166,sim,19,-1,E-4000,86,9.260047227144241e-05,0,True,unique_defense,False,128,block,True
+166,sim,20,1,DDQN,129,0.0015585999935865402,0,False,,False,0,quiet,False
+166,sim,21,-1,E-4000,144,8.669961243867874e-05,0,True,multiple_threats,False,128,multiple,True
+166,sim,22,1,DDQN,69,0.0015550004318356514,0,False,,False,0,win,True
+167,sim,26,1,E-4000,108,0.34707010071724653,128,False,,False,128,quiet,False
+167,sim,27,-1,DDQN,79,0.001797400414943695,0,False,,False,0,multiple,False
+167,sim,28,1,E-4000,138,9.709969162940979e-05,0,True,immediate_win,False,128,win,True
+168,sim,26,1,DDQN,77,0.0015645995736122131,0,False,,False,0,quiet,False
+168,sim,27,-1,E-4000,79,8.84002074599266e-05,0,True,unique_defense,False,128,block,True
+168,sim,28,1,DDQN,108,0.0015634996816515923,0,False,,False,0,quiet,False
+168,sim,29,-1,E-4000,63,8.959975093603134e-05,0,True,multiple_threats,False,128,multiple,True
+168,sim,30,1,DDQN,138,0.001605500467121601,0,False,,False,0,win,True
+169,sim,6,1,R-4000,126,0.013730600476264954,0,False,,False,0,quiet,False
+169,sim,7,-1,Random,38,5.8399513363838196e-05,0,False,,False,0,quiet,False
+169,sim,8,1,R-4000,125,0.03644409961998463,0,False,,False,0,quiet,False
+169,sim,9,-1,Random,5,5.589984357357025e-05,0,False,,False,0,multiple,False
+169,sim,10,1,R-4000,124,0.03445339947938919,0,False,,False,0,win,True
+170,sim,6,1,Random,144,6.540026515722275e-05,0,False,,False,0,quiet,False
+170,sim,7,-1,R-4000,126,0.013754099607467651,0,False,,False,0,quiet,False
+170,sim,8,1,Random,104,5.300063639879227e-05,0,False,,False,0,quiet,False
+170,sim,9,-1,R-4000,81,0.036465900018811226,0,False,,False,0,quiet,False
+170,sim,10,1,Random,146,5.110073834657669e-05,0,False,,False,0,multiple,False
+170,sim,11,-1,R-4000,66,0.04168679937720299,0,False,,False,0,win,True
+171,sim,2,1,R-4000,112,0.013879000209271908,0,False,,False,0,quiet,False
+171,sim,3,-1,Random,147,5.13000413775444e-05,0,False,,False,0,quiet,False
+171,sim,4,1,R-4000,96,0.036467100493609905,0,False,,False,0,quiet,False
+171,sim,5,-1,Random,197,4.970002919435501e-05,0,False,,False,0,quiet,False
+171,sim,6,1,R-4000,128,0.04714540019631386,0,False,,False,0,quiet,False
+171,sim,7,-1,Random,111,6.010010838508606e-05,0,False,,False,0,quiet,False
+171,sim,8,1,R-4000,80,0.04900779947638512,0,False,,False,0,quiet,False
+171,sim,9,-1,Random,13,5.6500546634197235e-05,0,False,,False,0,multiple,False
+171,sim,10,1,R-4000,64,0.02357070054858923,0,False,,False,0,win,True
+172,sim,2,1,Random,206,5.379971116781235e-05,0,False,,False,0,quiet,False
+172,sim,3,-1,R-4000,112,0.013901899568736553,0,False,,False,0,quiet,False
+172,sim,4,1,Random,170,5.010049790143967e-05,0,False,,False,0,quiet,False
+172,sim,5,-1,R-4000,96,0.03646599967032671,0,False,,False,0,quiet,False
+172,sim,6,1,Random,152,4.879944026470184e-05,0,False,,False,0,quiet,False
+172,sim,7,-1,R-4000,80,0.04720020014792681,0,False,,False,0,quiet,False
+172,sim,8,1,Random,4,5.260016769170761e-05,0,False,,False,0,quiet,False
+172,sim,9,-1,R-4000,64,0.04903149977326393,0,False,,False,0,quiet,False
+172,sim,10,1,Random,216,5.090050399303436e-05,0,False,,False,0,multiple,False
+172,sim,11,-1,R-4000,128,0.028929700143635273,0,False,,False,0,win,True
+173,sim,6,1,R-4000,126,0.014011899940669537,0,False,,False,0,quiet,False
+173,sim,7,-1,Pattern Heuristic,125,0.007540400139987469,0,False,,False,0,quiet,False
+173,sim,8,1,R-4000,129,0.028966300189495087,0,False,,False,0,quiet,False
+173,sim,9,-1,Pattern Heuristic,130,0.00042029935866594315,0,False,,False,0,block,True
+173,sim,10,1,R-4000,142,0.04684299975633621,0,False,,False,0,quiet,False
+173,sim,11,-1,Pattern Heuristic,97,0.01084319967776537,0,False,,False,0,quiet,False
+173,sim,12,1,R-4000,157,0.03823469951748848,0,False,,False,0,quiet,False
+173,sim,13,-1,Pattern Heuristic,172,0.0004371004179120064,0,False,,False,0,block,True
+173,sim,14,1,R-4000,110,0.03377270046621561,0,False,,False,0,quiet,False
+173,sim,15,-1,Pattern Heuristic,83,0.012470699846744537,0,False,,False,0,quiet,False
+173,sim,16,1,R-4000,94,0.0045010000467300415,0,False,,False,0,multiple,False
+173,sim,17,-1,Pattern Heuristic,69,0.0002573002129793167,0,False,,False,0,win,True
+174,sim,6,1,Pattern Heuristic,126,0.007545099593698978,0,False,,False,0,quiet,False
+174,sim,7,-1,R-4000,129,0.014028899371623993,0,False,,False,0,quiet,False
+174,sim,8,1,Pattern Heuristic,125,0.008259800262749195,0,False,,False,0,quiet,False
+174,sim,9,-1,R-4000,124,0.021078700199723244,0,False,,False,0,block,True
+174,sim,10,1,Pattern Heuristic,142,0.00974470004439354,0,False,,False,0,quiet,False
+174,sim,11,-1,R-4000,97,0.04795179981738329,0,False,,False,0,quiet,False
+174,sim,12,1,Pattern Heuristic,157,0.01069399993866682,0,False,,False,0,quiet,False
+174,sim,13,-1,R-4000,81,0.02797199971973896,0,False,,False,0,block,False
+174,sim,14,1,Pattern Heuristic,172,0.00023620016872882843,0,False,,False,0,win,True
+175,sim,2,1,R-4000,112,0.022409500554203987,0,False,,False,0,quiet,False
+175,sim,3,-1,Pattern Heuristic,17,0.006870599463582039,0,False,,False,0,quiet,False
+175,sim,4,1,R-4000,96,0.02394720073789358,0,False,,False,0,quiet,False
+175,sim,5,-1,Pattern Heuristic,18,0.009111400693655014,0,False,,False,0,quiet,False
+175,sim,6,1,R-4000,128,0.04954200051724911,0,False,,False,0,quiet,False
+175,sim,7,-1,Pattern Heuristic,19,0.011116200126707554,0,False,,False,0,quiet,False
+175,sim,8,1,R-4000,80,0.022938599810004234,0,False,,False,0,multiple,False
+175,sim,9,-1,Pattern Heuristic,20,0.0002667997032403946,0,False,,False,0,win,True
+176,sim,2,1,Pattern Heuristic,48,0.002646300010383129,0,False,,False,0,quiet,False
+176,sim,3,-1,R-4000,80,0.02667090017348528,0,False,,False,0,quiet,False
+176,sim,4,1,Pattern Heuristic,49,0.007834299467504025,0,False,,False,0,quiet,False
+176,sim,5,-1,R-4000,81,0.02522530034184456,0,False,,False,0,quiet,False
+176,sim,6,1,Pattern Heuristic,50,0.009039100259542465,0,False,,False,0,quiet,False
+176,sim,7,-1,R-4000,82,0.05162359960377216,0,False,,False,0,quiet,False
+176,sim,8,1,Pattern Heuristic,51,0.010238300077617168,0,False,,False,0,quiet,False
+176,sim,9,-1,R-4000,83,0.01879110001027584,0,False,,False,0,multiple,False
+176,sim,10,1,Pattern Heuristic,52,0.0002560000866651535,0,False,,False,0,win,True
+177,sim,6,1,R-4000,126,0.034569899551570415,0,False,,False,0,quiet,False
+177,sim,7,-1,O-4000,31,0.4655128000304103,128,False,,False,128,quiet,False
+177,sim,8,1,R-4000,125,0.004343300126492977,0,False,,False,0,quiet,False
+177,sim,9,-1,O-4000,3,0.30801820009946823,128,False,,False,128,multiple,False
+177,sim,10,1,R-4000,124,0.004553999751806259,0,False,,False,0,win,True
+178,sim,6,1,O-4000,142,0.49751980043947697,128,False,,False,128,quiet,False
+178,sim,7,-1,R-4000,97,0.004729299806058407,0,False,,False,0,quiet,False
+178,sim,8,1,O-4000,143,0.3074532002210617,128,False,,False,128,quiet,False
+178,sim,9,-1,R-4000,81,0.005005099810659885,0,False,,False,0,quiet,False
+178,sim,10,1,O-4000,126,0.3263186002150178,128,False,,False,128,quiet,False
+178,sim,11,-1,R-4000,129,0.0043296003714203835,0,False,,False,0,quiet,False
+178,sim,12,1,O-4000,141,0.18000040017068386,128,False,,False,128,multiple,False
+178,sim,13,-1,R-4000,145,0.004057600162923336,0,False,,False,0,win,True
+179,sim,2,1,R-4000,112,0.03451870009303093,0,False,,False,0,quiet,False
+179,sim,3,-1,O-4000,17,0.46573599986732006,128,False,,False,128,quiet,False
+179,sim,4,1,R-4000,96,0.004160100594162941,0,False,,False,0,quiet,False
+179,sim,5,-1,O-4000,32,0.30827079992741346,128,False,,False,128,quiet,False
+179,sim,6,1,R-4000,80,0.029957899823784828,0,False,,False,0,quiet,False
+179,sim,7,-1,O-4000,31,0.3007849995046854,128,False,,False,128,quiet,False
+179,sim,8,1,R-4000,64,0.00393030047416687,0,False,,False,0,quiet,False
+179,sim,9,-1,O-4000,47,0.23381679970771074,128,False,,False,128,multiple,False
+179,sim,10,1,R-4000,128,0.0020935991778969765,0,False,,False,0,win,True
+180,sim,2,1,O-4000,32,0.49772080034017563,128,False,,False,128,quiet,False
+180,sim,3,-1,R-4000,112,0.0045607006177306175,0,False,,False,0,quiet,False
+180,sim,4,1,O-4000,33,0.30772759951651096,128,False,,False,128,quiet,False
+180,sim,5,-1,R-4000,96,0.004793299362063408,0,False,,False,0,quiet,False
+180,sim,6,1,O-4000,47,0.32651610020548105,128,False,,False,128,quiet,False
+180,sim,7,-1,R-4000,128,0.004168800078332424,0,False,,False,0,quiet,False
+180,sim,8,1,O-4000,48,0.3187747001647949,128,False,,False,128,quiet,False
+180,sim,9,-1,R-4000,80,0.0018281005322933197,0,False,,False,0,quiet,False
+180,sim,10,1,O-4000,17,0.24310170020908117,128,False,,False,128,multiple,False
+180,sim,11,-1,R-4000,144,0.002408599480986595,0,False,,False,0,win,True
+181,sim,6,1,P-4000,126,0.6999292001128197,128,False,,False,128,quiet,False
+181,sim,7,-1,Random,38,5.770009011030197e-05,0,False,,False,0,quiet,False
+181,sim,8,1,P-4000,125,0.663757799193263,128,False,,False,128,quiet,False
+181,sim,9,-1,Random,5,6.030034273862839e-05,0,False,,False,0,multiple,False
+181,sim,10,1,P-4000,124,0.010795599780976772,128,False,,False,128,win,True
+182,sim,6,1,Random,144,6.789993494749069e-05,0,False,,False,0,quiet,False
+182,sim,7,-1,P-4000,97,0.6719254003837705,128,False,,False,128,quiet,False
+182,sim,8,1,Random,105,5.779974162578583e-05,0,False,,False,0,quiet,False
+182,sim,9,-1,P-4000,81,0.7399406004697084,128,False,,False,128,quiet,False
+182,sim,10,1,Random,146,5.7899393141269684e-05,0,False,,False,0,quiet,False
+182,sim,11,-1,P-4000,66,0.6647974997758865,128,False,,False,128,quiet,False
+182,sim,12,1,Random,59,5.600042641162872e-05,0,False,,False,0,multiple,False
+182,sim,13,-1,P-4000,51,0.010647800751030445,128,False,,False,128,win,True
+183,sim,2,1,P-4000,112,0.7002833997830749,128,False,,False,128,quiet,False
+183,sim,3,-1,Random,147,5.3299590945243835e-05,0,False,,False,0,quiet,False
+183,sim,4,1,P-4000,96,0.7770883999764919,128,False,,False,128,quiet,False
+183,sim,5,-1,Random,197,5.530007183551788e-05,0,False,,False,0,quiet,False
+183,sim,6,1,P-4000,128,0.7657591002061963,128,False,,False,128,quiet,False
+183,sim,7,-1,Random,111,5.589984357357025e-05,0,False,,False,0,quiet,False
+183,sim,8,1,P-4000,80,0.6811006003990769,128,False,,False,128,quiet,False
+183,sim,9,-1,Random,13,6.0199759900569916e-05,0,False,,False,0,multiple,False
+183,sim,10,1,P-4000,64,0.010489099659025669,128,False,,False,128,win,True
+184,sim,2,1,Random,206,5.370005965232849e-05,0,False,,False,0,quiet,False
+184,sim,3,-1,P-4000,112,0.7005840996280313,128,False,,False,128,quiet,False
+184,sim,4,1,Random,170,5.2199698984622955e-05,0,False,,False,0,quiet,False
+184,sim,5,-1,P-4000,96,0.7770896004512906,128,False,,False,128,quiet,False
+184,sim,6,1,Random,152,5.1800161600112915e-05,0,False,,False,0,quiet,False
+184,sim,7,-1,P-4000,80,0.7658032001927495,128,False,,False,128,quiet,False
+184,sim,8,1,Random,4,5.230028182268143e-05,0,False,,False,0,quiet,False
+184,sim,9,-1,P-4000,64,0.6253926996141672,128,False,,False,128,quiet,False
+184,sim,10,1,Random,216,5.450006574392319e-05,0,False,,False,0,multiple,False
+184,sim,11,-1,P-4000,128,0.010921300388872623,128,False,,False,128,win,True
+185,sim,6,1,P-4000,126,0.7009701998904347,128,False,,False,128,quiet,False
+185,sim,7,-1,Pattern Heuristic,125,0.007577599957585335,0,False,,False,0,quiet,False
+185,sim,8,1,P-4000,129,0.7626596996560693,128,False,,False,128,quiet,False
+185,sim,9,-1,Pattern Heuristic,130,0.0004371004179120064,0,False,,False,0,block,True
+185,sim,10,1,P-4000,97,0.7515567000955343,128,False,,False,128,quiet,False
+185,sim,11,-1,Pattern Heuristic,82,0.009636299684643745,0,False,,False,0,quiet,False
+185,sim,12,1,P-4000,142,0.7369844000786543,128,False,,False,128,quiet,False
+185,sim,13,-1,Pattern Heuristic,157,0.00047319941222667694,0,False,,False,0,block,True
+185,sim,14,1,P-4000,110,0.6438937000930309,128,False,,False,128,quiet,False
+185,sim,15,-1,Pattern Heuristic,158,0.012206099927425385,0,False,,False,0,quiet,False
+185,sim,16,1,P-4000,94,0.6303043998777866,128,False,,False,128,quiet,False
+185,sim,17,-1,Pattern Heuristic,78,0.000475199893116951,0,False,,False,0,block,True
+185,sim,18,1,P-4000,156,0.6234988002106547,128,False,,False,128,quiet,False
+185,sim,19,-1,Pattern Heuristic,114,0.014591699466109276,0,False,,False,0,quiet,False
+185,sim,20,1,P-4000,170,0.5763219008222222,128,False,,False,128,quiet,False
+185,sim,21,-1,Pattern Heuristic,184,0.00046960078179836273,0,False,,False,0,block,True
+185,sim,22,1,P-4000,98,0.5258915005251765,128,False,,False,128,quiet,False
+185,sim,23,-1,Pattern Heuristic,173,0.016797900199890137,0,False,,False,0,quiet,False
+185,sim,24,1,P-4000,141,0.28571820072829723,128,False,,False,128,quiet,False
+185,sim,25,-1,Pattern Heuristic,140,0.017508799210190773,0,False,,False,0,quiet,False
+185,sim,26,1,P-4000,171,0.30551519989967346,128,False,,False,128,quiet,False
+185,sim,27,-1,Pattern Heuristic,186,0.0004691006615757942,0,False,,False,0,block,True
+185,sim,28,1,P-4000,84,0.27898719999939203,128,False,,False,128,quiet,False
+185,sim,29,-1,Pattern Heuristic,70,0.0004833005368709564,0,False,,False,0,block,True
+185,sim,30,1,P-4000,68,0.24343379959464073,128,False,,False,128,quiet,False
+185,sim,31,-1,Pattern Heuristic,172,0.019282599911093712,0,False,,False,0,quiet,False
+185,sim,32,1,P-4000,144,0.23726639989763498,128,False,,False,128,block,True
+185,sim,33,-1,Pattern Heuristic,200,0.01875470019876957,0,False,,False,0,quiet,False
+185,sim,34,1,P-4000,214,0.23180100042372942,128,False,,False,128,block,True
+185,sim,35,-1,Pattern Heuristic,187,0.018814699724316597,0,False,,False,0,quiet,False
+185,sim,36,1,P-4000,160,0.24665309954434633,128,False,,False,128,quiet,False
+185,sim,37,-1,Pattern Heuristic,176,0.0005157999694347382,0,False,,False,0,block,True
+185,sim,38,1,P-4000,216,0.24375069979578257,128,False,,False,128,quiet,False
+185,sim,39,-1,Pattern Heuristic,185,0.02101130038499832,0,False,,False,0,quiet,False
+185,sim,40,1,P-4000,183,0.1140731992200017,128,False,,False,128,multiple,True
+185,sim,41,-1,Pattern Heuristic,188,0.00031980033963918686,0,False,,False,0,win,True
+186,sim,6,1,Pattern Heuristic,126,0.007966400124132633,0,False,,False,0,quiet,False
+186,sim,7,-1,P-4000,129,0.7008638000115752,128,False,,False,128,quiet,False
+186,sim,8,1,Pattern Heuristic,125,0.008206100203096867,0,False,,False,0,quiet,False
+186,sim,9,-1,P-4000,124,0.7329545998945832,128,False,,False,128,block,True
+186,sim,10,1,Pattern Heuristic,142,0.009852700866758823,0,False,,False,0,quiet,False
+186,sim,11,-1,P-4000,97,0.7310255002230406,128,False,,False,128,quiet,False
+186,sim,12,1,Pattern Heuristic,157,0.01082689967006445,0,False,,False,0,quiet,False
+186,sim,13,-1,P-4000,172,0.6238083997741342,128,False,,False,128,block,True
+186,sim,14,1,Pattern Heuristic,141,0.012291700579226017,0,False,,False,0,quiet,False
+186,sim,15,-1,P-4000,81,0.5174232004210353,128,False,,False,128,quiet,False
+186,sim,16,1,Pattern Heuristic,65,0.0006874995306134224,0,False,,False,0,multiple,True
+186,sim,17,-1,P-4000,145,0.019753700122237206,128,False,,False,128,win,True
+187,sim,2,1,P-4000,112,0.7094034999608994,128,False,,False,128,quiet,False
+187,sim,3,-1,Pattern Heuristic,17,0.0067253997549414635,0,False,,False,0,quiet,False
+187,sim,4,1,P-4000,96,0.753965999931097,128,False,,False,128,quiet,False
+187,sim,5,-1,Pattern Heuristic,18,0.009025000035762787,0,False,,False,0,quiet,False
+187,sim,6,1,P-4000,19,0.5689541008323431,128,False,,False,128,quiet,False
+187,sim,7,-1,Pattern Heuristic,33,0.009979099966585636,0,False,,False,0,quiet,False
+187,sim,8,1,P-4000,128,0.7214127006009221,128,False,,False,128,quiet,False
+187,sim,9,-1,Pattern Heuristic,80,0.012286500073969364,0,False,,False,0,quiet,False
+187,sim,10,1,P-4000,144,0.7209018999710679,128,False,,False,128,quiet,False
+187,sim,11,-1,Pattern Heuristic,160,0.0005125002935528755,0,False,,False,0,block,True
+187,sim,12,1,P-4000,113,0.628537499345839,128,False,,False,128,quiet,False
+187,sim,13,-1,Pattern Heuristic,65,0.016202200204133987,0,False,,False,0,quiet,False
+187,sim,14,1,P-4000,114,0.6080172006040812,128,False,,False,128,quiet,False
+187,sim,15,-1,Pattern Heuristic,49,0.017531299963593483,0,False,,False,0,quiet,False
+187,sim,16,1,P-4000,111,0.28012500051409006,128,False,,False,128,multiple,False
+187,sim,17,-1,Pattern Heuristic,81,0.00029299966990947723,0,False,,False,0,win,True
+188,sim,2,1,Pattern Heuristic,48,0.0026087993755936623,0,False,,False,0,quiet,False
+188,sim,3,-1,P-4000,96,0.7138072997331619,128,False,,False,128,quiet,False
+188,sim,4,1,Pattern Heuristic,64,0.008689399808645248,0,False,,False,0,quiet,False
+188,sim,5,-1,P-4000,110,0.7543047005310655,128,False,,False,128,quiet,False
+188,sim,6,1,Pattern Heuristic,49,0.010670899413526058,0,False,,False,0,quiet,False
+188,sim,7,-1,P-4000,82,0.7459770003333688,128,False,,False,128,quiet,False
+188,sim,8,1,Pattern Heuristic,68,0.01206669956445694,0,False,,False,0,quiet,False
+188,sim,9,-1,P-4000,124,0.7336818994954228,128,False,,False,128,quiet,False
+188,sim,10,1,Pattern Heuristic,138,0.0004448993131518364,0,False,,False,0,block,True
+188,sim,11,-1,P-4000,111,0.6566059999167919,128,False,,False,128,quiet,False
+188,sim,12,1,Pattern Heuristic,50,0.016927099786698818,0,False,,False,0,quiet,False
+188,sim,13,-1,P-4000,51,0.6026447005569935,128,False,,False,128,quiet,False
+188,sim,14,1,Pattern Heuristic,47,0.016687599942088127,0,False,,False,0,quiet,False
+188,sim,15,-1,P-4000,46,0.623331299982965,128,False,,False,128,block,True
+188,sim,16,1,Pattern Heuristic,34,0.01672580000013113,0,False,,False,0,quiet,False
+188,sim,17,-1,P-4000,81,0.5201914003118873,128,False,,False,128,quiet,False
+188,sim,18,1,Pattern Heuristic,66,0.0005293004214763641,0,False,,False,0,block,True
+188,sim,19,-1,P-4000,126,0.517484400421381,128,False,,False,128,quiet,False
+188,sim,20,1,Pattern Heuristic,141,0.0005552005022764206,0,False,,False,0,block,True
+188,sim,21,-1,P-4000,19,0.28010750003159046,128,False,,False,128,quiet,False
+188,sim,22,1,Pattern Heuristic,65,0.01806620042771101,0,False,,False,0,quiet,False
+188,sim,23,-1,P-4000,67,0.2081709997728467,128,False,,False,128,block,True
+188,sim,24,1,Pattern Heuristic,62,0.018674200400710106,0,False,,False,0,quiet,False
+188,sim,25,-1,P-4000,35,0.20945040043443441,128,False,,False,128,block,False
+188,sim,26,1,Pattern Heuristic,63,0.000376800075173378,0,False,,False,0,win,True
+189,sim,6,1,P-4000,126,0.7228111997246742,128,False,,False,128,quiet,False
+189,sim,7,-1,O-4000,31,0.7675963994115591,128,False,,False,128,quiet,False
+189,sim,8,1,P-4000,125,0.6546935001388192,128,False,,False,128,quiet,False
+189,sim,9,-1,O-4000,3,0.7161969998851418,128,False,,False,128,multiple,False
+189,sim,10,1,P-4000,124,0.041408699937164783,128,False,,False,128,win,True
+190,sim,6,1,O-4000,142,0.7257306994870305,128,False,,False,128,quiet,False
+190,sim,7,-1,P-4000,97,0.7238974999636412,128,False,,False,128,quiet,False
+190,sim,8,1,O-4000,143,0.7597548002377152,128,False,,False,128,quiet,False
+190,sim,9,-1,P-4000,81,0.7556472001597285,128,False,,False,128,quiet,False
+190,sim,10,1,O-4000,126,0.659331800416112,128,False,,False,128,quiet,False
+190,sim,11,-1,P-4000,129,0.5904521001502872,128,False,,False,128,quiet,False
+190,sim,12,1,O-4000,141,0.3691210001707077,128,False,,False,128,multiple,False
+190,sim,13,-1,P-4000,145,0.01675499975681305,128,False,,False,128,win,True
+191,sim,2,1,P-4000,112,0.7229892993345857,128,False,,False,128,quiet,False
+191,sim,3,-1,O-4000,17,0.7676389999687672,128,False,,False,128,quiet,False
+191,sim,4,1,P-4000,96,0.7551429001614451,128,False,,False,128,quiet,False
+191,sim,5,-1,O-4000,32,0.7367155002430081,128,False,,False,128,quiet,False
+191,sim,6,1,P-4000,80,0.6711707003414631,128,False,,False,128,quiet,False
+191,sim,7,-1,O-4000,31,0.6306958999484777,128,False,,False,128,quiet,False
+191,sim,8,1,P-4000,64,0.5633350005373359,128,False,,False,128,quiet,False
+191,sim,9,-1,O-4000,47,0.470019799657166,128,False,,False,128,multiple,False
+191,sim,10,1,P-4000,128,0.0077010998502373695,128,False,,False,128,win,True
+192,sim,2,1,O-4000,32,0.7259680004790425,128,False,,False,128,quiet,False
+192,sim,3,-1,P-4000,112,0.7615991001948714,128,False,,False,128,quiet,False
+192,sim,4,1,O-4000,33,0.7607343001291156,128,False,,False,128,quiet,False
+192,sim,5,-1,P-4000,96,0.7315833000466228,128,False,,False,128,quiet,False
+192,sim,6,1,O-4000,47,0.6762784998863935,128,False,,False,128,quiet,False
+192,sim,7,-1,P-4000,128,0.6257427996024489,128,False,,False,128,quiet,False
+192,sim,8,1,O-4000,48,0.6443763999268413,128,False,,False,128,quiet,False
+192,sim,9,-1,P-4000,80,0.5119105000048876,128,False,,False,128,quiet,False
+192,sim,10,1,O-4000,17,0.4694637004286051,128,False,,False,128,multiple,False
+192,sim,11,-1,P-4000,144,0.008138500154018402,128,False,,False,128,win,True
+193,time,6,1,E-4000,126,0.2519065998494625,133,False,,False,4096,quiet,False
+193,time,7,-1,O-4000,43,0.25157140009105206,135,False,,False,4096,quiet,False
+193,time,8,1,E-4000,125,0.2501794993877411,2748,False,,False,4096,quiet,False
+193,time,9,-1,O-4000,3,0.2518532993271947,135,False,,False,4096,multiple,False
+193,time,10,1,E-4000,129,0.0001042000949382782,0,True,immediate_win,False,4096,win,True
+194,time,6,1,O-4000,142,0.25171179976314306,117,False,,False,4096,quiet,False
+194,time,7,-1,E-4000,97,0.25230640079826117,114,False,,False,4096,quiet,False
+194,time,8,1,O-4000,143,0.2503334004431963,107,False,,False,4096,quiet,False
+194,time,9,-1,E-4000,81,0.250586099922657,168,False,,False,4096,quiet,False
+194,time,10,1,O-4000,126,0.2506637005135417,131,False,,False,4096,quiet,False
+194,time,11,-1,E-4000,129,0.22002740018069744,4096,False,,False,4096,quiet,False
+194,time,12,1,O-4000,141,0.25174389965832233,200,False,,False,4096,multiple,False
+194,time,13,-1,E-4000,145,0.00010479986667633057,0,True,immediate_win,False,4096,win,True
+195,time,2,1,E-4000,48,0.2506384998559952,129,False,,False,4096,quiet,False
+195,time,3,-1,O-4000,32,0.25206519942730665,134,False,,False,4096,quiet,False
+195,time,4,1,E-4000,80,0.2519917003810406,130,False,,False,4096,quiet,False
+195,time,5,-1,O-4000,31,0.25061590038239956,131,False,,False,4096,quiet,False
+195,time,6,1,E-4000,96,0.2514963997527957,122,False,,False,4096,quiet,False
+195,time,7,-1,O-4000,17,0.25096840038895607,131,False,,False,4096,quiet,False
+195,time,8,1,E-4000,64,0.2514035003259778,125,False,,False,4096,quiet,False
+195,time,9,-1,O-4000,47,0.25027190055698156,161,False,,False,4096,block,False
+195,time,10,1,E-4000,112,9.670015424489975e-05,0,True,immediate_win,False,4096,win,True
+196,time,2,1,O-4000,32,0.25036800000816584,131,False,,False,4096,quiet,False
+196,time,3,-1,E-4000,64,0.2519652992486954,130,False,,False,4096,quiet,False
+196,time,4,1,O-4000,33,0.2518410999327898,126,False,,False,4096,quiet,False
+196,time,5,-1,E-4000,80,0.25221090018749237,106,False,,False,4096,quiet,False
+196,time,6,1,O-4000,47,0.2511154003441334,129,False,,False,4096,quiet,False
+196,time,7,-1,E-4000,96,0.25077280029654503,145,False,,False,4096,quiet,False
+196,time,8,1,O-4000,48,0.2515193000435829,131,False,,False,4096,quiet,False
+196,time,9,-1,E-4000,112,0.25112020038068295,129,False,,False,4096,quiet,False
+196,time,10,1,O-4000,17,0.2510425001382828,132,False,,False,4096,block,False
+196,time,11,-1,E-4000,128,9.71006229519844e-05,0,True,immediate_win,False,4096,win,True
+197,time,6,1,E-4000,126,0.25083660054951906,120,False,,False,4096,quiet,False
+197,time,7,-1,C2 Tactical-filtered MCTS,125,0.2507015997543931,218,False,,False,4096,quiet,False
+197,time,8,1,E-4000,129,0.2517283000051975,105,False,,False,4096,quiet,False
+197,time,9,-1,C2 Tactical-filtered MCTS,130,0.0001205001026391983,0,True,unique_defense,False,4096,block,True
+197,time,10,1,E-4000,97,0.2507108999416232,145,False,,False,4096,quiet,False
+197,time,11,-1,C2 Tactical-filtered MCTS,66,0.25076340045779943,197,False,,False,4096,quiet,False
+197,time,12,1,E-4000,142,0.20717599987983704,4096,False,,False,4096,quiet,False
+197,time,13,-1,C2 Tactical-filtered MCTS,157,0.00012779980897903442,0,True,multiple_threats,False,4096,multiple,True
+197,time,14,1,E-4000,82,8.209981024265289e-05,0,True,immediate_win,False,4096,win,True
+198,time,6,1,C2 Tactical-filtered MCTS,141,0.2509616008028388,155,False,,False,4096,quiet,False
+198,time,7,-1,E-4000,97,0.2512792991474271,146,False,,False,4096,quiet,False
+198,time,8,1,C2 Tactical-filtered MCTS,156,0.2510861000046134,173,False,,False,4096,quiet,False
+198,time,9,-1,E-4000,81,0.25237789936363697,376,False,,False,4096,quiet,False
+198,time,10,1,C2 Tactical-filtered MCTS,69,0.2512494996190071,233,False,,False,4096,quiet,False
+198,time,11,-1,E-4000,129,0.21692849975079298,4096,False,,False,4096,quiet,False
+198,time,12,1,C2 Tactical-filtered MCTS,65,0.00013650022447109222,0,True,multiple_threats,False,4096,multiple,True
+198,time,13,-1,E-4000,145,8.430052548646927e-05,0,True,immediate_win,False,4096,win,True
+199,time,2,1,E-4000,48,0.25158589985221624,128,False,,False,4096,quiet,False
+199,time,3,-1,C2 Tactical-filtered MCTS,65,0.2505745002999902,162,False,,False,4096,quiet,False
+199,time,4,1,E-4000,97,0.251244199462235,130,False,,False,4096,quiet,False
+199,time,5,-1,C2 Tactical-filtered MCTS,80,0.25065930001437664,161,False,,False,4096,quiet,False
+199,time,6,1,E-4000,111,0.25022950023412704,134,False,,False,4096,quiet,False
+199,time,7,-1,C2 Tactical-filtered MCTS,77,0.25086089968681335,168,False,,False,4096,quiet,False
+199,time,8,1,E-4000,125,0.2523469999432564,107,False,,False,4096,quiet,False
+199,time,9,-1,C2 Tactical-filtered MCTS,91,0.25087570026516914,204,False,,False,4096,quiet,False
+199,time,10,1,E-4000,139,0.16512189991772175,4096,False,,False,4096,quiet,False
+199,time,11,-1,C2 Tactical-filtered MCTS,83,0.00013120006769895554,0,True,multiple_threats,False,4096,multiple,True
+199,time,12,1,E-4000,153,7.980037480592728e-05,0,True,immediate_win,False,4096,win,True
+200,time,2,1,C2 Tactical-filtered MCTS,48,0.2503364998847246,165,False,,False,4096,quiet,False
+200,time,3,-1,E-4000,80,0.25054429937154055,107,False,,False,4096,quiet,False
+200,time,4,1,C2 Tactical-filtered MCTS,78,0.2505732998251915,171,False,,False,4096,quiet,False
+200,time,5,-1,E-4000,94,0.25134179927408695,135,False,,False,4096,quiet,False
+200,time,6,1,C2 Tactical-filtered MCTS,49,0.2506212005391717,141,False,,False,4096,quiet,False
+200,time,7,-1,E-4000,66,0.25177070032805204,121,False,,False,4096,quiet,False
+200,time,8,1,C2 Tactical-filtered MCTS,110,0.25088820047676563,219,False,,False,4096,quiet,False
+200,time,9,-1,E-4000,52,0.16759890038520098,4096,False,,False,4096,quiet,False
+200,time,10,1,C2 Tactical-filtered MCTS,108,0.00012459978461265564,0,True,multiple_threats,False,4096,multiple,True
+200,time,11,-1,E-4000,38,7.939990609884262e-05,0,True,immediate_win,False,4096,win,True

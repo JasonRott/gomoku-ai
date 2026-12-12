@@ -1,0 +1,105 @@
+{
+  "final": {
+    "games": 573,
+    "transitions": 10004,
+    "updates": 1252,
+    "wall_seconds": 79.73899780027568,
+    "loss": 0.02265784051269293,
+    "epsilon_next": 0.9809924,
+    "guidance_next": 0.737495,
+    "stage": "A",
+    "transitions_per_second": 125.45931446313479,
+    "gpu_peak_bytes": 254053376,
+    "opponents": {
+      "Tactical": 157,
+      "Current": 32,
+      "Random": 67,
+      "Pattern": 273,
+      "Alpha-Beta": 44
+    },
+    "opponent_transitions": {
+      "Tactical": 3089,
+      "Current": 653,
+      "Random": 1436,
+      "Pattern": 4327,
+      "Alpha-Beta": 499
+    },
+    "behavior": {
+      "Random": 1358,
+      "Guided": 3897,
+      "Greedy": 45
+    },
+    "policy_calls": {
+      "Current/Random": 1358,
+      "Tactical": 1544,
+      "Current/Guided": 3897,
+      "Random": 697,
+      "Pattern": 2200,
+      "Alpha-Beta": 263,
+      "Current/Greedy": 45
+    },
+    "policy_seconds": {
+      "Current/Random": 0.05677481461316347,
+      "Tactical": 0.34796121064573526,
+      "Current/Guided": 31.98833641409874,
+      "Random": 0.027286691591143608,
+      "Pattern": 15.878149193711579,
+      "Alpha-Beta": 6.962204597890377,
+      "Current/Greedy": 0.2501324024051428
+    },
+    "mean_update_loss": 0.012641554103718667
+  },
+  "sha256": {
+    "latest.model.pt": "c92cbab78265c240fda2dff5f875f5e2b1c003077326405ed0646d20a906a828",
+    "latest.resume.pt": "eacbcc9dcaa063f10ea0101475a016ad334c2595fa42746eab2ef32adf215d60"
+  },
+  "model": {
+    "schema": 1,
+    "rules": "freestyle-15-current-player-v1",
+    "kind": "ddqn",
+    "config": {
+      "width": 64,
+      "blocks": 4,
+      "lr": 0.0001,
+      "batch": 256,
+      "capacity": 200000,
+      "warmup": 5000,
+      "target_every": 1000,
+      "update_every": 4,
+      "epsilon_steps": 500000,
+      "simulations": 64,
+      "round_games": 20,
+      "round_updates": 100,
+      "temperature_plies": 20,
+      "l2": 0.0001,
+      "seed": 404,
+      "global_context": true,
+      "clip_target": true
+    },
+    "stats": {
+      "games": 573,
+      "transitions": 10004,
+      "updates": 1252,
+      "wall_seconds": 79.73899780027568,
+      "loss": 0.02265784051269293
+    },
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "architecture": "global_context_v1"
+  },
+  "device": "cuda",
+  "hardware": "NVIDIA GeForce RTX 4070 SUPER",
+  "base_seconds_per_ply": 0.00014172270560699666,
+  "seconds_per_update": 0.018219136204814225,
+  "projected_hours": 2.782664539606155,
+  "profile": {
+    "seed": 404,
+    "repeats": 5,
+    "temperature": 50.0,
+    "node_budgets": [
+      200,
+      500
+    ],
+    "depth": 4
+  }
+}

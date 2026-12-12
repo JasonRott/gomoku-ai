@@ -1,0 +1,109 @@
+{
+  "training_positions": 10000,
+  "validation_positions": 600,
+  "unique_positions": 10600,
+  "updates": 500,
+  "init_seed": 7861,
+  "dataset_seed": 7862,
+  "ddqn_temperature": 0.2,
+  "pattern_temperature": 50.0,
+  "teacher_sha256": "daffb6c2a4a9def5e81faba5a41bef9bd2a9019c866c7f29e4e86b118b950c27",
+  "validation_before": {
+    "all": {
+      "n": 600,
+      "policy_ce": 5.314970970153809,
+      "accuracy": 0.0650000050663948
+    },
+    "general": {
+      "n": 480,
+      "policy_ce": 5.307269096374512,
+      "accuracy": 0.06041666865348816
+    },
+    "immediate_win": {
+      "n": 60,
+      "policy_ce": 5.347052574157715,
+      "accuracy": 0.0833333358168602
+    },
+    "unique_defense": {
+      "n": 60,
+      "policy_ce": 5.344509124755859,
+      "accuracy": 0.0833333358168602
+    }
+  },
+  "validation_after": {
+    "all": {
+      "n": 600,
+      "policy_ce": 3.2298128604888916,
+      "accuracy": 0.503333330154419
+    },
+    "general": {
+      "n": 480,
+      "policy_ce": 3.8735511302948,
+      "accuracy": 0.37916669249534607
+    },
+    "immediate_win": {
+      "n": 60,
+      "policy_ce": 1.1394585371017456,
+      "accuracy": 1.0
+    },
+    "unique_defense": {
+      "n": 60,
+      "policy_ce": 0.1703576296567917,
+      "accuracy": 1.0
+    }
+  },
+  "distribution": {
+    "train/ddqn/immediate_win": {
+      "n": 500,
+      "entropy": 0.6931471805599454
+    },
+    "train/ddqn/unique_defense": {
+      "n": 500,
+      "entropy": 0.0
+    },
+    "train/ddqn/general": {
+      "n": 4000,
+      "entropy": 3.6477874696201082
+    },
+    "train/pattern/immediate_win": {
+      "n": 500,
+      "entropy": 0.6931471805599454
+    },
+    "train/pattern/unique_defense": {
+      "n": 500,
+      "entropy": 0.0
+    },
+    "train/pattern/general": {
+      "n": 4000,
+      "entropy": 2.4474537933017655
+    },
+    "validation/ddqn/immediate_win": {
+      "n": 30,
+      "entropy": 0.693147180559945
+    },
+    "validation/ddqn/unique_defense": {
+      "n": 30,
+      "entropy": 0.0
+    },
+    "validation/ddqn/general": {
+      "n": 240,
+      "entropy": 3.6276489752861822
+    },
+    "validation/pattern/immediate_win": {
+      "n": 30,
+      "entropy": 0.693147180559945
+    },
+    "validation/pattern/unique_defense": {
+      "n": 30,
+      "entropy": 0.0
+    },
+    "validation/pattern/general": {
+      "n": 240,
+      "entropy": 2.5881175850718523
+    }
+  },
+  "data_seconds": 68.74309580028057,
+  "fit_seconds": 6.159509600140154,
+  "total_seconds": 77.67141960002482,
+  "value_head_unchanged": true
+}

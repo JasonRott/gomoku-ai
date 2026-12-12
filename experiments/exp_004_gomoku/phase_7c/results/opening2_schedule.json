@@ -1,0 +1,48 @@
+{
+  "jobs": [
+    [
+      "t31701-p0",
+      "latest-pv",
+      713000
+    ],
+    [
+      "latest-pv",
+      "t31701-p0",
+      713000
+    ],
+    [
+      "t31701-p0",
+      "latest-pv",
+      713001
+    ],
+    [
+      "latest-pv",
+      "t31701-p0",
+      713001
+    ],
+    [
+      "latest-tactical",
+      "latest-p0",
+      713100
+    ],
+    [
+      "latest-p0",
+      "latest-tactical",
+      713100
+    ],
+    [
+      "latest-tactical",
+      "latest-p0",
+      713101
+    ],
+    [
+      "latest-p0",
+      "latest-tactical",
+      713101
+    ]
+  ],
+  "cohort": "opening2",
+  "plies": 6,
+  "k": 2,
+  "prefix_only": true
+}

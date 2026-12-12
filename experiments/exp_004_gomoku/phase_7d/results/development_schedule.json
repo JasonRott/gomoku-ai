@@ -1,0 +1,298 @@
+[
+  {
+    "cohort": "Development",
+    "black": "S1/t31701",
+    "white": "S0/t31701",
+    "seed": 740000,
+    "explorers": [
+      "S1/t31701",
+      "S0/t31701"
+    ]
+  },
+  {
+    "cohort": "Development",
+    "black": "S0/t31701",
+    "white": "S1/t31701",
+    "seed": 740000,
+    "explorers": [
+      "S1/t31701",
+      "S0/t31701"
+    ]
+  },
+  {
+    "cohort": "Development",
+    "black": "S1/latest",
+    "white": "S0/latest",
+    "seed": 740010,
+    "explorers": [
+      "S1/latest",
+      "S0/latest"
+    ]
+  },
+  {
+    "cohort": "Development",
+    "black": "S0/latest",
+    "white": "S1/latest",
+    "seed": 740010,
+    "explorers": [
+      "S1/latest",
+      "S0/latest"
+    ]
+  },
+  {
+    "cohort": "Development",
+    "black": "S2/t31701",
+    "white": "S0/t31701",
+    "seed": 740100,
+    "explorers": [
+      "S2/t31701",
+      "S0/t31701"
+    ]
+  },
+  {
+    "cohort": "Development",
+    "black": "S0/t31701",
+    "white": "S2/t31701",
+    "seed": 740100,
+    "explorers": [
+      "S2/t31701",
+      "S0/t31701"
+    ]
+  },
+  {
+    "cohort": "Development",
+    "black": "S2/latest",
+    "white": "S0/latest",
+    "seed": 740110,
+    "explorers": [
+      "S2/latest",
+      "S0/latest"
+    ]
+  },
+  {
+    "cohort": "Development",
+    "black": "S0/latest",
+    "white": "S2/latest",
+    "seed": 740110,
+    "explorers": [
+      "S2/latest",
+      "S0/latest"
+    ]
+  },
+  {
+    "cohort": "Development",
+    "black": "S3/t31701",
+    "white": "S0/t31701",
+    "seed": 740200,
+    "explorers": [
+      "S3/t31701",
+      "S0/t31701"
+    ]
+  },
+  {
+    "cohort": "Development",
+    "black": "S0/t31701",
+    "white": "S3/t31701",
+    "seed": 740200,
+    "explorers": [
+      "S3/t31701",
+      "S0/t31701"
+    ]
+  },
+  {
+    "cohort": "Development",
+    "black": "S3/latest",
+    "white": "S0/latest",
+    "seed": 740210,
+    "explorers": [
+      "S3/latest",
+      "S0/latest"
+    ]
+  },
+  {
+    "cohort": "Development",
+    "black": "S0/latest",
+    "white": "S3/latest",
+    "seed": 740210,
+    "explorers": [
+      "S3/latest",
+      "S0/latest"
+    ]
+  },
+  {
+    "cohort": "DevNative",
+    "black": "t31701-p0",
+    "white": "t31701-pv",
+    "seed": 744000,
+    "explorers": []
+  },
+  {
+    "cohort": "DevNative",
+    "black": "t31701-pv",
+    "white": "t31701-p0",
+    "seed": 744000,
+    "explorers": []
+  },
+  {
+    "cohort": "DevNative",
+    "black": "t31701-p0",
+    "white": "t31701-pv",
+    "seed": 744001,
+    "explorers": []
+  },
+  {
+    "cohort": "DevNative",
+    "black": "t31701-pv",
+    "white": "t31701-p0",
+    "seed": 744001,
+    "explorers": []
+  },
+  {
+    "cohort": "DevP0Only",
+    "black": "t31701-p0",
+    "white": "t31701-pv",
+    "seed": 744000,
+    "explorers": [
+      "t31701-p0"
+    ]
+  },
+  {
+    "cohort": "DevP0Only",
+    "black": "t31701-pv",
+    "white": "t31701-p0",
+    "seed": 744000,
+    "explorers": [
+      "t31701-p0"
+    ]
+  },
+  {
+    "cohort": "DevP0Only",
+    "black": "t31701-p0",
+    "white": "t31701-pv",
+    "seed": 744001,
+    "explorers": [
+      "t31701-p0"
+    ]
+  },
+  {
+    "cohort": "DevP0Only",
+    "black": "t31701-pv",
+    "white": "t31701-p0",
+    "seed": 744001,
+    "explorers": [
+      "t31701-p0"
+    ]
+  },
+  {
+    "cohort": "DevPVOnly",
+    "black": "t31701-p0",
+    "white": "t31701-pv",
+    "seed": 744000,
+    "explorers": [
+      "t31701-pv"
+    ]
+  },
+  {
+    "cohort": "DevPVOnly",
+    "black": "t31701-pv",
+    "white": "t31701-p0",
+    "seed": 744000,
+    "explorers": [
+      "t31701-pv"
+    ]
+  },
+  {
+    "cohort": "DevPVOnly",
+    "black": "t31701-p0",
+    "white": "t31701-pv",
+    "seed": 744001,
+    "explorers": [
+      "t31701-pv"
+    ]
+  },
+  {
+    "cohort": "DevPVOnly",
+    "black": "t31701-pv",
+    "white": "t31701-p0",
+    "seed": 744001,
+    "explorers": [
+      "t31701-pv"
+    ]
+  },
+  {
+    "cohort": "DevBoth",
+    "black": "t31701-p0",
+    "white": "t31701-pv",
+    "seed": 744000,
+    "explorers": [
+      "t31701-p0",
+      "t31701-pv"
+    ]
+  },
+  {
+    "cohort": "DevBoth",
+    "black": "t31701-pv",
+    "white": "t31701-p0",
+    "seed": 744000,
+    "explorers": [
+      "t31701-p0",
+      "t31701-pv"
+    ]
+  },
+  {
+    "cohort": "DevBoth",
+    "black": "t31701-p0",
+    "white": "t31701-pv",
+    "seed": 744001,
+    "explorers": [
+      "t31701-p0",
+      "t31701-pv"
+    ]
+  },
+  {
+    "cohort": "DevBoth",
+    "black": "t31701-pv",
+    "white": "t31701-p0",
+    "seed": 744001,
+    "explorers": [
+      "t31701-p0",
+      "t31701-pv"
+    ]
+  },
+  {
+    "cohort": "CostExternal",
+    "black": "S3/t31701",
+    "white": "rapfi",
+    "seed": 745000,
+    "explorers": [
+      "S3/t31701"
+    ]
+  },
+  {
+    "cohort": "CostExternal",
+    "black": "rapfi",
+    "white": "S3/t31701",
+    "seed": 745000,
+    "explorers": [
+      "S3/t31701"
+    ]
+  },
+  {
+    "cohort": "CostExternal",
+    "black": "S3/latest",
+    "white": "rapfi",
+    "seed": 745100,
+    "explorers": [
+      "S3/latest"
+    ]
+  },
+  {
+    "cohort": "CostExternal",
+    "black": "rapfi",
+    "white": "S3/latest",
+    "seed": 745100,
+    "explorers": [
+      "S3/latest"
+    ]
+  }
+]

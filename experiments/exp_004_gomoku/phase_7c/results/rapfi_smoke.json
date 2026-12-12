@@ -1,0 +1,17 @@
+{
+  "empty": {
+    "action": 112,
+    "expected": null,
+    "identity": "name=\"Rapfi\", version=\"0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)\", author=\"Rapfi developers (see AUTHORS file)\", country=\"China\""
+  },
+  "overline": {
+    "action": 107,
+    "expected": 107,
+    "identity": "name=\"Rapfi\", version=\"0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)\", author=\"Rapfi developers (see AUTHORS file)\", country=\"China\""
+  },
+  "white-block": {
+    "action": 109,
+    "expected": 109,
+    "identity": "name=\"Rapfi\", version=\"0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)\", author=\"Rapfi developers (see AUTHORS file)\", country=\"China\""
+  }
+}
